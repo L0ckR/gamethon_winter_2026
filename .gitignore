@@ -1,0 +1,14 @@
+# Local credentials
+.env
+.env.*
+.envrc
+*.token
+.token
+token.txt
+secrets/
+
+# Captures and local build artifacts
+/game-data/
+*.log
+/datsescape
+__pycache__/
