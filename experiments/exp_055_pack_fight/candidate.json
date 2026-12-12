@@ -1,0 +1,10 @@
+{
+  "exp_id": "exp_055_pack_fight",
+  "archetype": "giga_v3",
+  "params": {
+    "deterministic": true,
+    "ckpt": "/home/ivan/projects/gt/experiments/round_reviews/test-23/candidate.pt",
+    "policy_focus_fire": true,
+    "policy_duel": true
+  }
+}

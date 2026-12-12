@@ -1,0 +1,129 @@
+{
+  "ok": true,
+  "realm": "dats-escape-test-23",
+  "startedAt": "2026-12-12T00:15:05Z",
+  "num_players": 258,
+  "top5": [
+    {
+      "rank": 1,
+      "website_rank": 1,
+      "player": "KOLHOZNIKI",
+      "points": 170,
+      "tourney_score": 150,
+      "counters": {
+        "miceEvacuated": 2,
+        "distanceTraveled": 9576,
+        "deaths": 12,
+        "points": 170,
+        "deadlyBalls": 4,
+        "kills": 0,
+        "trapHits": 67,
+        "ballDeaths": 6,
+        "bestRingLaps": 0,
+        "coinsEvacuated": 12
+      }
+    },
+    {
+      "rank": 2,
+      "website_rank": 2,
+      "player": "ДомПанелька",
+      "points": 169,
+      "tourney_score": 114,
+      "counters": {
+        "ballDeaths": 2,
+        "coinsEvacuated": 11,
+        "distanceTraveled": 10014,
+        "kills": 18,
+        "miceEvacuated": 3,
+        "points": 169,
+        "trapHits": 45,
+        "deadlyBalls": 2,
+        "bestRingLaps": 0,
+        "deaths": 13
+      }
+    },
+    {
+      "rank": 3,
+      "website_rank": 3,
+      "player": "Ёжики",
+      "points": 92,
+      "tourney_score": 89,
+      "counters": {
+        "deaths": 41,
+        "trapHits": 0,
+        "points": 92,
+        "ballDeaths": 0,
+        "miceEvacuated": 0,
+        "coinsEvacuated": 0,
+        "distanceTraveled": 14340,
+        "deadlyBalls": 0,
+        "kills": 115,
+        "bestRingLaps": 0
+      }
+    },
+    {
+      "rank": 4,
+      "website_rank": 4,
+      "player": "Narek",
+      "points": 84,
+      "tourney_score": 69,
+      "counters": {
+        "deaths": 62,
+        "miceEvacuated": 0,
+        "distanceTraveled": 11314,
+        "kills": 115,
+        "points": 84,
+        "ballDeaths": 0,
+        "trapHits": 1,
+        "bestRingLaps": 0,
+        "deadlyBalls": 0,
+        "coinsEvacuated": 0
+      }
+    },
+    {
+      "rank": 5,
+      "website_rank": 5,
+      "player": "Крутышки",
+      "points": 82,
+      "tourney_score": 58,
+      "counters": {
+        "coinsEvacuated": 0,
+        "ballDeaths": 0,
+        "points": 82,
+        "trapHits": 0,
+        "distanceTraveled": 12512,
+        "kills": 103,
+        "deaths": 40,
+        "deadlyBalls": 0,
+        "bestRingLaps": 0,
+        "miceEvacuated": 0
+      }
+    }
+  ],
+  "our_result": {
+    "rank": 181,
+    "website_rank": 181,
+    "player": "Муравьиная ферма",
+    "points": 0,
+    "tourney_score": 0,
+    "counters": {
+      "deadlyBalls": 2,
+      "points": 0,
+      "ballDeaths": 2,
+      "miceEvacuated": 0,
+      "distanceTraveled": 7957,
+      "deaths": 18,
+      "trapHits": 100,
+      "bestRingLaps": 0,
+      "coinsEvacuated": 0,
+      "kills": 1
+    },
+    "score": 0,
+    "kills": 1,
+    "losses": 18,
+    "mice_evacuated": 0,
+    "coins_evacuated": 0
+  },
+  "fetched_at": "2026-12-12T00:43:14.276208+00:00",
+  "final": true
+}

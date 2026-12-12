@@ -1,0 +1,20 @@
+{
+  "first": 394,
+  "last": 407,
+  "accepted_turns": 14,
+  "move_errors": 0,
+  "recalls": [],
+  "mice": {
+    "moves": 44,
+    "requested": 241,
+    "steps": 218,
+    "walls": 0,
+    "predicted_wall_hits": 0,
+    "collisions": 1
+  },
+  "loaded": {},
+  "nearest_loaded": null,
+  "first_accepted": 394,
+  "p50_ms": 0.955,
+  "p95_ms": 6.9
+}

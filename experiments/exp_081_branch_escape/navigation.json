@@ -1,0 +1,702 @@
+[
+  {
+    "round": 48,
+    "start_turn": 9,
+    "position": [
+      611,
+      739
+    ],
+    "variant": "branch_escape",
+    "shortest_possible_steps": 82,
+    "turns": 20,
+    "reached": true,
+    "best_inward": 55.4,
+    "most_repeated_position": [
+      [
+        611,
+        739
+      ],
+      1
+    ]
+  },
+  {
+    "round": 48,
+    "start_turn": 45,
+    "position": [
+      583,
+      672
+    ],
+    "variant": "branch_escape",
+    "shortest_possible_steps": 108,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 4.4,
+    "most_repeated_position": [
+      [
+        603,
+        737
+      ],
+      3
+    ]
+  },
+  {
+    "round": 48,
+    "start_turn": 529,
+    "position": [
+      551,
+      578
+    ],
+    "variant": "branch_escape",
+    "shortest_possible_steps": 149,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 49.1,
+    "most_repeated_position": [
+      [
+        555,
+        561
+      ],
+      2
+    ]
+  },
+  {
+    "round": 49,
+    "start_turn": 27,
+    "position": [
+      270,
+      720
+    ],
+    "variant": "branch_escape",
+    "shortest_possible_steps": 109,
+    "turns": 24,
+    "reached": true,
+    "best_inward": 58.6,
+    "most_repeated_position": [
+      [
+        270,
+        720
+      ],
+      1
+    ]
+  },
+  {
+    "round": 49,
+    "start_turn": 67,
+    "position": [
+      284,
+      647
+    ],
+    "variant": "branch_escape",
+    "shortest_possible_steps": 122,
+    "turns": 35,
+    "reached": true,
+    "best_inward": 58.0,
+    "most_repeated_position": [
+      [
+        284,
+        647
+      ],
+      1
+    ]
+  },
+  {
+    "round": 49,
+    "start_turn": 120,
+    "position": [
+      287,
+      576
+    ],
+    "variant": "branch_escape",
+    "shortest_possible_steps": 114,
+    "turns": 29,
+    "reached": true,
+    "best_inward": 55.5,
+    "most_repeated_position": [
+      [
+        287,
+        576
+      ],
+      1
+    ]
+  },
+  {
+    "round": 50,
+    "start_turn": 12,
+    "position": [
+      656,
+      120
+    ],
+    "variant": "branch_escape",
+    "shortest_possible_steps": 90,
+    "turns": 33,
+    "reached": true,
+    "best_inward": 56.3,
+    "most_repeated_position": [
+      [
+        656,
+        120
+      ],
+      1
+    ]
+  },
+  {
+    "round": 50,
+    "start_turn": 90,
+    "position": [
+      732,
+      204
+    ],
+    "variant": "branch_escape",
+    "shortest_possible_steps": 78,
+    "turns": 20,
+    "reached": true,
+    "best_inward": 58.3,
+    "most_repeated_position": [
+      [
+        732,
+        204
+      ],
+      1
+    ]
+  },
+  {
+    "round": 50,
+    "start_turn": 115,
+    "position": [
+      679,
+      266
+    ],
+    "variant": "branch_escape",
+    "shortest_possible_steps": 114,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 40.6,
+    "most_repeated_position": [
+      [
+        641,
+        271
+      ],
+      2
+    ]
+  },
+  {
+    "round": 51,
+    "start_turn": 366,
+    "position": [
+      578,
+      213
+    ],
+    "variant": "branch_escape",
+    "shortest_possible_steps": 85,
+    "turns": 24,
+    "reached": true,
+    "best_inward": 55.3,
+    "most_repeated_position": [
+      [
+        578,
+        213
+      ],
+      1
+    ]
+  },
+  {
+    "round": 51,
+    "start_turn": 432,
+    "position": [
+      563,
+      748
+    ],
+    "variant": "branch_escape",
+    "shortest_possible_steps": 225,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 26.2,
+    "most_repeated_position": [
+      [
+        566,
+        743
+      ],
+      2
+    ]
+  },
+  {
+    "round": 51,
+    "start_turn": 668,
+    "position": [
+      301,
+      703
+    ],
+    "variant": "branch_escape",
+    "shortest_possible_steps": 95,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 40.3,
+    "most_repeated_position": [
+      [
+        315,
+        696
+      ],
+      2
+    ]
+  },
+  {
+    "round": 52,
+    "start_turn": 123,
+    "position": [
+      739,
+      475
+    ],
+    "variant": "branch_escape",
+    "shortest_possible_steps": 302,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 33.8,
+    "most_repeated_position": [
+      [
+        734,
+        471
+      ],
+      2
+    ]
+  },
+  {
+    "round": 44,
+    "start_turn": 532,
+    "position": [
+      744,
+      331
+    ],
+    "variant": "portal_only",
+    "shortest_possible_steps": 78,
+    "turns": 53,
+    "reached": true,
+    "best_inward": 55.6,
+    "most_repeated_position": [
+      [
+        744,
+        331
+      ],
+      1
+    ]
+  },
+  {
+    "round": 44,
+    "start_turn": 532,
+    "position": [
+      744,
+      331
+    ],
+    "variant": "branch_escape",
+    "shortest_possible_steps": 78,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 32.3,
+    "most_repeated_position": [
+      [
+        727,
+        334
+      ],
+      2
+    ]
+  },
+  {
+    "round": 44,
+    "start_turn": 751,
+    "position": [
+      223,
+      164
+    ],
+    "variant": "portal_only",
+    "shortest_possible_steps": 125,
+    "turns": 33,
+    "reached": true,
+    "best_inward": 60.3,
+    "most_repeated_position": [
+      [
+        223,
+        164
+      ],
+      1
+    ]
+  },
+  {
+    "round": 44,
+    "start_turn": 751,
+    "position": [
+      223,
+      164
+    ],
+    "variant": "branch_escape",
+    "shortest_possible_steps": 125,
+    "turns": 33,
+    "reached": true,
+    "best_inward": 60.3,
+    "most_repeated_position": [
+      [
+        223,
+        164
+      ],
+      1
+    ]
+  },
+  {
+    "round": 44,
+    "start_turn": 815,
+    "position": [
+      201,
+      88
+    ],
+    "variant": "portal_only",
+    "shortest_possible_steps": 86,
+    "turns": 16,
+    "reached": true,
+    "best_inward": 57.2,
+    "most_repeated_position": [
+      [
+        201,
+        88
+      ],
+      1
+    ]
+  },
+  {
+    "round": 44,
+    "start_turn": 815,
+    "position": [
+      201,
+      88
+    ],
+    "variant": "branch_escape",
+    "shortest_possible_steps": 86,
+    "turns": 16,
+    "reached": true,
+    "best_inward": 57.2,
+    "most_repeated_position": [
+      [
+        201,
+        88
+      ],
+      1
+    ]
+  },
+  {
+    "round": 45,
+    "start_turn": 105,
+    "position": [
+      77,
+      272
+    ],
+    "variant": "portal_only",
+    "shortest_possible_steps": 93,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 46.5,
+    "most_repeated_position": [
+      [
+        91,
+        285
+      ],
+      3
+    ]
+  },
+  {
+    "round": 45,
+    "start_turn": 105,
+    "position": [
+      77,
+      272
+    ],
+    "variant": "branch_escape",
+    "shortest_possible_steps": 93,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 46.5,
+    "most_repeated_position": [
+      [
+        57,
+        266
+      ],
+      2
+    ]
+  },
+  {
+    "round": 45,
+    "start_turn": 265,
+    "position": [
+      163,
+      297
+    ],
+    "variant": "portal_only",
+    "shortest_possible_steps": 121,
+    "turns": 45,
+    "reached": true,
+    "best_inward": 55.9,
+    "most_repeated_position": [
+      [
+        163,
+        297
+      ],
+      1
+    ]
+  },
+  {
+    "round": 45,
+    "start_turn": 265,
+    "position": [
+      163,
+      297
+    ],
+    "variant": "branch_escape",
+    "shortest_possible_steps": 121,
+    "turns": 45,
+    "reached": true,
+    "best_inward": 55.9,
+    "most_repeated_position": [
+      [
+        163,
+        297
+      ],
+      1
+    ]
+  },
+  {
+    "round": 45,
+    "start_turn": 557,
+    "position": [
+      151,
+      687
+    ],
+    "variant": "portal_only",
+    "shortest_possible_steps": 184,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 50.5,
+    "most_repeated_position": [
+      [
+        162,
+        683
+      ],
+      3
+    ]
+  },
+  {
+    "round": 45,
+    "start_turn": 557,
+    "position": [
+      151,
+      687
+    ],
+    "variant": "branch_escape",
+    "shortest_possible_steps": 184,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 50.5,
+    "most_repeated_position": [
+      [
+        173,
+        683
+      ],
+      2
+    ]
+  },
+  {
+    "round": 46,
+    "start_turn": 5,
+    "position": [
+      56,
+      578
+    ],
+    "variant": "portal_only",
+    "shortest_possible_steps": 79,
+    "turns": 19,
+    "reached": true,
+    "best_inward": 56.0,
+    "most_repeated_position": [
+      [
+        56,
+        578
+      ],
+      1
+    ]
+  },
+  {
+    "round": 46,
+    "start_turn": 5,
+    "position": [
+      56,
+      578
+    ],
+    "variant": "branch_escape",
+    "shortest_possible_steps": 79,
+    "turns": 19,
+    "reached": true,
+    "best_inward": 56.0,
+    "most_repeated_position": [
+      [
+        56,
+        578
+      ],
+      1
+    ]
+  },
+  {
+    "round": 46,
+    "start_turn": 52,
+    "position": [
+      124,
+      559
+    ],
+    "variant": "portal_only",
+    "shortest_possible_steps": 94,
+    "turns": 23,
+    "reached": true,
+    "best_inward": 59.0,
+    "most_repeated_position": [
+      [
+        124,
+        559
+      ],
+      1
+    ]
+  },
+  {
+    "round": 46,
+    "start_turn": 52,
+    "position": [
+      124,
+      559
+    ],
+    "variant": "branch_escape",
+    "shortest_possible_steps": 94,
+    "turns": 23,
+    "reached": true,
+    "best_inward": 59.0,
+    "most_repeated_position": [
+      [
+        124,
+        559
+      ],
+      1
+    ]
+  },
+  {
+    "round": 46,
+    "start_turn": 253,
+    "position": [
+      76,
+      446
+    ],
+    "variant": "portal_only",
+    "shortest_possible_steps": 371,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 1.4,
+    "most_repeated_position": [
+      [
+        48,
+        474
+      ],
+      4
+    ]
+  },
+  {
+    "round": 46,
+    "start_turn": 253,
+    "position": [
+      76,
+      446
+    ],
+    "variant": "branch_escape",
+    "shortest_possible_steps": 371,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 1.4,
+    "most_repeated_position": [
+      [
+        76,
+        444
+      ],
+      2
+    ]
+  },
+  {
+    "round": 47,
+    "start_turn": 27,
+    "position": [
+      129,
+      175
+    ],
+    "variant": "portal_only",
+    "shortest_possible_steps": 106,
+    "turns": 43,
+    "reached": true,
+    "best_inward": 57.1,
+    "most_repeated_position": [
+      [
+        129,
+        175
+      ],
+      1
+    ]
+  },
+  {
+    "round": 47,
+    "start_turn": 27,
+    "position": [
+      129,
+      175
+    ],
+    "variant": "branch_escape",
+    "shortest_possible_steps": 106,
+    "turns": 53,
+    "reached": true,
+    "best_inward": 57.1,
+    "most_repeated_position": [
+      [
+        129,
+        175
+      ],
+      1
+    ]
+  },
+  {
+    "round": 47,
+    "start_turn": 480,
+    "position": [
+      635,
+      629
+    ],
+    "variant": "portal_only",
+    "shortest_possible_steps": 95,
+    "turns": 31,
+    "reached": true,
+    "best_inward": 57.6,
+    "most_repeated_position": [
+      [
+        607,
+        604
+      ],
+      2
+    ]
+  },
+  {
+    "round": 47,
+    "start_turn": 480,
+    "position": [
+      635,
+      629
+    ],
+    "variant": "branch_escape",
+    "shortest_possible_steps": 95,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 46.4,
+    "most_repeated_position": [
+      [
+        622,
+        623
+      ],
+      3
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "paired": {
+    "scores": [
+      715,
+      1216,
+      1423,
+      1171
+    ],
+    "avg_score": 1131.25,
+    "avg_rank": 3.75,
+    "losses": 31,
+    "evac_coins": 307
+  },
+  "latest": {
+    "scores": [
+      1092,
+      1135,
+      1148,
+      1117
+    ],
+    "avg_score": 1123,
+    "avg_rank": 5.25,
+    "losses": 43,
+    "evac_coins": 309
+  },
+  "fixed": {
+    "scores": [
+      836,
+      1306,
+      1225,
+      971
+    ],
+    "avg_score": 1084.5,
+    "avg_rank": 5.25,
+    "losses": 30,
+    "evac_coins": 294
+  },
+  "fixed_latest": {
+    "scores": [
+      639,
+      1130,
+      588,
+      1088
+    ],
+    "avg_score": 861.25,
+    "avg_rank": 5.75,
+    "losses": 42,
+    "evac_coins": 236
+  }
+}

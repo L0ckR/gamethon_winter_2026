@@ -1,0 +1,22 @@
+{
+  "test25_0": {
+    "observed_turns": 152,
+    "contact": 100,
+    "legal_dash": 77,
+    "chosen_dash": 7,
+    "chosen_fight": 52,
+    "dispatch_turns": 6,
+    "dispatched_mice": 6,
+    "focus_turns": 0
+  },
+  "test25_2": {
+    "observed_turns": 152,
+    "contact": 100,
+    "legal_dash": 77,
+    "chosen_dash": 7,
+    "chosen_fight": 52,
+    "dispatch_turns": 11,
+    "dispatched_mice": 11,
+    "focus_turns": 0
+  }
+}

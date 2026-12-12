@@ -1,0 +1,20 @@
+{
+  "round_id": "18556-b24bc5",
+  "turn": 603,
+  "carrier": "4fe1adc3-9aee-4ced-996a-7e1269e8ad85",
+  "move": {
+    "mouseId": "4fe1adc3-9aee-4ced-996a-7e1269e8ad85",
+    "action": "move",
+    "requested": 6,
+    "steps": 5,
+    "completed": false,
+    "reason": "trap",
+    "alive": false,
+    "position": [
+      583,
+      525
+    ],
+    "facing": "up"
+  },
+  "remaining_mice": 0
+}

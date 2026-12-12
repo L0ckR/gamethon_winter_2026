@@ -1,0 +1,14 @@
+{
+  "exp_id": "exp_068_three_groups",
+  "round": "dats-escape-test-50",
+  "first_accepted_turn": 714,
+  "commands": 4,
+  "alive": 7,
+  "move_http": 200,
+  "move_resp": {
+    "code": 0,
+    "errors": []
+  },
+  "dashboard_turn": 718,
+  "log": "experiments/live_logs/dats-escape-test-50_exp_068_three_groups_20261212_134021.jsonl"
+}

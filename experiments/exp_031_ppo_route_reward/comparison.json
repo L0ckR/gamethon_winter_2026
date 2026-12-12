@@ -1,0 +1,62 @@
+{
+  "baseline": [
+    {
+      "seed": 19311,
+      "rank": 5,
+      "score": 46,
+      "kills": 1,
+      "wall_hits": 14
+    },
+    {
+      "seed": 19312,
+      "rank": 5,
+      "score": 119,
+      "kills": 0,
+      "wall_hits": 5
+    },
+    {
+      "seed": 19313,
+      "rank": 4,
+      "score": 103,
+      "kills": 0,
+      "wall_hits": 26
+    },
+    {
+      "seed": 19314,
+      "rank": 5,
+      "score": 69,
+      "kills": 1,
+      "wall_hits": 12
+    }
+  ],
+  "route": [
+    {
+      "seed": 19311,
+      "rank": 5,
+      "score": 45,
+      "kills": 0,
+      "wall_hits": 0
+    },
+    {
+      "seed": 19312,
+      "rank": 5,
+      "score": 47,
+      "kills": 2,
+      "wall_hits": 9
+    },
+    {
+      "seed": 19313,
+      "rank": 5,
+      "score": 179,
+      "kills": 0,
+      "wall_hits": 12
+    },
+    {
+      "seed": 19314,
+      "rank": 5,
+      "score": 100,
+      "kills": 3,
+      "wall_hits": 22
+    }
+  ]
+}

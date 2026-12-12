@@ -1,0 +1,646 @@
+{
+  "round": 50,
+  "control_variant": "patient_retry",
+  "candidate_variant": "portal_only",
+  "through": 899,
+  "confirmed_jumps": [
+    {
+      "turn": 27,
+      "entrance": [
+        633,
+        128
+      ],
+      "landing": [
+        639,
+        123
+      ],
+      "distance": 7.81
+    },
+    {
+      "turn": 28,
+      "entrance": [
+        635,
+        134
+      ],
+      "landing": [
+        637,
+        140
+      ],
+      "distance": 6.32
+    },
+    {
+      "turn": 40,
+      "entrance": [
+        612,
+        140
+      ],
+      "landing": [
+        608,
+        132
+      ],
+      "distance": 8.94
+    },
+    {
+      "turn": 41,
+      "entrance": [
+        637,
+        144
+      ],
+      "landing": [
+        631,
+        149
+      ],
+      "distance": 7.81
+    },
+    {
+      "turn": 52,
+      "entrance": [
+        599,
+        190
+      ],
+      "landing": [
+        596,
+        183
+      ],
+      "distance": 7.62
+    },
+    {
+      "turn": 71,
+      "entrance": [
+        604,
+        212
+      ],
+      "landing": [
+        605,
+        204
+      ],
+      "distance": 8.06
+    },
+    {
+      "turn": 101,
+      "entrance": [
+        708,
+        240
+      ],
+      "landing": [
+        702,
+        247
+      ],
+      "distance": 9.22
+    },
+    {
+      "turn": 106,
+      "entrance": [
+        708,
+        240
+      ],
+      "landing": [
+        702,
+        247
+      ],
+      "distance": 9.22
+    },
+    {
+      "turn": 107,
+      "entrance": [
+        690,
+        240
+      ],
+      "landing": [
+        682,
+        239
+      ],
+      "distance": 8.06
+    },
+    {
+      "turn": 115,
+      "entrance": [
+        671,
+        248
+      ],
+      "landing": [
+        674,
+        247
+      ],
+      "distance": 3.16
+    },
+    {
+      "turn": 115,
+      "entrance": [
+        708,
+        256
+      ],
+      "landing": [
+        712,
+        260
+      ],
+      "distance": 5.66
+    },
+    {
+      "turn": 136,
+      "entrance": [
+        655,
+        257
+      ],
+      "landing": [
+        664,
+        256
+      ],
+      "distance": 9.06
+    },
+    {
+      "turn": 144,
+      "entrance": [
+        643,
+        261
+      ],
+      "landing": [
+        634,
+        260
+      ],
+      "distance": 9.06
+    },
+    {
+      "turn": 147,
+      "entrance": [
+        636,
+        255
+      ],
+      "landing": [
+        639,
+        246
+      ],
+      "distance": 9.49
+    },
+    {
+      "turn": 162,
+      "entrance": [
+        711,
+        276
+      ],
+      "landing": [
+        717,
+        271
+      ],
+      "distance": 7.81
+    },
+    {
+      "turn": 180,
+      "entrance": [
+        693,
+        295
+      ],
+      "landing": [
+        690,
+        287
+      ],
+      "distance": 8.54
+    },
+    {
+      "turn": 233,
+      "entrance": [
+        636,
+        304
+      ],
+      "landing": [
+        628,
+        306
+      ],
+      "distance": 8.25
+    },
+    {
+      "turn": 253,
+      "entrance": [
+        613,
+        315
+      ],
+      "landing": [
+        615,
+        306
+      ],
+      "distance": 9.22
+    },
+    {
+      "turn": 262,
+      "entrance": [
+        595,
+        319
+      ],
+      "landing": [
+        603,
+        319
+      ],
+      "distance": 8.0
+    },
+    {
+      "turn": 264,
+      "entrance": [
+        595,
+        322
+      ],
+      "landing": [
+        591,
+        324
+      ],
+      "distance": 4.47
+    },
+    {
+      "turn": 326,
+      "entrance": [
+        695,
+        559
+      ],
+      "landing": [
+        699,
+        559
+      ],
+      "distance": 4.0
+    },
+    {
+      "turn": 353,
+      "entrance": [
+        649,
+        539
+      ],
+      "landing": [
+        640,
+        540
+      ],
+      "distance": 9.06
+    },
+    {
+      "turn": 363,
+      "entrance": [
+        642,
+        507
+      ],
+      "landing": [
+        652,
+        507
+      ],
+      "distance": 10.0
+    },
+    {
+      "turn": 365,
+      "entrance": [
+        649,
+        539
+      ],
+      "landing": [
+        650,
+        534
+      ],
+      "distance": 5.1
+    },
+    {
+      "turn": 366,
+      "entrance": [
+        651,
+        534
+      ],
+      "landing": [
+        650,
+        537
+      ],
+      "distance": 3.16
+    },
+    {
+      "turn": 378,
+      "entrance": [
+        642,
+        507
+      ],
+      "landing": [
+        647,
+        502
+      ],
+      "distance": 7.07
+    },
+    {
+      "turn": 383,
+      "entrance": [
+        613,
+        527
+      ],
+      "landing": [
+        617,
+        528
+      ],
+      "distance": 4.12
+    },
+    {
+      "turn": 426,
+      "entrance": [
+        139,
+        616
+      ],
+      "landing": [
+        146,
+        618
+      ],
+      "distance": 7.28
+    },
+    {
+      "turn": 434,
+      "entrance": [
+        138,
+        599
+      ],
+      "landing": [
+        140,
+        592
+      ],
+      "distance": 7.28
+    },
+    {
+      "turn": 458,
+      "entrance": [
+        186,
+        583
+      ],
+      "landing": [
+        182,
+        592
+      ],
+      "distance": 9.85
+    },
+    {
+      "turn": 461,
+      "entrance": [
+        196,
+        588
+      ],
+      "landing": [
+        201,
+        591
+      ],
+      "distance": 5.83
+    },
+    {
+      "turn": 526,
+      "entrance": [
+        111,
+        596
+      ],
+      "landing": [
+        107,
+        601
+      ],
+      "distance": 6.4
+    },
+    {
+      "turn": 534,
+      "entrance": [
+        128,
+        597
+      ],
+      "landing": [
+        136,
+        592
+      ],
+      "distance": 9.43
+    },
+    {
+      "turn": 545,
+      "entrance": [
+        202,
+        619
+      ],
+      "landing": [
+        202,
+        628
+      ],
+      "distance": 9.0
+    },
+    {
+      "turn": 547,
+      "entrance": [
+        204,
+        614
+      ],
+      "landing": [
+        200,
+        623
+      ],
+      "distance": 9.85
+    },
+    {
+      "turn": 556,
+      "entrance": [
+        149,
+        559
+      ],
+      "landing": [
+        140,
+        558
+      ],
+      "distance": 9.06
+    },
+    {
+      "turn": 612,
+      "entrance": [
+        87,
+        407
+      ],
+      "landing": [
+        89,
+        416
+      ],
+      "distance": 9.22
+    },
+    {
+      "turn": 671,
+      "entrance": [
+        508,
+        101
+      ],
+      "landing": [
+        500,
+        100
+      ],
+      "distance": 8.06
+    },
+    {
+      "turn": 673,
+      "entrance": [
+        497,
+        100
+      ],
+      "landing": [
+        496,
+        94
+      ],
+      "distance": 6.08
+    },
+    {
+      "turn": 690,
+      "entrance": [
+        470,
+        96
+      ],
+      "landing": [
+        468,
+        89
+      ],
+      "distance": 7.28
+    },
+    {
+      "turn": 707,
+      "entrance": [
+        416,
+        788
+      ],
+      "landing": [
+        423,
+        795
+      ],
+      "distance": 9.9
+    },
+    {
+      "turn": 732,
+      "entrance": [
+        435,
+        727
+      ],
+      "landing": [
+        428,
+        731
+      ],
+      "distance": 8.06
+    },
+    {
+      "turn": 747,
+      "entrance": [
+        396,
+        786
+      ],
+      "landing": [
+        388,
+        791
+      ],
+      "distance": 9.43
+    },
+    {
+      "turn": 797,
+      "entrance": [
+        407,
+        643
+      ],
+      "landing": [
+        404,
+        648
+      ],
+      "distance": 5.83
+    },
+    {
+      "turn": 799,
+      "entrance": [
+        406,
+        639
+      ],
+      "landing": [
+        401,
+        631
+      ],
+      "distance": 9.43
+    },
+    {
+      "turn": 825,
+      "entrance": [
+        428,
+        593
+      ],
+      "landing": [
+        421,
+        587
+      ],
+      "distance": 9.22
+    },
+    {
+      "turn": 893,
+      "entrance": [
+        763,
+        566
+      ],
+      "landing": [
+        771,
+        567
+      ],
+      "distance": 8.06
+    }
+  ],
+  "choices": [
+    {
+      "turn": 143,
+      "mid": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+      "start": [
+        649,
+        259
+      ],
+      "known_walk_steps": null,
+      "path": [
+        [
+          650,
+          259
+        ],
+        [
+          651,
+          259
+        ],
+        [
+          652,
+          259
+        ],
+        [
+          653,
+          259
+        ],
+        [
+          654,
+          259
+        ],
+        [
+          655,
+          259
+        ],
+        [
+          655,
+          258
+        ],
+        [
+          655,
+          257
+        ]
+      ],
+      "cargo": 1,
+      "follower": false,
+      "estimate": {
+        "turn": 143,
+        "mouse_id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+        "entrance": [
+          655,
+          257
+        ],
+        "approach": 8,
+        "walk_cost": 80,
+        "expected_after": 35.43,
+        "gain": 34.57
+      },
+      "control": [
+        [
+          648,
+          259
+        ],
+        [
+          648,
+          258
+        ],
+        [
+          648,
+          257
+        ]
+      ]
+    }
+  ],
+  "confirmed_ball_floor": 883
+}

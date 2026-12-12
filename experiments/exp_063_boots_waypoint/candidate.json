@@ -1,0 +1,7 @@
+{
+  "exp_id": "exp_063_boots_waypoint",
+  "version_id": "exp_063_boots_waypoint",
+  "archetype": "waypoint_scout",
+  "params": {"boots_first": true},
+  "description": "Сначала ищет ботинки по открытым мешкам и проверяет близкие закрытые мешки с учётом длины оставшегося пути. После экипировки действует как exp_060."
+}

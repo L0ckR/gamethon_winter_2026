@@ -1,0 +1,32 @@
+{
+  "base": {
+    "kills": 2,
+    "losses": 57,
+    "attacks": 6,
+    "winning_attacks": 2,
+    "collisions": 15,
+    "delivered_coins": 188,
+    "mean_score": 673.25,
+    "mean_rank": 6.25
+  },
+  "finish": {
+    "kills": 2,
+    "losses": 56,
+    "attacks": 5,
+    "winning_attacks": 2,
+    "collisions": 15,
+    "delivered_coins": 178,
+    "mean_score": 636.25,
+    "mean_rank": 6.25
+  },
+  "finish_and_duel": {
+    "kills": 2,
+    "losses": 53,
+    "attacks": 11,
+    "winning_attacks": 3,
+    "collisions": 26,
+    "delivered_coins": 191,
+    "mean_score": 687.5,
+    "mean_rank": 6.25
+  }
+}

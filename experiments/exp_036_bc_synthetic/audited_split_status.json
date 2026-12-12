@@ -1,0 +1,16 @@
+{
+  "audit_script": "audit_supervised.py",
+  "safe_to_use": {
+    "expanded4": true,
+    "expanded5": true,
+    "full": false
+  },
+  "reasons": {
+    "expanded4": "All expert and bad_action IDs legal; zero cross-split feature duplicates.",
+    "expanded5": "All expert and bad_action IDs legal; zero cross-split feature duplicates; includes resource, delivery, and guarded-detour labels.",
+    "full": "Reject for training: six train feature tensors duplicate test/validation inputs. No illegal IDs were found."
+  },
+  "historical": {
+    "full": "baseline four-label export; retained for comparison only"
+  }
+}

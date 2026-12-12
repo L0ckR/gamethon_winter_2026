@@ -1,0 +1,244 @@
+{
+  "round": 48,
+  "unique_ball_messages": 11,
+  "matched_hits": [
+    {
+      "turn": 30,
+      "mouse": "26499f8c-1424-41e0-a9a1-8d9957335746",
+      "hp": 100,
+      "cargo": 0,
+      "position": [
+        595,
+        707
+      ],
+      "start": [
+        599,
+        706
+      ],
+      "in_current_sweep": false,
+      "phase": false,
+      "fog": false,
+      "either": false,
+      "in_remembered_lane": false,
+      "axis_last_seen": null,
+      "message": "mouse 26499f8c-1424-41e0-a9a1-8d9957335746 hit by rolling ball at [595 707], damage 75 (HP 25/100)"
+    },
+    {
+      "turn": 36,
+      "mouse": "e1ef367a-580b-4d21-83a3-4335682f7542",
+      "hp": 100,
+      "cargo": 1,
+      "position": [
+        588,
+        696
+      ],
+      "start": [
+        589,
+        697
+      ],
+      "in_current_sweep": false,
+      "phase": false,
+      "fog": true,
+      "either": true,
+      "in_remembered_lane": true,
+      "axis_last_seen": 1,
+      "message": "mouse e1ef367a-580b-4d21-83a3-4335682f7542 hit by rolling ball at [588 696], damage 75 (HP 25/100)"
+    },
+    {
+      "turn": 45,
+      "mouse": "b3d9a133-dff3-41b6-97c8-f2f24c8d9de1",
+      "hp": 100,
+      "cargo": 0,
+      "position": [
+        600,
+        714
+      ],
+      "start": [
+        604,
+        715
+      ],
+      "in_current_sweep": false,
+      "phase": true,
+      "fog": false,
+      "either": true,
+      "in_remembered_lane": true,
+      "axis_last_seen": 15,
+      "message": "mouse b3d9a133-dff3-41b6-97c8-f2f24c8d9de1 hit by rolling ball at [600 714], damage 75 (HP 25/100)"
+    },
+    {
+      "turn": 46,
+      "mouse": "194bb48b-5e6b-48eb-bbe2-160f2e975776",
+      "hp": 50,
+      "cargo": 1,
+      "position": [
+        607,
+        720
+      ],
+      "start": [
+        607,
+        721
+      ],
+      "in_current_sweep": false,
+      "phase": true,
+      "fog": false,
+      "either": true,
+      "in_remembered_lane": true,
+      "axis_last_seen": 26,
+      "message": "mouse 194bb48b-5e6b-48eb-bbe2-160f2e975776 was crushed by a rolling ball at [607 720] (damage 75)"
+    },
+    {
+      "turn": 135,
+      "mouse": "e1ef367a-580b-4d21-83a3-4335682f7542",
+      "hp": 100,
+      "cargo": 4,
+      "position": [
+        540,
+        583
+      ],
+      "start": [
+        540,
+        579
+      ],
+      "in_current_sweep": false,
+      "phase": true,
+      "fog": false,
+      "either": true,
+      "in_remembered_lane": true,
+      "axis_last_seen": 19,
+      "message": "mouse e1ef367a-580b-4d21-83a3-4335682f7542 hit by rolling ball at [540 583], damage 75 (HP 25/100)"
+    },
+    {
+      "turn": 153,
+      "mouse": "b3d9a133-dff3-41b6-97c8-f2f24c8d9de1",
+      "hp": 100,
+      "cargo": 5,
+      "position": [
+        543,
+        583
+      ],
+      "start": [
+        543,
+        584
+      ],
+      "in_current_sweep": false,
+      "phase": true,
+      "fog": false,
+      "either": true,
+      "in_remembered_lane": true,
+      "axis_last_seen": 16,
+      "message": "mouse b3d9a133-dff3-41b6-97c8-f2f24c8d9de1 hit by rolling ball at [543 583], damage 75 (HP 25/100)"
+    },
+    {
+      "turn": 477,
+      "mouse": "e1ef367a-580b-4d21-83a3-4335682f7542",
+      "hp": 100,
+      "cargo": 4,
+      "position": [
+        544,
+        583
+      ],
+      "start": [
+        544,
+        584
+      ],
+      "in_current_sweep": false,
+      "phase": true,
+      "fog": false,
+      "either": true,
+      "in_remembered_lane": true,
+      "axis_last_seen": 34,
+      "message": "mouse e1ef367a-580b-4d21-83a3-4335682f7542 hit by rolling ball at [544 583], damage 75 (HP 25/100)"
+    },
+    {
+      "turn": 481,
+      "mouse": "e1ef367a-580b-4d21-83a3-4335682f7542",
+      "hp": 25,
+      "cargo": 4,
+      "position": [
+        543,
+        583
+      ],
+      "start": [
+        544,
+        579
+      ],
+      "in_current_sweep": false,
+      "phase": true,
+      "fog": false,
+      "either": true,
+      "in_remembered_lane": true,
+      "axis_last_seen": 38,
+      "message": "mouse e1ef367a-580b-4d21-83a3-4335682f7542 was crushed by a rolling ball at [543 583] (damage 75)"
+    },
+    {
+      "turn": 575,
+      "mouse": "b3d9a133-dff3-41b6-97c8-f2f24c8d9de1",
+      "hp": 100,
+      "cargo": 6,
+      "position": [
+        563,
+        521
+      ],
+      "start": [
+        563,
+        522
+      ],
+      "in_current_sweep": false,
+      "phase": false,
+      "fog": true,
+      "either": true,
+      "in_remembered_lane": true,
+      "axis_last_seen": 2,
+      "message": "mouse b3d9a133-dff3-41b6-97c8-f2f24c8d9de1 hit by rolling ball at [563 521], damage 75 (HP 25/100)"
+    },
+    {
+      "turn": 796,
+      "mouse": "b3d9a133-dff3-41b6-97c8-f2f24c8d9de1",
+      "hp": 100,
+      "cargo": 7,
+      "position": [
+        459,
+        451
+      ],
+      "start": [
+        456,
+        455
+      ],
+      "in_current_sweep": false,
+      "phase": true,
+      "fog": false,
+      "either": true,
+      "in_remembered_lane": true,
+      "axis_last_seen": 7,
+      "message": "mouse b3d9a133-dff3-41b6-97c8-f2f24c8d9de1 hit by rolling ball at [459 451], damage 75 (HP 25/100)"
+    },
+    {
+      "turn": 814,
+      "mouse": "b3d9a133-dff3-41b6-97c8-f2f24c8d9de1",
+      "hp": 50,
+      "cargo": 7,
+      "position": [
+        459,
+        451
+      ],
+      "start": [
+        459,
+        444
+      ],
+      "in_current_sweep": false,
+      "phase": true,
+      "fog": false,
+      "either": true,
+      "in_remembered_lane": true,
+      "axis_last_seen": 17,
+      "message": "mouse b3d9a133-dff3-41b6-97c8-f2f24c8d9de1 was crushed by a rolling ball at [459 451] (damage 75)"
+    }
+  ],
+  "by_signal": {
+    "in_current_sweep": 0,
+    "phase": 8,
+    "fog": 2,
+    "either": 10,
+    "in_remembered_lane": 10
+  }
+}

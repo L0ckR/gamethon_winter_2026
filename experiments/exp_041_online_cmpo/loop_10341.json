@@ -1,0 +1,404 @@
+[
+  {
+    "turn": 79,
+    "position": [
+      187,
+      40
+    ],
+    "previous_result": [
+      {
+        "mouseId": "team20-m1",
+        "action": "move",
+        "alive": true,
+        "completed": true,
+        "reason": "",
+        "position": [
+          187,
+          40
+        ],
+        "facing": "right",
+        "requested": 6,
+        "steps": 6
+      }
+    ],
+    "choice": [
+      {
+        "id": "team20-m1",
+        "kind": "path",
+        "value": [
+          185,
+          45
+        ],
+        "fallback": false
+      }
+    ]
+  },
+  {
+    "turn": 80,
+    "position": [
+      185,
+      45
+    ],
+    "previous_result": [
+      {
+        "mouseId": "team20-m1",
+        "action": "move",
+        "alive": true,
+        "completed": true,
+        "reason": "",
+        "position": [
+          185,
+          45
+        ],
+        "facing": "down",
+        "requested": 7,
+        "steps": 7
+      }
+    ],
+    "choice": [
+      {
+        "id": "team20-m1",
+        "kind": "path",
+        "value": [
+          185,
+          52
+        ],
+        "fallback": false
+      }
+    ]
+  },
+  {
+    "turn": 81,
+    "position": [
+      185,
+      52
+    ],
+    "previous_result": [
+      {
+        "mouseId": "team20-m1",
+        "action": "move",
+        "alive": true,
+        "completed": true,
+        "reason": "",
+        "position": [
+          185,
+          52
+        ],
+        "facing": "down",
+        "requested": 7,
+        "steps": 7
+      }
+    ],
+    "choice": [
+      {
+        "id": "team20-m1",
+        "kind": "path",
+        "value": [
+          185,
+          45
+        ],
+        "fallback": false
+      }
+    ]
+  },
+  {
+    "turn": 82,
+    "position": [
+      185,
+      45
+    ],
+    "previous_result": [
+      {
+        "mouseId": "team20-m1",
+        "action": "move",
+        "alive": true,
+        "completed": true,
+        "reason": "",
+        "position": [
+          185,
+          45
+        ],
+        "facing": "up",
+        "requested": 7,
+        "steps": 7
+      }
+    ],
+    "choice": [
+      {
+        "id": "team20-m1",
+        "kind": "target",
+        "value": "team05-m6",
+        "fallback": false
+      }
+    ]
+  },
+  {
+    "turn": 83,
+    "position": [
+      184,
+      39
+    ],
+    "previous_result": [
+      {
+        "mouseId": "team20-m1",
+        "action": "dash",
+        "alive": true,
+        "completed": true,
+        "reason": "",
+        "position": [
+          184,
+          39
+        ],
+        "facing": "up",
+        "requested": 7,
+        "steps": 7
+      }
+    ],
+    "choice": [
+      {
+        "id": "team20-m1",
+        "kind": "path",
+        "value": [
+          185,
+          45
+        ],
+        "fallback": false
+      }
+    ]
+  },
+  {
+    "turn": 84,
+    "position": [
+      185,
+      45
+    ],
+    "previous_result": [
+      {
+        "mouseId": "team20-m1",
+        "action": "move",
+        "alive": true,
+        "completed": true,
+        "reason": "",
+        "position": [
+          185,
+          45
+        ],
+        "facing": "down",
+        "requested": 7,
+        "steps": 7
+      }
+    ],
+    "choice": [
+      {
+        "id": "team20-m1",
+        "kind": "path",
+        "value": [
+          185,
+          52
+        ],
+        "fallback": false
+      }
+    ]
+  },
+  {
+    "turn": 85,
+    "position": [
+      185,
+      52
+    ],
+    "previous_result": [
+      {
+        "mouseId": "team20-m1",
+        "action": "move",
+        "alive": true,
+        "completed": true,
+        "reason": "",
+        "position": [
+          185,
+          52
+        ],
+        "facing": "down",
+        "requested": 7,
+        "steps": 7
+      }
+    ],
+    "choice": [
+      {
+        "id": "team20-m1",
+        "kind": "path",
+        "value": [
+          185,
+          45
+        ],
+        "fallback": false
+      }
+    ]
+  },
+  {
+    "turn": 86,
+    "position": [
+      185,
+      45
+    ],
+    "previous_result": [
+      {
+        "mouseId": "team20-m1",
+        "action": "move",
+        "alive": true,
+        "completed": true,
+        "reason": "",
+        "position": [
+          185,
+          45
+        ],
+        "facing": "up",
+        "requested": 7,
+        "steps": 7
+      }
+    ],
+    "choice": [
+      {
+        "id": "team20-m1",
+        "kind": "target",
+        "value": "team05-m6",
+        "fallback": false
+      }
+    ]
+  },
+  {
+    "turn": 87,
+    "position": [
+      184,
+      39
+    ],
+    "previous_result": [
+      {
+        "mouseId": "team20-m1",
+        "action": "dash",
+        "alive": true,
+        "completed": true,
+        "reason": "",
+        "position": [
+          184,
+          39
+        ],
+        "facing": "up",
+        "requested": 7,
+        "steps": 7
+      }
+    ],
+    "choice": [
+      {
+        "id": "team20-m1",
+        "kind": "path",
+        "value": [
+          179,
+          37
+        ],
+        "fallback": false
+      }
+    ]
+  },
+  {
+    "turn": 88,
+    "position": [
+      179,
+      37
+    ],
+    "previous_result": [
+      {
+        "mouseId": "team20-m1",
+        "action": "move",
+        "alive": true,
+        "completed": true,
+        "reason": "",
+        "position": [
+          179,
+          37
+        ],
+        "facing": "left",
+        "requested": 7,
+        "steps": 7
+      }
+    ],
+    "choice": [
+      {
+        "id": "team20-m1",
+        "kind": "path",
+        "value": [
+          185,
+          38
+        ],
+        "fallback": false
+      }
+    ]
+  },
+  {
+    "turn": 89,
+    "position": [
+      185,
+      38
+    ],
+    "previous_result": [
+      {
+        "mouseId": "team20-m1",
+        "action": "move",
+        "alive": true,
+        "completed": true,
+        "reason": "",
+        "position": [
+          185,
+          38
+        ],
+        "facing": "down",
+        "requested": 7,
+        "steps": 7
+      }
+    ],
+    "choice": [
+      {
+        "id": "team20-m1",
+        "kind": "path",
+        "value": [
+          185,
+          45
+        ],
+        "fallback": false
+      }
+    ]
+  },
+  {
+    "turn": 90,
+    "position": [
+      185,
+      45
+    ],
+    "previous_result": [
+      {
+        "mouseId": "team20-m1",
+        "action": "move",
+        "alive": true,
+        "completed": true,
+        "reason": "",
+        "position": [
+          185,
+          45
+        ],
+        "facing": "down",
+        "requested": 7,
+        "steps": 7
+      }
+    ],
+    "choice": [
+      {
+        "id": "team20-m1",
+        "kind": "path",
+        "value": [
+          189,
+          44
+        ],
+        "fallback": false
+      }
+    ]
+  }
+]

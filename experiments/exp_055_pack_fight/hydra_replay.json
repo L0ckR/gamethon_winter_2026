@@ -1,0 +1,14 @@
+{
+  "21": {
+    "contact_turns": 183,
+    "dispatch_turns": 87,
+    "dispatched_mice": 114,
+    "focus_turns": 6
+  },
+  "23": {
+    "contact_turns": 111,
+    "dispatch_turns": 52,
+    "dispatched_mice": 70,
+    "focus_turns": 5
+  }
+}

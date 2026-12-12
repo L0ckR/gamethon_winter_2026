@@ -12,3 +12,8 @@ secrets/
 *.log
 /datsescape
 __pycache__/
+
+/.gt-download/
+/.venv/
+/.ruff_cache/
+**/target/

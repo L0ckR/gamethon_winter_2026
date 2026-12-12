@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-12T11:03:21.293918+00:00",
+  "realms": {
+    "dats-escape-test-51": {
+      "teams": 310,
+      "distinct_teams_delivered": 12
+    },
+    "dats-escape-test-50": {
+      "teams": 312,
+      "distinct_teams_delivered": 9
+    },
+    "dats-escape-test-49": {
+      "teams": 301,
+      "distinct_teams_delivered": 12
+    }
+  }
+}

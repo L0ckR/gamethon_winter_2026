@@ -1,0 +1,62 @@
+[
+  {
+    "seed": 20390,
+    "wall_hits": 141,
+    "trap_hits": 44,
+    "healthy_turns": 3505,
+    "healthy_stationary": 1480,
+    "healthy_steps": 9147,
+    "healthy_step_budget": 20119,
+    "evacuated_mice": 0,
+    "delivered_coins": 0,
+    "picked_coins": 44,
+    "coins_from_bags": 0,
+    "dropped_coins": 38,
+    "recalled_coins": 0,
+    "held_end": 6,
+    "delivery_rate": 0.0,
+    "equipment_picked": {
+      "boots": 6,
+      "armor": 8,
+      "cap": 16,
+      "belt": 6
+    },
+    "score": 3,
+    "rank": 7,
+    "won": 0,
+    "kills": 5,
+    "losses": 6,
+    "expeditions": 2,
+    "turn_ms": 25.32252814443281
+  },
+  {
+    "seed": 20491,
+    "wall_hits": 208,
+    "trap_hits": 122,
+    "healthy_turns": 2253,
+    "healthy_stationary": 224,
+    "healthy_steps": 10436,
+    "healthy_step_budget": 14071,
+    "evacuated_mice": 2,
+    "delivered_coins": 14,
+    "picked_coins": 108,
+    "coins_from_bags": 10,
+    "dropped_coins": 80,
+    "recalled_coins": 0,
+    "held_end": 14,
+    "delivery_rate": 0.12962962962962962,
+    "equipment_picked": {
+      "belt": 17,
+      "armor": 21,
+      "boots": 17,
+      "cap": 36
+    },
+    "score": 196,
+    "rank": 5,
+    "won": 0,
+    "kills": 8,
+    "losses": 20,
+    "expeditions": 5,
+    "turn_ms": 17.561792084432252
+  }
+]

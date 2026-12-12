@@ -1,0 +1,249 @@
+{
+  "roundId": "18566-e6c0d3",
+  "turnNo": 4,
+  "nextTurnIn": 1.389,
+  "size": [
+    823,
+    823
+  ],
+  "mice": [
+    {
+      "id": "9e53b4ea-51df-4fa8-b322-1d0fdd35d052",
+      "position": [
+        481,
+        18
+      ],
+      "facing": "up",
+      "hp": 100,
+      "speed": 8,
+      "immunityTurns": 0,
+      "dashCooldown": 0,
+      "pocket": {
+        "cheese": 0,
+        "coins": 0
+      },
+      "equipment": {
+        "boots": 0,
+        "belt": 0,
+        "armor": 0,
+        "cap": 0
+      }
+    },
+    {
+      "id": "c931e3ca-8e99-4165-bb07-7b17c82ee61c",
+      "position": [
+        479,
+        19
+      ],
+      "facing": "up",
+      "hp": 100,
+      "speed": 8,
+      "immunityTurns": 0,
+      "dashCooldown": 0,
+      "pocket": {
+        "cheese": 0,
+        "coins": 0
+      },
+      "equipment": {
+        "boots": 0,
+        "belt": 0,
+        "armor": 0,
+        "cap": 0
+      }
+    },
+    {
+      "id": "762b509d-9f8e-4ba9-b8f8-21d3d26ac052",
+      "position": [
+        479,
+        18
+      ],
+      "facing": "up",
+      "hp": 100,
+      "speed": 8,
+      "immunityTurns": 0,
+      "dashCooldown": 0,
+      "pocket": {
+        "cheese": 0,
+        "coins": 0
+      },
+      "equipment": {
+        "boots": 0,
+        "belt": 0,
+        "armor": 0,
+        "cap": 0
+      }
+    },
+    {
+      "id": "b7b220f9-dbd3-48d2-937a-2c16375f6ace",
+      "position": [
+        480,
+        18
+      ],
+      "facing": "up",
+      "hp": 100,
+      "speed": 8,
+      "immunityTurns": 0,
+      "dashCooldown": 0,
+      "pocket": {
+        "cheese": 0,
+        "coins": 0
+      },
+      "equipment": {
+        "boots": 0,
+        "belt": 0,
+        "armor": 0,
+        "cap": 0
+      }
+    },
+    {
+      "id": "6a9af7bc-093d-4661-9f7e-644b36c3d183",
+      "position": [
+        481,
+        19
+      ],
+      "facing": "up",
+      "hp": 100,
+      "speed": 8,
+      "immunityTurns": 0,
+      "dashCooldown": 0,
+      "pocket": {
+        "cheese": 0,
+        "coins": 0
+      },
+      "equipment": {
+        "boots": 0,
+        "belt": 0,
+        "armor": 0,
+        "cap": 0
+      }
+    },
+    {
+      "id": "929c48ae-938a-440e-95fb-8a3a460a3d4a",
+      "position": [
+        480,
+        19
+      ],
+      "facing": "up",
+      "hp": 100,
+      "speed": 8,
+      "immunityTurns": 0,
+      "dashCooldown": 0,
+      "pocket": {
+        "cheese": 0,
+        "coins": 0
+      },
+      "equipment": {
+        "boots": 0,
+        "belt": 0,
+        "armor": 0,
+        "cap": 0
+      }
+    },
+    {
+      "id": "5f74a0d0-03f0-483e-b0b6-54a511f9b967",
+      "position": [
+        479,
+        17
+      ],
+      "facing": "up",
+      "hp": 100,
+      "speed": 8,
+      "immunityTurns": 0,
+      "dashCooldown": 0,
+      "pocket": {
+        "cheese": 0,
+        "coins": 0
+      },
+      "equipment": {
+        "boots": 0,
+        "belt": 0,
+        "armor": 0,
+        "cap": 0
+      }
+    }
+  ],
+  "walls": [
+    [
+      478,
+      16
+    ],
+    [
+      479,
+      16
+    ],
+    [
+      480,
+      16
+    ],
+    [
+      481,
+      16
+    ],
+    [
+      482,
+      16
+    ],
+    [
+      478,
+      17
+    ],
+    [
+      482,
+      17
+    ],
+    [
+      478,
+      18
+    ],
+    [
+      482,
+      18
+    ],
+    [
+      478,
+      19
+    ],
+    [
+      482,
+      19
+    ]
+  ],
+  "cells": [
+    [
+      479,
+      17
+    ],
+    [
+      480,
+      17
+    ],
+    [
+      481,
+      17
+    ],
+    [
+      479,
+      18
+    ],
+    [
+      480,
+      18
+    ],
+    [
+      481,
+      18
+    ],
+    [
+      479,
+      19
+    ],
+    [
+      480,
+      19
+    ],
+    [
+      481,
+      19
+    ]
+  ]
+}

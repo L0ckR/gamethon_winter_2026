@@ -1,0 +1,2750 @@
+{
+  "latest_revision": {
+    "scope": "Финальная проверенная редакция после изменения выдачи скрытых стационарных ловушек и учёта пройденных клеток в Rust-агенте. Предшествующая редакция сохранена в previous_revision.",
+    "source_sha256": {
+      "sim.rs": "177b5474567e1f91466dd96785e1308df493ed9f1eb7860d6092a7531d22c451",
+      "main.rs": "eddacd74ae20c9f3841123e5020cdeffc8542c21e550ee3f464dbb8ed67ea7e0",
+      "genome.rs": "6ea516c1a9bf3e5fc3310c6fc4a9e14378d8729e63699bc2a44a42dd18bf2957",
+      "agent.rs": "c6a89af2682f6f515cc92b48455ac8d10bb1018870381c8e6e5badc1938ac369"
+    },
+    "core_tests_passed": 15,
+    "release_locked": true,
+    "one_step": {
+      "move": {
+        "python": {
+          "x": 56,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "rust": {
+          "x": 56,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "passed": true
+      },
+      "heal": {
+        "python": {
+          "x": 55,
+          "y": 55,
+          "hp": 75,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "rust": {
+          "x": 55,
+          "y": 55,
+          "hp": 75,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "passed": true
+      },
+      "dash_adjacent": {
+        "python": {
+          "x": 55,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 56,
+          "other_y": 55,
+          "other_hp": 50,
+          "score": 0
+        },
+        "rust": {
+          "x": 55,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 56,
+          "other_y": 55,
+          "other_hp": 50,
+          "score": 0
+        },
+        "passed": true
+      },
+      "dash_runup": {
+        "python": {
+          "x": 56,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 57,
+          "other_y": 55,
+          "other_hp": 50,
+          "score": 0
+        },
+        "rust": {
+          "x": 56,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 57,
+          "other_y": 55,
+          "other_hp": 50,
+          "score": 0
+        },
+        "passed": true
+      },
+      "contested": {
+        "python": {
+          "x": 55,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 57,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "rust": {
+          "x": 55,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 57,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "passed": true
+      },
+      "swap": {
+        "python": {
+          "x": 56,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 55,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "rust": {
+          "x": 56,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 55,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "passed": true
+      },
+      "spawn_delay": {
+        "python": {
+          "x": 55,
+          "y": 55,
+          "hp": 90,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "rust": {
+          "x": 55,
+          "y": 55,
+          "hp": 90,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "passed": true
+      },
+      "hatch_standing": {
+        "python": {
+          "x": 55,
+          "y": 55,
+          "hp": 50,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "rust": {
+          "x": 55,
+          "y": 55,
+          "hp": 50,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "passed": true
+      },
+      "hatch_enter": {
+        "python": {
+          "x": 56,
+          "y": 55,
+          "hp": 50,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "rust": {
+          "x": 56,
+          "y": 55,
+          "hp": 50,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "passed": true
+      },
+      "teleport": {
+        "python": {
+          "x": 61,
+          "y": 50,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "rust": {
+          "x": 64,
+          "y": 51,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "passed": true
+      },
+      "boots": {
+        "python": {
+          "x": 56,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 1,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "rust": {
+          "x": 56,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 1,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "passed": true
+      },
+      "exit": {
+        "python": {
+          "x": 56,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 0,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 31
+        },
+        "rust": {
+          "x": 56,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 0,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 31
+        },
+        "passed": true
+      },
+      "exit_cross": {
+        "python": {
+          "x": 57,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "rust": {
+          "x": 57,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "passed": true
+      },
+      "dash_hidden": {
+        "python": {
+          "x": 55,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 58,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "rust": {
+          "x": 57,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 58,
+          "other_y": 55,
+          "other_hp": 50,
+          "score": 0
+        },
+        "passed": false
+      }
+    },
+    "teleport_distances": {
+      "py": [
+        7.071,
+        7.28,
+        2.828,
+        2.236,
+        8.062,
+        8.944,
+        9.0,
+        3.606,
+        6.403,
+        9.434,
+        4.123,
+        9.434,
+        6.083,
+        10.0,
+        6.708,
+        9.22,
+        6.0,
+        8.544,
+        10.0,
+        5.657,
+        5.0,
+        9.434,
+        10.0,
+        2.828,
+        2.236,
+        4.243,
+        7.071,
+        7.81,
+        7.616,
+        9.899,
+        9.055,
+        9.22
+      ],
+      "rs": [
+        8.944,
+        9.487,
+        1.414,
+        7.616,
+        7.81,
+        9.22,
+        6.403,
+        3.606,
+        6.325,
+        6.708,
+        8.246,
+        3.606,
+        2.236,
+        4.123,
+        1.414,
+        9.849,
+        4.243,
+        2.0,
+        6.708,
+        9.22,
+        1.414,
+        4.123,
+        7.0,
+        3.162,
+        7.616,
+        5.0,
+        8.544,
+        7.81,
+        9.22,
+        6.403,
+        7.28,
+        4.123
+      ]
+    },
+    "fixed_seed_gen1_repeats": [
+      {
+        "fitness": 1093.8,
+        "mean_score": 1121.0,
+        "mean_evac_mice": 14.0,
+        "mean_evac_coins": 78.0,
+        "mean_deaths": 14.0,
+        "mean_ball_hits": 10.0,
+        "mean_caps_spent": 0.0,
+        "mean_ball_deaths": 2.0,
+        "mean_kills": 0.0,
+        "mean_walls": 530.0,
+        "mean_coll0": 2.0
+      },
+      {
+        "fitness": 1093.8,
+        "mean_score": 1121.0,
+        "mean_evac_mice": 14.0,
+        "mean_evac_coins": 78.0,
+        "mean_deaths": 14.0,
+        "mean_ball_hits": 10.0,
+        "mean_caps_spent": 0.0,
+        "mean_ball_deaths": 2.0,
+        "mean_kills": 0.0,
+        "mean_walls": 530.0,
+        "mean_coll0": 2.0
+      },
+      {
+        "fitness": 1093.8,
+        "mean_score": 1121.0,
+        "mean_evac_mice": 14.0,
+        "mean_evac_coins": 78.0,
+        "mean_deaths": 14.0,
+        "mean_ball_hits": 10.0,
+        "mean_caps_spent": 0.0,
+        "mean_ball_deaths": 2.0,
+        "mean_kills": 0.0,
+        "mean_walls": 530.0,
+        "mean_coll0": 2.0
+      }
+    ],
+    "current_rust_full_matches": [
+      {
+        "binary": "full_vision",
+        "genome": "latest",
+        "seed": 95701,
+        "rep": 1,
+        "stats": {
+          "fitness": 691.4,
+          "mean_score": 721.0,
+          "mean_evac_mice": 9.0,
+          "mean_evac_coins": 51.0,
+          "mean_deaths": 17.0,
+          "mean_ball_hits": 14.0,
+          "mean_caps_spent": 1.0,
+          "mean_ball_deaths": 2.0,
+          "mean_kills": 0.0,
+          "mean_walls": 621.0,
+          "mean_coll0": 2.0
+        }
+      },
+      {
+        "binary": "full_vision",
+        "genome": "latest",
+        "seed": 95702,
+        "rep": 1,
+        "stats": {
+          "fitness": 1006.2,
+          "mean_score": 1035.0,
+          "mean_evac_mice": 12.0,
+          "mean_evac_coins": 72.0,
+          "mean_deaths": 16.0,
+          "mean_ball_hits": 20.0,
+          "mean_caps_spent": 0.0,
+          "mean_ball_deaths": 2.0,
+          "mean_kills": 1.0,
+          "mean_walls": 583.0,
+          "mean_coll0": 4.0
+        }
+      },
+      {
+        "binary": "full_vision",
+        "genome": "latest",
+        "seed": 95703,
+        "rep": 1,
+        "stats": {
+          "fitness": 865.0,
+          "mean_score": 917.0,
+          "mean_evac_mice": 12.0,
+          "mean_evac_coins": 64.0,
+          "mean_deaths": 15.0,
+          "mean_ball_hits": 15.0,
+          "mean_caps_spent": 1.0,
+          "mean_ball_deaths": 5.0,
+          "mean_kills": 0.0,
+          "mean_walls": 659.0,
+          "mean_coll0": 29.0
+        }
+      },
+      {
+        "binary": "full_vision",
+        "genome": "latest",
+        "seed": 95704,
+        "rep": 1,
+        "stats": {
+          "fitness": 1219.4,
+          "mean_score": 1261.0,
+          "mean_evac_mice": 15.0,
+          "mean_evac_coins": 87.0,
+          "mean_deaths": 12.0,
+          "mean_ball_hits": 18.0,
+          "mean_caps_spent": 4.0,
+          "mean_ball_deaths": 4.0,
+          "mean_kills": 0.0,
+          "mean_walls": 541.0,
+          "mean_coll0": 126.0
+        }
+      },
+      {
+        "binary": "only_walls",
+        "genome": "latest",
+        "seed": 95701,
+        "rep": 1,
+        "stats": {
+          "fitness": 691.4,
+          "mean_score": 721.0,
+          "mean_evac_mice": 9.0,
+          "mean_evac_coins": 51.0,
+          "mean_deaths": 17.0,
+          "mean_ball_hits": 14.0,
+          "mean_caps_spent": 1.0,
+          "mean_ball_deaths": 2.0,
+          "mean_kills": 0.0,
+          "mean_walls": 621.0,
+          "mean_coll0": 2.0
+        }
+      },
+      {
+        "binary": "only_walls",
+        "genome": "latest",
+        "seed": 95702,
+        "rep": 1,
+        "stats": {
+          "fitness": 1006.2,
+          "mean_score": 1035.0,
+          "mean_evac_mice": 12.0,
+          "mean_evac_coins": 72.0,
+          "mean_deaths": 16.0,
+          "mean_ball_hits": 20.0,
+          "mean_caps_spent": 0.0,
+          "mean_ball_deaths": 2.0,
+          "mean_kills": 1.0,
+          "mean_walls": 583.0,
+          "mean_coll0": 4.0
+        }
+      },
+      {
+        "binary": "only_walls",
+        "genome": "latest",
+        "seed": 95703,
+        "rep": 1,
+        "stats": {
+          "fitness": 865.0,
+          "mean_score": 917.0,
+          "mean_evac_mice": 12.0,
+          "mean_evac_coins": 64.0,
+          "mean_deaths": 15.0,
+          "mean_ball_hits": 15.0,
+          "mean_caps_spent": 1.0,
+          "mean_ball_deaths": 5.0,
+          "mean_kills": 0.0,
+          "mean_walls": 659.0,
+          "mean_coll0": 29.0
+        }
+      },
+      {
+        "binary": "only_walls",
+        "genome": "latest",
+        "seed": 95704,
+        "rep": 1,
+        "stats": {
+          "fitness": 1219.4,
+          "mean_score": 1261.0,
+          "mean_evac_mice": 15.0,
+          "mean_evac_coins": 87.0,
+          "mean_deaths": 12.0,
+          "mean_ball_hits": 18.0,
+          "mean_caps_spent": 4.0,
+          "mean_ball_deaths": 4.0,
+          "mean_kills": 0.0,
+          "mean_walls": 541.0,
+          "mean_coll0": 126.0
+        }
+      },
+      {
+        "binary": "probe",
+        "genome": "candidate",
+        "seed": 95701,
+        "rep": 1,
+        "stats": {
+          "fitness": 1093.8,
+          "mean_score": 1121.0,
+          "mean_evac_mice": 14.0,
+          "mean_evac_coins": 78.0,
+          "mean_deaths": 14.0,
+          "mean_ball_hits": 10.0,
+          "mean_caps_spent": 0.0,
+          "mean_ball_deaths": 2.0,
+          "mean_kills": 0.0,
+          "mean_walls": 530.0,
+          "mean_coll0": 2.0
+        }
+      },
+      {
+        "binary": "probe",
+        "genome": "candidate",
+        "seed": 95701,
+        "rep": 2,
+        "stats": {
+          "fitness": 1093.8,
+          "mean_score": 1121.0,
+          "mean_evac_mice": 14.0,
+          "mean_evac_coins": 78.0,
+          "mean_deaths": 14.0,
+          "mean_ball_hits": 10.0,
+          "mean_caps_spent": 0.0,
+          "mean_ball_deaths": 2.0,
+          "mean_kills": 0.0,
+          "mean_walls": 530.0,
+          "mean_coll0": 2.0
+        }
+      },
+      {
+        "binary": "probe",
+        "genome": "candidate",
+        "seed": 95701,
+        "rep": 3,
+        "stats": {
+          "fitness": 1093.8,
+          "mean_score": 1121.0,
+          "mean_evac_mice": 14.0,
+          "mean_evac_coins": 78.0,
+          "mean_deaths": 14.0,
+          "mean_ball_hits": 10.0,
+          "mean_caps_spent": 0.0,
+          "mean_ball_deaths": 2.0,
+          "mean_kills": 0.0,
+          "mean_walls": 530.0,
+          "mean_coll0": 2.0
+        }
+      },
+      {
+        "binary": "probe",
+        "genome": "default",
+        "seed": 95701,
+        "rep": 1,
+        "stats": {
+          "fitness": 1157.6,
+          "mean_score": 1176.0,
+          "mean_evac_mice": 15.0,
+          "mean_evac_coins": 81.0,
+          "mean_deaths": 13.0,
+          "mean_ball_hits": 14.0,
+          "mean_caps_spent": 1.0,
+          "mean_ball_deaths": 1.0,
+          "mean_kills": 1.0,
+          "mean_walls": 708.0,
+          "mean_coll0": 16.0
+        }
+      },
+      {
+        "binary": "probe",
+        "genome": "default",
+        "seed": 95702,
+        "rep": 1,
+        "stats": {
+          "fitness": 602.6,
+          "mean_score": 661.0,
+          "mean_evac_mice": 8.0,
+          "mean_evac_coins": 48.0,
+          "mean_deaths": 23.0,
+          "mean_ball_hits": 15.0,
+          "mean_caps_spent": 0.0,
+          "mean_ball_deaths": 5.0,
+          "mean_kills": 0.0,
+          "mean_walls": 408.0,
+          "mean_coll0": 5.0
+        }
+      },
+      {
+        "binary": "probe",
+        "genome": "default",
+        "seed": 95703,
+        "rep": 1,
+        "stats": {
+          "fitness": 1347.4,
+          "mean_score": 1389.0,
+          "mean_evac_mice": 18.0,
+          "mean_evac_coins": 96.0,
+          "mean_deaths": 12.0,
+          "mean_ball_hits": 14.0,
+          "mean_caps_spent": 1.0,
+          "mean_ball_deaths": 4.0,
+          "mean_kills": 0.0,
+          "mean_walls": 653.0,
+          "mean_coll0": 3.0
+        }
+      },
+      {
+        "binary": "probe",
+        "genome": "default",
+        "seed": 95704,
+        "rep": 1,
+        "stats": {
+          "fitness": 1862.2,
+          "mean_score": 1879.0,
+          "mean_evac_mice": 22.0,
+          "mean_evac_coins": 128.0,
+          "mean_deaths": 11.0,
+          "mean_ball_hits": 19.0,
+          "mean_caps_spent": 0.0,
+          "mean_ball_deaths": 1.0,
+          "mean_kills": 0.0,
+          "mean_walls": 656.0,
+          "mean_coll0": 1.0
+        }
+      },
+      {
+        "binary": "probe",
+        "genome": "latest",
+        "seed": 95701,
+        "rep": 1,
+        "stats": {
+          "fitness": 836.6,
+          "mean_score": 879.0,
+          "mean_evac_mice": 11.0,
+          "mean_evac_coins": 61.0,
+          "mean_deaths": 13.0,
+          "mean_ball_hits": 12.0,
+          "mean_caps_spent": 0.0,
+          "mean_ball_deaths": 4.0,
+          "mean_kills": 1.0,
+          "mean_walls": 636.0,
+          "mean_coll0": 1.0
+        }
+      },
+      {
+        "binary": "probe",
+        "genome": "latest",
+        "seed": 95702,
+        "rep": 1,
+        "stats": {
+          "fitness": 665.6,
+          "mean_score": 728.0,
+          "mean_evac_mice": 9.0,
+          "mean_evac_coins": 55.0,
+          "mean_deaths": 28.0,
+          "mean_ball_hits": 20.0,
+          "mean_caps_spent": 2.0,
+          "mean_ball_deaths": 5.0,
+          "mean_kills": 0.0,
+          "mean_walls": 525.0,
+          "mean_coll0": 5.0
+        }
+      },
+      {
+        "binary": "probe",
+        "genome": "latest",
+        "seed": 95703,
+        "rep": 1,
+        "stats": {
+          "fitness": 917.8,
+          "mean_score": 961.0,
+          "mean_evac_mice": 13.0,
+          "mean_evac_coins": 67.0,
+          "mean_deaths": 14.0,
+          "mean_ball_hits": 7.0,
+          "mean_caps_spent": 0.0,
+          "mean_ball_deaths": 4.0,
+          "mean_kills": 0.0,
+          "mean_walls": 646.0,
+          "mean_coll0": 30.0
+        }
+      },
+      {
+        "binary": "probe",
+        "genome": "latest",
+        "seed": 95704,
+        "rep": 1,
+        "stats": {
+          "fitness": 1185.0,
+          "mean_score": 1229.0,
+          "mean_evac_mice": 14.0,
+          "mean_evac_coins": 86.0,
+          "mean_deaths": 15.0,
+          "mean_ball_hits": 22.0,
+          "mean_caps_spent": 0.0,
+          "mean_ball_deaths": 4.0,
+          "mean_kills": 0.0,
+          "mean_walls": 548.0,
+          "mean_coll0": 1.0
+        }
+      }
+    ],
+    "current_rust_means": {
+      "probe_latest": {
+        "fitness": 901.25,
+        "mean_score": 949.25,
+        "mean_evac_mice": 11.75,
+        "mean_evac_coins": 67.25,
+        "mean_deaths": 17.5,
+        "mean_ball_hits": 15.25,
+        "mean_caps_spent": 0.5,
+        "mean_ball_deaths": 4.25,
+        "mean_kills": 0.25,
+        "mean_walls": 588.75,
+        "mean_coll0": 9.25
+      },
+      "probe_default": {
+        "fitness": 1242.45,
+        "mean_score": 1276.25,
+        "mean_evac_mice": 15.75,
+        "mean_evac_coins": 88.25,
+        "mean_deaths": 14.75,
+        "mean_ball_hits": 15.5,
+        "mean_caps_spent": 0.5,
+        "mean_ball_deaths": 2.75,
+        "mean_kills": 0.25,
+        "mean_walls": 606.25,
+        "mean_coll0": 6.25
+      },
+      "full_vision_latest": {
+        "fitness": 945.5,
+        "mean_score": 983.5,
+        "mean_evac_mice": 12.0,
+        "mean_evac_coins": 68.5,
+        "mean_deaths": 15.0,
+        "mean_ball_hits": 16.75,
+        "mean_caps_spent": 1.5,
+        "mean_ball_deaths": 3.25,
+        "mean_kills": 0.25,
+        "mean_walls": 601.0,
+        "mean_coll0": 40.25
+      },
+      "only_walls_latest": {
+        "fitness": 945.5,
+        "mean_score": 983.5,
+        "mean_evac_mice": 12.0,
+        "mean_evac_coins": 68.5,
+        "mean_deaths": 15.0,
+        "mean_ball_hits": 16.75,
+        "mean_caps_spent": 1.5,
+        "mean_ball_deaths": 3.25,
+        "mean_kills": 0.25,
+        "mean_walls": 601.0,
+        "mean_coll0": 40.25
+      }
+    },
+    "current_rust_gen6_higher_score_than_baseline": 1,
+    "observation_fixture": [
+      {
+        "seen_hatches_or_teleports": 0,
+        "seen_balls": 1
+      },
+      {
+        "observed_bag_coins": 4
+      }
+    ],
+    "rust_initial_worlds": [
+      {
+        "seed": 95701,
+        "spawn_zones": 36,
+        "balls": 199,
+        "ground_coin_tiles": 1400,
+        "moving_orders_fast": 140,
+        "fast_commands_through_visible_wall": 101,
+        "same_bot_full_commands_through_visible_wall": 0,
+        "fast_visible_wall_entries": 0,
+        "full_visible_wall_entries": 281,
+        "teams_with_full_walls": 20
+      },
+      {
+        "seed": 95702,
+        "spawn_zones": 36,
+        "balls": 227,
+        "ground_coin_tiles": 1362,
+        "moving_orders_fast": 140,
+        "fast_commands_through_visible_wall": 92,
+        "same_bot_full_commands_through_visible_wall": 0,
+        "fast_visible_wall_entries": 0,
+        "full_visible_wall_entries": 294,
+        "teams_with_full_walls": 20
+      },
+      {
+        "seed": 95703,
+        "spawn_zones": 36,
+        "balls": 218,
+        "ground_coin_tiles": 1492,
+        "moving_orders_fast": 139,
+        "fast_commands_through_visible_wall": 94,
+        "same_bot_full_commands_through_visible_wall": 0,
+        "fast_visible_wall_entries": 0,
+        "full_visible_wall_entries": 285,
+        "teams_with_full_walls": 20
+      },
+      {
+        "seed": 95704,
+        "spawn_zones": 36,
+        "balls": 204,
+        "ground_coin_tiles": 1904,
+        "moving_orders_fast": 140,
+        "fast_commands_through_visible_wall": 104,
+        "same_bot_full_commands_through_visible_wall": 0,
+        "fast_visible_wall_entries": 0,
+        "full_visible_wall_entries": 287,
+        "teams_with_full_walls": 20
+      }
+    ],
+    "reference_initial_worlds": [
+      {
+        "seed": 95701,
+        "spawn_zones": 74,
+        "balls": 239,
+        "ground_coin_tiles": 723,
+        "carve_spokes": false
+      },
+      {
+        "seed": 95702,
+        "spawn_zones": 71,
+        "balls": 228,
+        "ground_coin_tiles": 554,
+        "carve_spokes": false
+      },
+      {
+        "seed": 95703,
+        "spawn_zones": 71,
+        "balls": 235,
+        "ground_coin_tiles": 459,
+        "carve_spokes": false
+      },
+      {
+        "seed": 95704,
+        "spawn_zones": 90,
+        "balls": 228,
+        "ground_coin_tiles": 635,
+        "carve_spokes": false
+      },
+      {
+        "observed_bag_coins": 0
+      }
+    ],
+    "server_log_replay_old_genome": {
+      "genome": "Тот же gen1, что в предыдущей проверке",
+      "source": "experiments/live_logs/dats-escape-test-44_exp_057_red_city_20261212_111717.jsonl",
+      "observations": 96,
+      "decisions": 339,
+      "exact_matches": 130,
+      "first_cell_matches_including_empty": 248,
+      "action_type_matches": 338
+    },
+    "restart": {
+      "log": [
+        "[RUST-GA] Restored saved best_params.json | fixed-VAL8 fit=739.6 sc=769.8 evacM=9.25 D=16.4 ballD=2.13 K=0.8",
+        "[RUST-GA] Starting on 16 threads | pop=24 | 52 genes | 823x823 squad_size=7 25-teams x 900t",
+        "[RUST-GA gen=001] dt=122.7s div=0.284 fit=1980.5 sc=2002.3 evacM=26.33 evacC=135.7 D=14.0 ballD=1.33 caps=0.00 K=0.0 walls=260 coll0=54",
+        "[RUST-VAL8 gen=001] val_fit=1634.1 sc=1667.4 evacM=22.00 evacC=114.8 D=14.1 ballD=2.75 caps=0.25 K=0.2 walls=342",
+        "[RUST-GA] --oneshot complete, exiting cleanly."
+      ],
+      "before": {
+        "gen": 6,
+        "sha256": "73a3e232544092a1744cc71b53b541b6a016443628758541c9558efe51236c00",
+        "fitness": 2548.0
+      },
+      "after": {
+        "gen": 1,
+        "sha256": "6b397fdd3a57cbd947a6a395fe59b0191fa50ec9ba3bd36c6bed885a7a9662be",
+        "fitness": 1634.08
+      }
+    },
+    "tested_genome_snapshot": {
+      "sha256": "73a3e232544092a1744cc71b53b541b6a016443628758541c9558efe51236c00",
+      "gen": 6,
+      "engine": "rust_ga",
+      "val_stats": {
+        "fitness": 2548.0,
+        "mean_score": 2560.5,
+        "mean_evac_mice": 32.88,
+        "mean_evac_coins": 169.63,
+        "mean_deaths": 1.88,
+        "mean_ball_hits": 16.38,
+        "mean_caps_spent": 0.88,
+        "mean_ball_deaths": 1.38,
+        "mean_kills": 0.63,
+        "mean_walls": 200.4,
+        "mean_coll0": 3.6
+      },
+      "gen_stats": {
+        "fitness": 2599.4,
+        "mean_score": 2609.0,
+        "mean_evac_mice": 33.0,
+        "mean_evac_coins": 172.33,
+        "mean_deaths": 2.0,
+        "mean_ball_hits": 13.33,
+        "mean_caps_spent": 0.33,
+        "mean_ball_deaths": 1.0,
+        "mean_kills": 1.67,
+        "mean_walls": 245.0,
+        "mean_coll0": 6.0
+      },
+      "params": {
+        "unknown_cost": 1.137,
+        "h_weight": 1.391,
+        "ally_path_penalty": 1.8,
+        "fan_spread_rad": 0.429,
+        "fan_inner_r": 183.761,
+        "fragile_uk_cost": 1.321,
+        "soft_outer_margin": 29.957,
+        "fog_probe_steps": 0,
+        "blocked_corridor_policy": 2,
+        "ball_lookahead_turns": 2,
+        "ball_memory_turns": 4,
+        "ball_lane_memory_turns": 25,
+        "death_zone_turns": 40,
+        "death_zone_radius": 2,
+        "cheese_target": 2,
+        "cap_priority_mult": 1.79,
+        "cheese_priority_mult": 1.613,
+        "belt_priority_mult": 1.824,
+        "boots_priority_mult": 1.317,
+        "bag_priority_mult": 0.941,
+        "cheese_detour_zero": 55,
+        "cheese_detour_one": 22.382,
+        "bag_detour": 23.503,
+        "equip_detour": 41.282,
+        "coin_detour": 12.156,
+        "coin_detour_inner": 11.236,
+        "max_loot_dist": 37,
+        "max_loot_outward_dr": 3.804,
+        "failed_loot_cooldown": 7,
+        "express_coins": 4,
+        "express_r_inner": 147.461,
+        "return_slack_turns": 26,
+        "heal_hp_threshold": 75,
+        "carrier_heal_hp": 50,
+        "surplus_cheese_heal_hp": 50,
+        "enable_combat": true,
+        "focus_fire_joint": false,
+        "armor_strip_2v1": false,
+        "enable_intercept": true,
+        "protect_carrier_fight": true,
+        "escort_radius": 0,
+        "counterdash_policy": 0,
+        "allow_boost_kill": true,
+        "combat_poke_50": false,
+        "spawn_ring_hunt_turns": 15,
+        "carrier_coin_protect": 4,
+        "combat_min_hp": 73,
+        "combat_detour": 13.331,
+        "intercept_max_dist": 6,
+        "recall_min_r": 270,
+        "recall_evac_threshold": 1,
+        "no_progress_reset_turns": 13
+      }
+    },
+    "full_match_setup": {
+      "map_size": 823,
+      "squad_size": 7,
+      "teams": 25,
+      "turns": 900,
+      "seeds": [
+        95701,
+        95702,
+        95703,
+        95704
+      ],
+      "rust_opponents": "4 основателя и 20 FastBot с фиксированным составом для каждой пары.",
+      "python_opponents": "24 соперника из штатного RL_OPP_POOL. Карты и соперники сопоставимы внутри каждого движка.",
+      "full_vision_ab": "Единственное изменение в изолированной копии — для всех 20 FastBot build_obs(5 + fi, true). Даёт полный набор полей, в том числе стены. Причину изменения итогового счёта нельзя приписать изолированно стенам."
+    },
+    "python_full_matches": [
+      {
+        "seed": 95701,
+        "variant": "candidate",
+        "stats": {
+          "score": 459.0,
+          "evac_mice": 5.0,
+          "evac_coins": 35.0,
+          "deaths": 41.0,
+          "ball_hits": 9.0,
+          "caps_spent": 1.0,
+          "real_ball_deaths": 2.0,
+          "kills": 0.0,
+          "fitness": 410.2
+        }
+      },
+      {
+        "seed": 95701,
+        "variant": "default",
+        "stats": {
+          "score": 402.0,
+          "evac_mice": 5.0,
+          "evac_coins": 31.0,
+          "deaths": 35.0,
+          "ball_hits": 8.0,
+          "caps_spent": 1.0,
+          "real_ball_deaths": 2.0,
+          "kills": 2.0,
+          "fitness": 358.0
+        }
+      },
+      {
+        "seed": 95702,
+        "variant": "candidate",
+        "stats": {
+          "score": 0.0,
+          "evac_mice": 0.0,
+          "evac_coins": 0.0,
+          "deaths": 48.0,
+          "ball_hits": 8.0,
+          "caps_spent": 1.0,
+          "real_ball_deaths": 2.0,
+          "kills": 0.0,
+          "fitness": -54.4
+        }
+      },
+      {
+        "seed": 95702,
+        "variant": "default",
+        "stats": {
+          "score": 58.0,
+          "evac_mice": 1.0,
+          "evac_coins": 5.0,
+          "deaths": 57.0,
+          "ball_hits": 4.0,
+          "caps_spent": 0.0,
+          "real_ball_deaths": 1.0,
+          "kills": 5.0,
+          "fitness": 4.4
+        }
+      },
+      {
+        "seed": 95703,
+        "variant": "candidate",
+        "stats": {
+          "score": 269.0,
+          "evac_mice": 3.0,
+          "evac_coins": 19.0,
+          "deaths": 39.0,
+          "ball_hits": 9.0,
+          "caps_spent": 0.0,
+          "real_ball_deaths": 3.0,
+          "kills": 3.0,
+          "fitness": 213.8
+        }
+      },
+      {
+        "seed": 95703,
+        "variant": "default",
+        "stats": {
+          "score": 520.0,
+          "evac_mice": 6.0,
+          "evac_coins": 38.0,
+          "deaths": 26.0,
+          "ball_hits": 12.0,
+          "caps_spent": 0.0,
+          "real_ball_deaths": 2.0,
+          "kills": 4.0,
+          "fitness": 483.2
+        }
+      },
+      {
+        "seed": 95704,
+        "variant": "candidate",
+        "stats": {
+          "score": 91.0,
+          "evac_mice": 1.0,
+          "evac_coins": 7.0,
+          "deaths": 41.0,
+          "ball_hits": 10.0,
+          "caps_spent": 0.0,
+          "real_ball_deaths": 5.0,
+          "kills": 3.0,
+          "fitness": 18.2
+        }
+      },
+      {
+        "seed": 95704,
+        "variant": "default",
+        "stats": {
+          "score": 58.0,
+          "evac_mice": 1.0,
+          "evac_coins": 5.0,
+          "deaths": 41.0,
+          "ball_hits": 2.0,
+          "caps_spent": 0.0,
+          "real_ball_deaths": 0.0,
+          "kills": 0.0,
+          "fitness": 25.2
+        }
+      }
+    ],
+    "python_means": {
+      "candidate": {
+        "score": 204.75,
+        "evac_mice": 2.25,
+        "evac_coins": 15.25,
+        "deaths": 42.25,
+        "ball_hits": 9.0,
+        "caps_spent": 0.5,
+        "real_ball_deaths": 3.0,
+        "kills": 1.5,
+        "fitness": 146.95
+      },
+      "default": {
+        "score": 259.5,
+        "evac_mice": 3.25,
+        "evac_coins": 19.75,
+        "deaths": 39.75,
+        "ball_hits": 6.5,
+        "caps_spent": 0.25,
+        "real_ball_deaths": 1.25,
+        "kills": 2.75,
+        "fitness": 217.7
+      }
+    },
+    "python_gen6_higher_score_than_baseline": 2,
+    "probe_details": {
+      "fast_bot_starts": "Четыре карты. По 20 FastBot на каждой карте. На первом ходу каждому боту дали по очереди сокращённое и полное наблюдение той же позиции с одним seed решения. Проверили пересечение маршрута со стенами, видимыми в полном наблюдении.",
+      "dash_hidden": "Позиция атакующего (55,55), цель (58,55), стена (56,55). В обоих движках цель скрыта от атакующего. В команду явно подставлен ID скрытой цели и путь в обход стены. Штатные политики проверяют seen_by перед выдачей команды.",
+      "bag": "У соседней клетки есть видимый мешок с четырьмя монетами. Python открыл агенту ноль монет, Rust четыре."
+    },
+    "trap_visibility_ablation_val8": {
+      "gen6_old_sim_old_agent": 2548.0,
+      "gen6_new_sim_old_agent": {
+        "fitness": 1484.0,
+        "mean_score": 1523.5,
+        "mean_evac_mice": 19.5,
+        "mean_evac_coins": 105.375,
+        "mean_deaths": 16.875,
+        "mean_ball_hits": 16.625,
+        "mean_caps_spent": 0.25,
+        "mean_ball_deaths": 3.25,
+        "mean_kills": 0.25,
+        "mean_walls": 173.625,
+        "mean_coll0": 1.5
+      },
+      "gen6_new_sim_old_agent_rows": [
+        {
+          "fitness": 1364.6,
+          "mean_score": 1403.0,
+          "mean_evac_mice": 17.0,
+          "mean_evac_coins": 97.0,
+          "mean_deaths": 18.0,
+          "mean_ball_hits": 15.0,
+          "mean_caps_spent": 0.0,
+          "mean_ball_deaths": 3.0,
+          "mean_kills": 0.0,
+          "mean_walls": 194.0,
+          "mean_coll0": 0.0
+        },
+        {
+          "fitness": 1375.4,
+          "mean_score": 1413.0,
+          "mean_evac_mice": 17.0,
+          "mean_evac_coins": 99.0,
+          "mean_deaths": 17.0,
+          "mean_ball_hits": 7.0,
+          "mean_caps_spent": 0.0,
+          "mean_ball_deaths": 3.0,
+          "mean_kills": 0.0,
+          "mean_walls": 174.0,
+          "mean_coll0": 2.0
+        },
+        {
+          "fitness": 2259.4,
+          "mean_score": 2297.0,
+          "mean_evac_mice": 30.0,
+          "mean_evac_coins": 154.0,
+          "mean_deaths": 7.0,
+          "mean_ball_hits": 15.0,
+          "mean_caps_spent": 0.0,
+          "mean_ball_deaths": 4.0,
+          "mean_kills": 0.0,
+          "mean_walls": 124.0,
+          "mean_coll0": 1.0
+        },
+        {
+          "fitness": 1503.6,
+          "mean_score": 1550.0,
+          "mean_evac_mice": 21.0,
+          "mean_evac_coins": 109.0,
+          "mean_deaths": 18.0,
+          "mean_ball_hits": 18.0,
+          "mean_caps_spent": 1.0,
+          "mean_ball_deaths": 4.0,
+          "mean_kills": 2.0,
+          "mean_walls": 161.0,
+          "mean_coll0": 3.0
+        },
+        {
+          "fitness": 2102.6,
+          "mean_score": 2137.0,
+          "mean_evac_mice": 27.0,
+          "mean_evac_coins": 147.0,
+          "mean_deaths": 13.0,
+          "mean_ball_hits": 14.0,
+          "mean_caps_spent": 0.0,
+          "mean_ball_deaths": 3.0,
+          "mean_kills": 0.0,
+          "mean_walls": 213.0,
+          "mean_coll0": 0.0
+        },
+        {
+          "fitness": 455.2,
+          "mean_score": 488.0,
+          "mean_evac_mice": 7.0,
+          "mean_evac_coins": 37.0,
+          "mean_deaths": 31.0,
+          "mean_ball_hits": 12.0,
+          "mean_caps_spent": 0.0,
+          "mean_ball_deaths": 1.0,
+          "mean_kills": 0.0,
+          "mean_walls": 141.0,
+          "mean_coll0": 0.0
+        },
+        {
+          "fitness": 1476.2,
+          "mean_score": 1537.0,
+          "mean_evac_mice": 19.0,
+          "mean_evac_coins": 106.0,
+          "mean_deaths": 16.0,
+          "mean_ball_hits": 30.0,
+          "mean_caps_spent": 1.0,
+          "mean_ball_deaths": 6.0,
+          "mean_kills": 0.0,
+          "mean_walls": 227.0,
+          "mean_coll0": 4.0
+        },
+        {
+          "fitness": 1335.0,
+          "mean_score": 1363.0,
+          "mean_evac_mice": 18.0,
+          "mean_evac_coins": 94.0,
+          "mean_deaths": 15.0,
+          "mean_ball_hits": 22.0,
+          "mean_caps_spent": 0.0,
+          "mean_ball_deaths": 2.0,
+          "mean_kills": 0.0,
+          "mean_walls": 155.0,
+          "mean_coll0": 2.0
+        }
+      ],
+      "gen6_new_sim_new_agent_restored_val8": "[RUST-GA] Restored saved best_params.json | fixed-VAL8 fit=739.6 sc=769.8 evacM=9.25 D=16.4 ballD=2.13 K=0.8",
+      "description": "Одни и те же gen6, 8 seed и фиксированные основатели. Средняя колонка использует новую выдачу скрытых ловушек со старым планировщиком. Последняя добавляет память безопасного пути, штраф за непроверенные клетки и коррекцию памяти телепортов."
+    },
+    "production_process_check": {
+      "observed": [
+        {
+          "pid": 662792,
+          "sha256": "46a3c00c44c7eb6bcf0719dd108fdc79fe182ec79fec4878926a7f7d2c786d59"
+        }
+      ],
+      "checked_release_sha256": "46a3c00c44c7eb6bcf0719dd108fdc79fe182ec79fec4878926a7f7d2c786d59",
+      "disk_sha256": "46a3c00c44c7eb6bcf0719dd108fdc79fe182ec79fec4878926a7f7d2c786d59"
+    }
+  },
+  "previous_revision": {
+    "checked": "2026-12-12, Москва",
+    "source_sha256": {
+      "agent.rs": "7839282f4cb50436539309284dca0d7f6c7330d73e64d62f991c8aa213990f3f",
+      "genome.rs": "6ea516c1a9bf3e5fc3310c6fc4a9e14378d8729e63699bc2a44a42dd18bf2957",
+      "main.rs": "eddacd74ae20c9f3841123e5020cdeffc8542c21e550ee3f464dbb8ed67ea7e0",
+      "sim.rs": "bc67173dd6c6a4bef7f69706811b8df6b999384286783c5fdd150fccc2b11bc2"
+    },
+    "build": {
+      "release_locked": true,
+      "tests_passed": 15,
+      "debug_full_seed_95701": {
+        "fitness": 1655.2,
+        "mean_score": 1664.0,
+        "mean_evac_mice": 20.0,
+        "mean_evac_coins": 110.0,
+        "mean_deaths": 1.0,
+        "mean_ball_hits": 13.0,
+        "mean_caps_spent": 1.0,
+        "mean_ball_deaths": 1.0,
+        "mean_kills": 0.0,
+        "mean_walls": 218.0,
+        "mean_coll0": 0.0
+      }
+    },
+    "candidate_checkpoint": {
+      "sha256": "73a3e232544092a1744cc71b53b541b6a016443628758541c9558efe51236c00",
+      "gen": 6,
+      "engine": "rust_ga",
+      "val_stats": {
+        "fitness": 2548.0,
+        "mean_score": 2560.5,
+        "mean_evac_mice": 32.88,
+        "mean_evac_coins": 169.63,
+        "mean_deaths": 1.88,
+        "mean_ball_hits": 16.38,
+        "mean_caps_spent": 0.88,
+        "mean_ball_deaths": 1.38,
+        "mean_kills": 0.63,
+        "mean_walls": 200.4,
+        "mean_coll0": 3.6
+      },
+      "gen_stats": {
+        "fitness": 2599.4,
+        "mean_score": 2609.0,
+        "mean_evac_mice": 33.0,
+        "mean_evac_coins": 172.33,
+        "mean_deaths": 2.0,
+        "mean_ball_hits": 13.33,
+        "mean_caps_spent": 0.33,
+        "mean_ball_deaths": 1.0,
+        "mean_kills": 1.67,
+        "mean_walls": 245.0,
+        "mean_coll0": 6.0
+      },
+      "params": {
+        "unknown_cost": 1.137,
+        "h_weight": 1.391,
+        "ally_path_penalty": 1.8,
+        "fan_spread_rad": 0.429,
+        "fan_inner_r": 183.761,
+        "fragile_uk_cost": 1.321,
+        "soft_outer_margin": 29.957,
+        "fog_probe_steps": 0,
+        "blocked_corridor_policy": 2,
+        "ball_lookahead_turns": 2,
+        "ball_memory_turns": 4,
+        "ball_lane_memory_turns": 25,
+        "death_zone_turns": 40,
+        "death_zone_radius": 2,
+        "cheese_target": 2,
+        "cap_priority_mult": 1.79,
+        "cheese_priority_mult": 1.613,
+        "belt_priority_mult": 1.824,
+        "boots_priority_mult": 1.317,
+        "bag_priority_mult": 0.941,
+        "cheese_detour_zero": 55,
+        "cheese_detour_one": 22.382,
+        "bag_detour": 23.503,
+        "equip_detour": 41.282,
+        "coin_detour": 12.156,
+        "coin_detour_inner": 11.236,
+        "max_loot_dist": 37,
+        "max_loot_outward_dr": 3.804,
+        "failed_loot_cooldown": 7,
+        "express_coins": 4,
+        "express_r_inner": 147.461,
+        "return_slack_turns": 26,
+        "heal_hp_threshold": 75,
+        "carrier_heal_hp": 50,
+        "surplus_cheese_heal_hp": 50,
+        "enable_combat": true,
+        "focus_fire_joint": false,
+        "armor_strip_2v1": false,
+        "enable_intercept": true,
+        "protect_carrier_fight": true,
+        "escort_radius": 0,
+        "counterdash_policy": 0,
+        "allow_boost_kill": true,
+        "combat_poke_50": false,
+        "spawn_ring_hunt_turns": 15,
+        "carrier_coin_protect": 4,
+        "combat_min_hp": 73,
+        "combat_detour": 13.331,
+        "intercept_max_dist": 6,
+        "recall_min_r": 270,
+        "recall_evac_threshold": 1,
+        "no_progress_reset_turns": 13
+      }
+    },
+    "fixed_seed_repeat": {
+      "genome": "Сохранённый gen1 из предыдущей проверки",
+      "seed": 95701,
+      "matches": [
+        {
+          "fitness": 1655.2,
+          "mean_score": 1664.0,
+          "mean_evac_mice": 20.0,
+          "mean_evac_coins": 110.0,
+          "mean_deaths": 1.0,
+          "mean_ball_hits": 13.0,
+          "mean_caps_spent": 1.0,
+          "mean_ball_deaths": 1.0,
+          "mean_kills": 0.0,
+          "mean_walls": 218.0,
+          "mean_coll0": 0.0
+        },
+        {
+          "fitness": 1655.2,
+          "mean_score": 1664.0,
+          "mean_evac_mice": 20.0,
+          "mean_evac_coins": 110.0,
+          "mean_deaths": 1.0,
+          "mean_ball_hits": 13.0,
+          "mean_caps_spent": 1.0,
+          "mean_ball_deaths": 1.0,
+          "mean_kills": 0.0,
+          "mean_walls": 218.0,
+          "mean_coll0": 0.0
+        },
+        {
+          "fitness": 1655.2,
+          "mean_score": 1664.0,
+          "mean_evac_mice": 20.0,
+          "mean_evac_coins": 110.0,
+          "mean_deaths": 1.0,
+          "mean_ball_hits": 13.0,
+          "mean_caps_spent": 1.0,
+          "mean_ball_deaths": 1.0,
+          "mean_kills": 0.0,
+          "mean_walls": 218.0,
+          "mean_coll0": 0.0
+        }
+      ],
+      "all_metrics_identical": true
+    },
+    "one_step": {
+      "move": {
+        "python": {
+          "x": 56,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "rust": {
+          "x": 56,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "passed": true
+      },
+      "heal": {
+        "python": {
+          "x": 55,
+          "y": 55,
+          "hp": 75,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "rust": {
+          "x": 55,
+          "y": 55,
+          "hp": 75,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "passed": true
+      },
+      "dash_adjacent": {
+        "python": {
+          "x": 55,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 56,
+          "other_y": 55,
+          "other_hp": 50,
+          "score": 0
+        },
+        "rust": {
+          "x": 55,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 56,
+          "other_y": 55,
+          "other_hp": 50,
+          "score": 0
+        },
+        "passed": true
+      },
+      "dash_runup": {
+        "python": {
+          "x": 56,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 57,
+          "other_y": 55,
+          "other_hp": 50,
+          "score": 0
+        },
+        "rust": {
+          "x": 56,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 57,
+          "other_y": 55,
+          "other_hp": 50,
+          "score": 0
+        },
+        "passed": true
+      },
+      "contested": {
+        "python": {
+          "x": 55,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 57,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "rust": {
+          "x": 55,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 57,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "passed": true
+      },
+      "swap": {
+        "python": {
+          "x": 56,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 55,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "rust": {
+          "x": 56,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 55,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "passed": true
+      },
+      "spawn_delay": {
+        "python": {
+          "x": 55,
+          "y": 55,
+          "hp": 90,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "rust": {
+          "x": 55,
+          "y": 55,
+          "hp": 90,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "passed": true
+      },
+      "hatch_standing": {
+        "python": {
+          "x": 55,
+          "y": 55,
+          "hp": 50,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "rust": {
+          "x": 55,
+          "y": 55,
+          "hp": 50,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "passed": true
+      },
+      "hatch_enter": {
+        "python": {
+          "x": 56,
+          "y": 55,
+          "hp": 50,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "rust": {
+          "x": 56,
+          "y": 55,
+          "hp": 50,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "passed": true
+      },
+      "teleport": {
+        "python": {
+          "x": 61,
+          "y": 50,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "rust": {
+          "x": 64,
+          "y": 51,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "passed": true
+      },
+      "boots": {
+        "python": {
+          "x": 56,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 1,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "rust": {
+          "x": 56,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 1,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "passed": true
+      },
+      "exit": {
+        "python": {
+          "x": 56,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 0,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 31
+        },
+        "rust": {
+          "x": 56,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 0,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 31
+        },
+        "passed": true
+      },
+      "exit_cross": {
+        "python": {
+          "x": 57,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "rust": {
+          "x": 57,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 60,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "passed": true
+      },
+      "dash_hidden": {
+        "python": {
+          "x": 55,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 58,
+          "other_y": 55,
+          "other_hp": 100,
+          "score": 0
+        },
+        "rust": {
+          "x": 57,
+          "y": 55,
+          "hp": 100,
+          "cheese": 0,
+          "boots": 0,
+          "alive": 1,
+          "other_x": 58,
+          "other_y": 55,
+          "other_hp": 50,
+          "score": 0
+        },
+        "passed": false
+      }
+    },
+    "teleport_distances": {
+      "py": [
+        7.071,
+        7.28,
+        2.828,
+        2.236,
+        8.062,
+        8.944,
+        9.0,
+        3.606,
+        6.403,
+        9.434,
+        4.123,
+        9.434,
+        6.083,
+        10.0,
+        6.708,
+        9.22,
+        6.0,
+        8.544,
+        10.0,
+        5.657,
+        5.0,
+        9.434,
+        10.0,
+        2.828,
+        2.236,
+        4.243,
+        7.071,
+        7.81,
+        7.616,
+        9.899,
+        9.055,
+        9.22
+      ],
+      "rs": [
+        8.944,
+        9.487,
+        1.414,
+        7.616,
+        7.81,
+        9.22,
+        6.403,
+        3.606,
+        6.325,
+        6.708,
+        8.246,
+        3.606,
+        2.236,
+        4.123,
+        1.414,
+        9.849,
+        4.243,
+        2.0,
+        6.708,
+        9.22,
+        1.414,
+        4.123,
+        7.0,
+        3.162,
+        7.616,
+        5.0,
+        8.544,
+        7.81,
+        9.22,
+        6.403,
+        7.28,
+        4.123
+      ]
+    },
+    "startup_restarts": [
+      {
+        "actual_GA_main_with_temp_output_directory": [
+          "[RUST-GA] Restored saved best_params.json | fixed-VAL8 fit=2548.0 sc=2560.5 evacM=32.88 D=1.9 ballD=1.38 K=0.6",
+          "[RUST-GA] Starting on 16 threads | pop=24 | 52 genes | 823x823 squad_size=7 25-teams x 900t",
+          "[RUST-GA gen=001] dt=84.4s div=0.284 fit=2848.9 sc=2872.7 evacM=37.00 evacC=191.0 D=3.0 ballD=2.67 caps=0.00 K=0.0 walls=127 coll0=52",
+          "[RUST-VAL8 gen=001] val_fit=2560.5 sc=2572.9 evacM=32.50 evacC=170.4 D=1.8 ballD=1.38 caps=0.50 K=0.1 walls=197",
+          "[RUST-GA] --oneshot complete, exiting cleanly."
+        ],
+        "before": {
+          "gen": 6,
+          "sha256": "73a3e232544092a1744cc71b53b541b6a016443628758541c9558efe51236c00",
+          "fitness": 2548.0
+        },
+        "after": {
+          "gen": 1,
+          "sha256": "aee2f0373005c9003c3fd323e6c475539472a28697b117efd2dc3ee1162edabc",
+          "fitness": 2560.48
+        }
+      },
+      {
+        "actual_GA_main_with_temp_output_directory": [
+          "[RUST-GA] Restored saved best_params.json | fixed-VAL8 fit=2560.5 sc=2572.9 evacM=32.50 D=1.8 ballD=1.38 K=0.1",
+          "[RUST-GA] Starting on 16 threads | pop=24 | 52 genes | 823x823 squad_size=7 25-teams x 900t",
+          "[RUST-GA gen=001] dt=88.6s div=0.279 fit=2848.9 sc=2872.7 evacM=37.00 evacC=191.0 D=3.0 ballD=2.67 caps=0.00 K=0.0 walls=127 coll0=52",
+          "[RUST-VAL8 gen=001] val_fit=2560.5 sc=2572.9 evacM=32.50 evacC=170.4 D=1.8 ballD=1.38 caps=0.50 K=0.1 walls=197",
+          "[RUST-GA] --oneshot complete, exiting cleanly."
+        ],
+        "before": {
+          "gen": 1,
+          "sha256": "aee2f0373005c9003c3fd323e6c475539472a28697b117efd2dc3ee1162edabc",
+          "fitness": 2560.48
+        },
+        "after": {
+          "gen": 1,
+          "sha256": "aee2f0373005c9003c3fd323e6c475539472a28697b117efd2dc3ee1162edabc",
+          "fitness": 2560.48
+        }
+      }
+    ],
+    "replay": {
+      "genome": "Тот же gen1, что в предыдущей проверке",
+      "source": "experiments/live_logs/dats-escape-test-44_exp_057_red_city_20261212_111717.jsonl",
+      "observations": 96,
+      "decisions": 339,
+      "exact_matches": 226,
+      "first_cell_matches_including_empty": 287,
+      "action_type_matches": 339
+    },
+    "full_match_setup": {
+      "map_size": 823,
+      "squad_size": 7,
+      "teams": 25,
+      "turns": 900,
+      "seeds": [
+        95701,
+        95702,
+        95703,
+        95704
+      ],
+      "rust_opponents": "4 основателя и 20 FastBot с фиксированным составом для каждой пары.",
+      "python_opponents": "24 соперника из штатного RL_OPP_POOL. Карты и соперники сопоставимы внутри каждого движка.",
+      "full_vision_ab": "Единственное изменение в изолированной копии — для всех 20 FastBot build_obs(5 + fi, true). Даёт полный набор полей, в том числе стены. Причину изменения итогового счёта нельзя приписать изолированно стенам."
+    },
+    "full_matches": {
+      "rust": [
+        {
+          "seed": 95701,
+          "variant": "candidate",
+          "stats": {
+            "fitness": 1566.2,
+            "score": 1575.0,
+            "evac_mice": 20.0,
+            "evac_coins": 104.0,
+            "deaths": 1.0,
+            "ball_hits": 10.0,
+            "caps_spent": 0.0,
+            "ball_deaths": 1.0,
+            "kills": 1.0,
+            "walls": 176.0,
+            "coll0": 24.0
+          }
+        },
+        {
+          "seed": 95701,
+          "variant": "default",
+          "stats": {
+            "fitness": 2810.0,
+            "score": 2810.0,
+            "evac_mice": 35.0,
+            "evac_coins": 185.0,
+            "deaths": 0.0,
+            "ball_hits": 13.0,
+            "caps_spent": 0.0,
+            "ball_deaths": 0.0,
+            "kills": 0.0,
+            "walls": 265.0,
+            "coll0": 0.0
+          }
+        },
+        {
+          "seed": 95702,
+          "variant": "candidate",
+          "stats": {
+            "fitness": 2487.6,
+            "score": 2514.0,
+            "evac_mice": 31.0,
+            "evac_coins": 167.0,
+            "deaths": 3.0,
+            "ball_hits": 26.0,
+            "caps_spent": 3.0,
+            "ball_deaths": 3.0,
+            "kills": 0.0,
+            "walls": 236.0,
+            "coll0": 1.0
+          }
+        },
+        {
+          "seed": 95702,
+          "variant": "default",
+          "stats": {
+            "fitness": 2558.4,
+            "score": 2576.0,
+            "evac_mice": 31.0,
+            "evac_coins": 171.0,
+            "deaths": 2.0,
+            "ball_hits": 27.0,
+            "caps_spent": 2.0,
+            "ball_deaths": 2.0,
+            "kills": 0.0,
+            "walls": 286.0,
+            "coll0": 1.0
+          }
+        },
+        {
+          "seed": 95703,
+          "variant": "candidate",
+          "stats": {
+            "fitness": 2662.2,
+            "score": 2671.0,
+            "evac_mice": 34.0,
+            "evac_coins": 176.0,
+            "deaths": 1.0,
+            "ball_hits": 18.0,
+            "caps_spent": 1.0,
+            "ball_deaths": 1.0,
+            "kills": 0.0,
+            "walls": 221.0,
+            "coll0": 48.0
+          }
+        },
+        {
+          "seed": 95703,
+          "variant": "default",
+          "stats": {
+            "fitness": 2589.4,
+            "score": 2607.0,
+            "evac_mice": 34.0,
+            "evac_coins": 173.0,
+            "deaths": 2.0,
+            "ball_hits": 21.0,
+            "caps_spent": 1.0,
+            "ball_deaths": 2.0,
+            "kills": 0.0,
+            "walls": 234.0,
+            "coll0": 2.0
+          }
+        },
+        {
+          "seed": 95704,
+          "variant": "candidate",
+          "stats": {
+            "fitness": 2510.2,
+            "score": 2563.0,
+            "evac_mice": 32.0,
+            "evac_coins": 174.0,
+            "deaths": 6.0,
+            "ball_hits": 27.0,
+            "caps_spent": 0.0,
+            "ball_deaths": 6.0,
+            "kills": 0.0,
+            "walls": 199.0,
+            "coll0": 0.0
+          }
+        },
+        {
+          "seed": 95704,
+          "variant": "default",
+          "stats": {
+            "fitness": 2153.0,
+            "score": 2241.0,
+            "evac_mice": 28.0,
+            "evac_coins": 154.0,
+            "deaths": 10.0,
+            "ball_hits": 39.0,
+            "caps_spent": 1.0,
+            "ball_deaths": 10.0,
+            "kills": 0.0,
+            "walls": 258.0,
+            "coll0": 0.0
+          }
+        }
+      ],
+      "rust_with_full_opponent_observations": [
+        {
+          "seed": 95701,
+          "variant": "candidate",
+          "stats": {
+            "fitness": 958.2,
+            "score": 967.0,
+            "evac_mice": 12.0,
+            "evac_coins": 64.0,
+            "deaths": 1.0,
+            "ball_hits": 8.0,
+            "caps_spent": 0.0,
+            "ball_deaths": 1.0,
+            "kills": 0.0,
+            "walls": 152.0,
+            "coll0": 580.0
+          }
+        },
+        {
+          "seed": 95701,
+          "variant": "default",
+          "stats": {
+            "fitness": 2398.8,
+            "score": 2418.0,
+            "evac_mice": 31.0,
+            "evac_coins": 161.0,
+            "deaths": 4.0,
+            "ball_hits": 18.0,
+            "caps_spent": 0.0,
+            "ball_deaths": 2.0,
+            "kills": 0.0,
+            "walls": 281.0,
+            "coll0": 2.0
+          }
+        },
+        {
+          "seed": 95702,
+          "variant": "candidate",
+          "stats": {
+            "fitness": 2499.8,
+            "score": 2535.0,
+            "evac_mice": 31.0,
+            "evac_coins": 169.0,
+            "deaths": 4.0,
+            "ball_hits": 22.0,
+            "caps_spent": 3.0,
+            "ball_deaths": 4.0,
+            "kills": 1.0,
+            "walls": 290.0,
+            "coll0": 1.0
+          }
+        },
+        {
+          "seed": 95702,
+          "variant": "default",
+          "stats": {
+            "fitness": 2537.0,
+            "score": 2537.0,
+            "evac_mice": 31.0,
+            "evac_coins": 167.0,
+            "deaths": 0.0,
+            "ball_hits": 28.0,
+            "caps_spent": 0.0,
+            "ball_deaths": 0.0,
+            "kills": 1.0,
+            "walls": 320.0,
+            "coll0": 1.0
+          }
+        },
+        {
+          "seed": 95703,
+          "variant": "candidate",
+          "stats": {
+            "fitness": 2140.4,
+            "score": 2194.0,
+            "evac_mice": 29.0,
+            "evac_coins": 148.0,
+            "deaths": 7.0,
+            "ball_hits": 19.0,
+            "caps_spent": 1.0,
+            "ball_deaths": 6.0,
+            "kills": 0.0,
+            "walls": 231.0,
+            "coll0": 3.0
+          }
+        },
+        {
+          "seed": 95703,
+          "variant": "default",
+          "stats": {
+            "fitness": 1294.4,
+            "score": 1312.0,
+            "evac_mice": 17.0,
+            "evac_coins": 87.0,
+            "deaths": 2.0,
+            "ball_hits": 12.0,
+            "caps_spent": 0.0,
+            "ball_deaths": 2.0,
+            "kills": 0.0,
+            "walls": 202.0,
+            "coll0": 396.0
+          }
+        },
+        {
+          "seed": 95704,
+          "variant": "candidate",
+          "stats": {
+            "fitness": 2246.2,
+            "score": 2299.0,
+            "evac_mice": 29.0,
+            "evac_coins": 155.0,
+            "deaths": 6.0,
+            "ball_hits": 34.0,
+            "caps_spent": 0.0,
+            "ball_deaths": 6.0,
+            "kills": 0.0,
+            "walls": 235.0,
+            "coll0": 1.0
+          }
+        },
+        {
+          "seed": 95704,
+          "variant": "default",
+          "stats": {
+            "fitness": 2606.6,
+            "score": 2625.0,
+            "evac_mice": 32.0,
+            "evac_coins": 174.0,
+            "deaths": 3.0,
+            "ball_hits": 24.0,
+            "caps_spent": 1.0,
+            "ball_deaths": 2.0,
+            "kills": 0.0,
+            "walls": 274.0,
+            "coll0": 0.0
+          }
+        }
+      ],
+      "python": [
+        {
+          "seed": 95701,
+          "variant": "candidate",
+          "stats": {
+            "score": 459.0,
+            "evac_mice": 5.0,
+            "evac_coins": 35.0,
+            "deaths": 41.0,
+            "ball_hits": 9.0,
+            "caps_spent": 1.0,
+            "real_ball_deaths": 2.0,
+            "kills": 0.0,
+            "fitness": 410.2
+          }
+        },
+        {
+          "seed": 95701,
+          "variant": "default",
+          "stats": {
+            "score": 402.0,
+            "evac_mice": 5.0,
+            "evac_coins": 31.0,
+            "deaths": 35.0,
+            "ball_hits": 8.0,
+            "caps_spent": 1.0,
+            "real_ball_deaths": 2.0,
+            "kills": 2.0,
+            "fitness": 358.0
+          }
+        },
+        {
+          "seed": 95702,
+          "variant": "candidate",
+          "stats": {
+            "score": 0.0,
+            "evac_mice": 0.0,
+            "evac_coins": 0.0,
+            "deaths": 48.0,
+            "ball_hits": 8.0,
+            "caps_spent": 1.0,
+            "real_ball_deaths": 2.0,
+            "kills": 0.0,
+            "fitness": -54.4
+          }
+        },
+        {
+          "seed": 95702,
+          "variant": "default",
+          "stats": {
+            "score": 58.0,
+            "evac_mice": 1.0,
+            "evac_coins": 5.0,
+            "deaths": 57.0,
+            "ball_hits": 4.0,
+            "caps_spent": 0.0,
+            "real_ball_deaths": 1.0,
+            "kills": 5.0,
+            "fitness": 4.4
+          }
+        },
+        {
+          "seed": 95703,
+          "variant": "candidate",
+          "stats": {
+            "score": 269.0,
+            "evac_mice": 3.0,
+            "evac_coins": 19.0,
+            "deaths": 39.0,
+            "ball_hits": 9.0,
+            "caps_spent": 0.0,
+            "real_ball_deaths": 3.0,
+            "kills": 3.0,
+            "fitness": 213.8
+          }
+        },
+        {
+          "seed": 95703,
+          "variant": "default",
+          "stats": {
+            "score": 520.0,
+            "evac_mice": 6.0,
+            "evac_coins": 38.0,
+            "deaths": 26.0,
+            "ball_hits": 12.0,
+            "caps_spent": 0.0,
+            "real_ball_deaths": 2.0,
+            "kills": 4.0,
+            "fitness": 483.2
+          }
+        },
+        {
+          "seed": 95704,
+          "variant": "candidate",
+          "stats": {
+            "score": 91.0,
+            "evac_mice": 1.0,
+            "evac_coins": 7.0,
+            "deaths": 41.0,
+            "ball_hits": 10.0,
+            "caps_spent": 0.0,
+            "real_ball_deaths": 5.0,
+            "kills": 3.0,
+            "fitness": 18.2
+          }
+        },
+        {
+          "seed": 95704,
+          "variant": "default",
+          "stats": {
+            "score": 58.0,
+            "evac_mice": 1.0,
+            "evac_coins": 5.0,
+            "deaths": 41.0,
+            "ball_hits": 2.0,
+            "caps_spent": 0.0,
+            "real_ball_deaths": 0.0,
+            "kills": 0.0,
+            "fitness": 25.2
+          }
+        }
+      ]
+    },
+    "means": {
+      "rust": {
+        "candidate": {
+          "fitness": 2306.55,
+          "score": 2330.75,
+          "evac_mice": 29.25,
+          "evac_coins": 155.25,
+          "deaths": 2.75,
+          "ball_hits": 20.25,
+          "caps_spent": 1.0,
+          "ball_deaths": 2.75,
+          "kills": 0.25,
+          "walls": 208.0,
+          "coll0": 18.25
+        },
+        "default": {
+          "fitness": 2527.7,
+          "score": 2558.5,
+          "evac_mice": 32.0,
+          "evac_coins": 170.75,
+          "deaths": 3.5,
+          "ball_hits": 25.0,
+          "caps_spent": 1.0,
+          "ball_deaths": 3.5,
+          "kills": 0.0,
+          "walls": 260.75,
+          "coll0": 0.75
+        }
+      },
+      "rust_with_full_opponent_observations": {
+        "candidate": {
+          "fitness": 1961.15,
+          "score": 1998.75,
+          "evac_mice": 25.25,
+          "evac_coins": 134.0,
+          "deaths": 4.5,
+          "ball_hits": 20.75,
+          "caps_spent": 1.0,
+          "ball_deaths": 4.25,
+          "kills": 0.25,
+          "walls": 227.0,
+          "coll0": 146.25
+        },
+        "default": {
+          "fitness": 2209.2,
+          "score": 2223.0,
+          "evac_mice": 27.75,
+          "evac_coins": 147.25,
+          "deaths": 2.25,
+          "ball_hits": 20.5,
+          "caps_spent": 0.25,
+          "ball_deaths": 1.5,
+          "kills": 0.25,
+          "walls": 269.25,
+          "coll0": 99.75
+        }
+      },
+      "python": {
+        "candidate": {
+          "score": 204.75,
+          "evac_mice": 2.25,
+          "evac_coins": 15.25,
+          "deaths": 42.25,
+          "ball_hits": 9.0,
+          "caps_spent": 0.5,
+          "real_ball_deaths": 3.0,
+          "kills": 1.5,
+          "fitness": 146.95
+        },
+        "default": {
+          "score": 259.5,
+          "evac_mice": 3.25,
+          "evac_coins": 19.75,
+          "deaths": 39.75,
+          "ball_hits": 6.5,
+          "caps_spent": 0.25,
+          "real_ball_deaths": 1.25,
+          "kills": 2.75,
+          "fitness": 217.7
+        }
+      }
+    },
+    "higher_score_than_baseline_by_seeds": {
+      "rust": 2,
+      "rust_with_full_opponent_observations": 1,
+      "python": 2
+    },
+    "initial_worlds": {
+      "world": [
+        {
+          "seed": 95701,
+          "spawn_zones": 36,
+          "balls": 199,
+          "ground_coin_tiles": 1400,
+          "moving_orders_fast": 140,
+          "fast_commands_through_visible_wall": 101,
+          "same_bot_full_commands_through_visible_wall": 0,
+          "fast_visible_wall_entries": 0,
+          "full_visible_wall_entries": 281,
+          "teams_with_full_walls": 20
+        },
+        {
+          "seed": 95702,
+          "spawn_zones": 36,
+          "balls": 227,
+          "ground_coin_tiles": 1362,
+          "moving_orders_fast": 140,
+          "fast_commands_through_visible_wall": 92,
+          "same_bot_full_commands_through_visible_wall": 0,
+          "fast_visible_wall_entries": 0,
+          "full_visible_wall_entries": 294,
+          "teams_with_full_walls": 20
+        },
+        {
+          "seed": 95703,
+          "spawn_zones": 36,
+          "balls": 218,
+          "ground_coin_tiles": 1492,
+          "moving_orders_fast": 139,
+          "fast_commands_through_visible_wall": 94,
+          "same_bot_full_commands_through_visible_wall": 0,
+          "fast_visible_wall_entries": 0,
+          "full_visible_wall_entries": 285,
+          "teams_with_full_walls": 20
+        },
+        {
+          "seed": 95704,
+          "spawn_zones": 36,
+          "balls": 204,
+          "ground_coin_tiles": 1904,
+          "moving_orders_fast": 140,
+          "fast_commands_through_visible_wall": 104,
+          "same_bot_full_commands_through_visible_wall": 0,
+          "fast_visible_wall_entries": 0,
+          "full_visible_wall_entries": 287,
+          "teams_with_full_walls": 20
+        },
+        {
+          "observed_bag_coins": 4
+        }
+      ],
+      "world-python": [
+        {
+          "seed": 95701,
+          "spawn_zones": 74,
+          "balls": 239,
+          "ground_coin_tiles": 723,
+          "carve_spokes": false
+        },
+        {
+          "seed": 95702,
+          "spawn_zones": 71,
+          "balls": 228,
+          "ground_coin_tiles": 554,
+          "carve_spokes": false
+        },
+        {
+          "seed": 95703,
+          "spawn_zones": 71,
+          "balls": 235,
+          "ground_coin_tiles": 459,
+          "carve_spokes": false
+        },
+        {
+          "seed": 95704,
+          "spawn_zones": 90,
+          "balls": 228,
+          "ground_coin_tiles": 635,
+          "carve_spokes": false
+        },
+        {
+          "observed_bag_coins": 0
+        }
+      ]
+    },
+    "probe_details": {
+      "fast_bot_starts": "Четыре карты. По 20 FastBot на каждой карте. На первом ходу каждому боту дали по очереди сокращённое и полное наблюдение той же позиции с одним seed решения. Проверили пересечение маршрута со стенами, видимыми в полном наблюдении.",
+      "dash_hidden": "Позиция атакующего (55,55), цель (58,55), стена (56,55). В обоих движках цель скрыта от атакующего. В команду явно подставлен ID скрытой цели и путь в обход стены. Штатные политики проверяют seen_by перед выдачей команды.",
+      "bag": "У соседней клетки есть видимый мешок с четырьмя монетами. Python открыл агенту ноль монет, Rust четыре."
+    },
+    "only_walls_ab": {
+      "variant": "gen6",
+      "intervention": "К прежнему сокращённому наблюдению быстрых соперников добавили только видимые стены. Запрошены оба режима наблюдения одной позиции до отправки хода.",
+      "rows": [
+        {
+          "seed": 95701,
+          "stats": {
+            "fitness": 2295.0,
+            "mean_score": 2331.0,
+            "mean_evac_mice": 30.0,
+            "mean_evac_coins": 156.0,
+            "mean_deaths": 5.0,
+            "mean_ball_hits": 15.0,
+            "mean_caps_spent": 0.0,
+            "mean_ball_deaths": 4.0,
+            "mean_kills": 1.0,
+            "mean_walls": 211.0,
+            "mean_coll0": 1.0
+          }
+        },
+        {
+          "seed": 95702,
+          "stats": {
+            "fitness": 2044.6,
+            "mean_score": 2063.0,
+            "mean_evac_mice": 25.0,
+            "mean_evac_coins": 137.0,
+            "mean_deaths": 3.0,
+            "mean_ball_hits": 22.0,
+            "mean_caps_spent": 4.0,
+            "mean_ball_deaths": 2.0,
+            "mean_kills": 0.0,
+            "mean_walls": 234.0,
+            "mean_coll0": 1.0
+          }
+        },
+        {
+          "seed": 95703,
+          "stats": {
+            "fitness": 2618.2,
+            "mean_score": 2627.0,
+            "mean_evac_mice": 34.0,
+            "mean_evac_coins": 173.0,
+            "mean_deaths": 1.0,
+            "mean_ball_hits": 20.0,
+            "mean_caps_spent": 2.0,
+            "mean_ball_deaths": 1.0,
+            "mean_kills": 1.0,
+            "mean_walls": 229.0,
+            "mean_coll0": 3.0
+          }
+        },
+        {
+          "seed": 95704,
+          "stats": {
+            "fitness": 2379.2,
+            "mean_score": 2432.0,
+            "mean_evac_mice": 30.0,
+            "mean_evac_coins": 164.0,
+            "mean_deaths": 6.0,
+            "mean_ball_hits": 30.0,
+            "mean_caps_spent": 2.0,
+            "mean_ball_deaths": 6.0,
+            "mean_kills": 0.0,
+            "mean_walls": 215.0,
+            "mean_coll0": 0.0
+          }
+        }
+      ],
+      "mean_score": 2363.25
+    }
+  }
+}

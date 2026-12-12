@@ -1,0 +1,262 @@
+{
+  "seed": 96514,
+  "wall_hits": 120,
+  "collisions": 47,
+  "attacks": 1,
+  "winning_attacks": 1,
+  "trap_hits": 224,
+  "healthy_turns": 2860,
+  "healthy_stationary": 9,
+  "healthy_steps": 13926,
+  "healthy_step_budget": 15270,
+  "evacuated_mice": 16,
+  "delivered_coins": 98,
+  "picked_coins": 143,
+  "coins_from_bags": 55,
+  "dropped_coins": 40,
+  "recalled_coins": 0,
+  "held_end": 5,
+  "delivery_rate": 0.6853146853146853,
+  "equipment_picked": {
+    "armor": 4,
+    "belt": 11,
+    "boots": 11,
+    "cap": 7
+  },
+  "score": 1396,
+  "rank": 1,
+  "won": 1,
+  "kills": 1,
+  "losses": 18,
+  "expeditions": 5,
+  "squad_wipes": 1,
+  "turn_ms_p95": 13.428603007923812,
+  "turn_ms": 5.96576278574907,
+  "standings": [
+    {
+      "team_id": "cand_tile_scout",
+      "score": 1396,
+      "kills": 1,
+      "losses": 18,
+      "steps": 17847,
+      "expeditions": 5,
+      "rank": 1
+    },
+    {
+      "team_id": "opp12_peek_convoy",
+      "score": 333,
+      "kills": 1,
+      "losses": 39,
+      "steps": 9416,
+      "expeditions": 7,
+      "rank": 2
+    },
+    {
+      "team_id": "opp13_fan_convoy",
+      "score": 295,
+      "kills": 0,
+      "losses": 44,
+      "steps": 9695,
+      "expeditions": 7,
+      "rank": 3
+    },
+    {
+      "team_id": "opp14_center_runner_pure",
+      "score": 236,
+      "kills": 0,
+      "losses": 39,
+      "steps": 10142,
+      "expeditions": 7,
+      "rank": 4
+    },
+    {
+      "team_id": "opp11_center_convoy",
+      "score": 148,
+      "kills": 5,
+      "losses": 54,
+      "steps": 12060,
+      "expeditions": 9,
+      "rank": 5
+    },
+    {
+      "team_id": "opp16_assassin_pack",
+      "score": 68,
+      "kills": 2,
+      "losses": 47,
+      "steps": 14601,
+      "expeditions": 7,
+      "rank": 6
+    },
+    {
+      "team_id": "opp19_ring_sweeper",
+      "score": 13,
+      "kills": 15,
+      "losses": 19,
+      "steps": 9792,
+      "expeditions": 3,
+      "rank": 7
+    },
+    {
+      "team_id": "opp8_wave_sync_beam",
+      "score": 9,
+      "kills": 11,
+      "losses": 33,
+      "steps": 13689,
+      "expeditions": 5,
+      "rank": 8
+    },
+    {
+      "team_id": "opp23_wave_sync_beam",
+      "score": 8,
+      "kills": 13,
+      "losses": 39,
+      "steps": 12855,
+      "expeditions": 6,
+      "rank": 9
+    },
+    {
+      "team_id": "opp2_hydra_pack_pure",
+      "score": 8,
+      "kills": 9,
+      "losses": 2,
+      "steps": 6198,
+      "expeditions": 1,
+      "rank": 10
+    },
+    {
+      "team_id": "opp0_center_camper_ganker",
+      "score": 7,
+      "kills": 9,
+      "losses": 19,
+      "steps": 10061,
+      "expeditions": 3,
+      "rank": 11
+    },
+    {
+      "team_id": "opp1_assassin_pack",
+      "score": 5,
+      "kills": 9,
+      "losses": 33,
+      "steps": 7899,
+      "expeditions": 5,
+      "rank": 12
+    },
+    {
+      "team_id": "opp17_hydra_pack_pure",
+      "score": 4,
+      "kills": 5,
+      "losses": 14,
+      "steps": 11147,
+      "expeditions": 3,
+      "rank": 13
+    },
+    {
+      "team_id": "opp9_adaptive_hybrid",
+      "score": 1,
+      "kills": 1,
+      "losses": 21,
+      "steps": 22528,
+      "expeditions": 4,
+      "rank": 14
+    },
+    {
+      "team_id": "opp15_center_camper_ganker",
+      "score": 0,
+      "kills": 2,
+      "losses": 40,
+      "steps": 6467,
+      "expeditions": 6,
+      "rank": 15
+    },
+    {
+      "team_id": "opp3_solo_ring_hunter",
+      "score": 0,
+      "kills": 1,
+      "losses": 13,
+      "steps": 4519,
+      "expeditions": 2,
+      "rank": 16
+    },
+    {
+      "team_id": "opp22_tank_survivor",
+      "score": 0,
+      "kills": 1,
+      "losses": 28,
+      "steps": 18479,
+      "expeditions": 5,
+      "rank": 17
+    },
+    {
+      "team_id": "opp10_centralized_squad",
+      "score": 0,
+      "kills": 1,
+      "losses": 38,
+      "steps": 5942,
+      "expeditions": 6,
+      "rank": 18
+    },
+    {
+      "team_id": "opp7_tank_survivor",
+      "score": 0,
+      "kills": 1,
+      "losses": 63,
+      "steps": 11731,
+      "expeditions": 9,
+      "rank": 19
+    },
+    {
+      "team_id": "opp18_solo_ring_hunter",
+      "score": 0,
+      "kills": 0,
+      "losses": 6,
+      "steps": 2914,
+      "expeditions": 1,
+      "rank": 20
+    },
+    {
+      "team_id": "opp21_greedy_farmer",
+      "score": 0,
+      "kills": 0,
+      "losses": 26,
+      "steps": 8529,
+      "expeditions": 4,
+      "rank": 21
+    },
+    {
+      "team_id": "opp4_ring_sweeper",
+      "score": 0,
+      "kills": 0,
+      "losses": 27,
+      "steps": 11001,
+      "expeditions": 4,
+      "rank": 22
+    },
+    {
+      "team_id": "opp6_greedy_farmer",
+      "score": 0,
+      "kills": 0,
+      "losses": 41,
+      "steps": 9126,
+      "expeditions": 6,
+      "rank": 23
+    },
+    {
+      "team_id": "opp20_explorer_rusher",
+      "score": 0,
+      "kills": 0,
+      "losses": 41,
+      "steps": 12317,
+      "expeditions": 6,
+      "rank": 24
+    },
+    {
+      "team_id": "opp5_explorer_rusher",
+      "score": 0,
+      "kills": 0,
+      "losses": 55,
+      "steps": 8964,
+      "expeditions": 8,
+      "rank": 25
+    }
+  ]
+}

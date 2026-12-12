@@ -1,0 +1,51 @@
+{
+  "first": 394,
+  "last": 760,
+  "counts": {
+    "other": 105,
+    "stationary": 1,
+    "same_step": 1
+  },
+  "examples": {
+    "other": {
+      "turn": 394,
+      "mouse": "fee5",
+      "step": 2,
+      "cell": [
+        203,
+        691
+      ]
+    },
+    "stationary": {
+      "turn": 689,
+      "mouse": "3b8e",
+      "step": 4,
+      "cell": [
+        535,
+        760
+      ]
+    },
+    "same_step": {
+      "turn": 690,
+      "mouse": "92b1",
+      "step": 1,
+      "cell": [
+        516,
+        782
+      ]
+    }
+  },
+  "visible_enemy_on_next_step": 81,
+  "visible_enemy_on_requested_endpoint": 84,
+  "repeat_cell": {
+    "position": [
+      603,
+      691
+    ],
+    "first": 518,
+    "last": 570,
+    "count": 53,
+    "enemy_on_cell": 53,
+    "endpoint": 53
+  }
+}

@@ -1,0 +1,194 @@
+[
+  {
+    "base_speed": 5,
+    "boots": 0,
+    "boost": 0,
+    "action": "walk",
+    "approach_steps": 5,
+    "accepted": true
+  },
+  {
+    "base_speed": 5,
+    "boots": 0,
+    "boost": 0,
+    "action": "dash",
+    "approach_steps": 8,
+    "accepted": true
+  },
+  {
+    "base_speed": 5,
+    "boots": 0,
+    "boost": 1,
+    "action": "dash",
+    "approach_steps": 11,
+    "accepted": true
+  },
+  {
+    "base_speed": 5,
+    "boots": 0,
+    "boost": 0,
+    "action": "walk",
+    "approach_steps": 6,
+    "accepted": false
+  },
+  {
+    "base_speed": 5,
+    "boots": 0,
+    "boost": 0,
+    "action": "dash",
+    "approach_steps": 9,
+    "accepted": false
+  },
+  {
+    "base_speed": 5,
+    "boots": 0,
+    "boost": 1,
+    "action": "dash",
+    "approach_steps": 12,
+    "accepted": false
+  },
+  {
+    "base_speed": 5,
+    "boots": 1,
+    "boost": 0,
+    "action": "walk",
+    "approach_steps": 7,
+    "accepted": true
+  },
+  {
+    "base_speed": 5,
+    "boots": 1,
+    "boost": 0,
+    "action": "dash",
+    "approach_steps": 10,
+    "accepted": true
+  },
+  {
+    "base_speed": 5,
+    "boots": 1,
+    "boost": 1,
+    "action": "dash",
+    "approach_steps": 13,
+    "accepted": true
+  },
+  {
+    "base_speed": 5,
+    "boots": 1,
+    "boost": 0,
+    "action": "walk",
+    "approach_steps": 8,
+    "accepted": false
+  },
+  {
+    "base_speed": 5,
+    "boots": 1,
+    "boost": 0,
+    "action": "dash",
+    "approach_steps": 11,
+    "accepted": false
+  },
+  {
+    "base_speed": 5,
+    "boots": 1,
+    "boost": 1,
+    "action": "dash",
+    "approach_steps": 14,
+    "accepted": false
+  },
+  {
+    "base_speed": 8,
+    "boots": 0,
+    "boost": 0,
+    "action": "walk",
+    "approach_steps": 8,
+    "accepted": true
+  },
+  {
+    "base_speed": 8,
+    "boots": 0,
+    "boost": 0,
+    "action": "dash",
+    "approach_steps": 11,
+    "accepted": true
+  },
+  {
+    "base_speed": 8,
+    "boots": 0,
+    "boost": 1,
+    "action": "dash",
+    "approach_steps": 14,
+    "accepted": true
+  },
+  {
+    "base_speed": 8,
+    "boots": 0,
+    "boost": 0,
+    "action": "walk",
+    "approach_steps": 9,
+    "accepted": false
+  },
+  {
+    "base_speed": 8,
+    "boots": 0,
+    "boost": 0,
+    "action": "dash",
+    "approach_steps": 12,
+    "accepted": false
+  },
+  {
+    "base_speed": 8,
+    "boots": 0,
+    "boost": 1,
+    "action": "dash",
+    "approach_steps": 15,
+    "accepted": false
+  },
+  {
+    "base_speed": 8,
+    "boots": 1,
+    "boost": 0,
+    "action": "walk",
+    "approach_steps": 10,
+    "accepted": true
+  },
+  {
+    "base_speed": 8,
+    "boots": 1,
+    "boost": 0,
+    "action": "dash",
+    "approach_steps": 13,
+    "accepted": true
+  },
+  {
+    "base_speed": 8,
+    "boots": 1,
+    "boost": 1,
+    "action": "dash",
+    "approach_steps": 16,
+    "accepted": true
+  },
+  {
+    "base_speed": 8,
+    "boots": 1,
+    "boost": 0,
+    "action": "walk",
+    "approach_steps": 11,
+    "accepted": false
+  },
+  {
+    "base_speed": 8,
+    "boots": 1,
+    "boost": 0,
+    "action": "dash",
+    "approach_steps": 14,
+    "accepted": false
+  },
+  {
+    "base_speed": 8,
+    "boots": 1,
+    "boost": 1,
+    "action": "dash",
+    "approach_steps": 17,
+    "accepted": false
+  }
+]

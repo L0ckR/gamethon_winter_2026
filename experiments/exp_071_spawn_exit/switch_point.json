@@ -1,0 +1,19 @@
+{
+  "prior_final_mouse_sample": [
+    41,
+    [
+      709,
+      151
+    ],
+    20
+  ],
+  "version": "exp_071_spawn_exit",
+  "round": "dats-escape-test-51",
+  "first_accepted": 65,
+  "last_observed": 67,
+  "move_response": {
+    "code": 0,
+    "errors": []
+  },
+  "leader_observations": []
+}

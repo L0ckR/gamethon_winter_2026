@@ -1,0 +1,31 @@
+{
+  "exp_id": "exp_088_verified_ring",
+  "version_id": "exp_088_verified_ring",
+  "archetype": "verified_ring",
+  "params": {
+    "boots_first": true,
+    "avoid_ball_impact_turns": 45,
+    "wounded_supply_search": true,
+    "caps_second": true,
+    "caps_lead": true,
+    "cap_frontiers_only": true,
+    "group_explore_turns": 180,
+    "rejoin_safe_suffix": true,
+    "delivery_stall_turns": 14,
+    "first_delivery_retry_budget": 300,
+    "retry_protect_healthy": true,
+    "retry_pair_grace": 16,
+    "dead_end_teleport": true,
+    "enemy_track_floor": true,
+    "avoid_recent_hit_paths": true,
+    "ring_passages": true,
+    "wounded_bag_guard": true,
+    "localize_ball_crossing": true
+  },
+  "balance": {
+    "base_speed": 8,
+    "base_dash_range": 11,
+    "from_round": "dats-escape-test-49"
+  },
+  "description": "Носители и раненые без кепки выбирают путь к той же точке по уже пройденным клеткам, сохраняя ограничения мешков, шаров и кольца."
+}

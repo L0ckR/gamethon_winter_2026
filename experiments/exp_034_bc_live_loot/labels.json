@@ -1,0 +1,83 @@
+{
+  "dats-escape-test-1": {
+    "split": "train",
+    "turns": 859,
+    "labels": {
+      "teacher_frontier": 273,
+      "observed_cheese": 5,
+      "observed_frontier": 5,
+      "observed_gear_at_bag": 4,
+      "observed_coin": 3,
+      "teacher_bag": 12,
+      "observed_dash": 2,
+      "teacher_delivery": 126,
+      "teacher_cheese": 2,
+      "observed_bag": 7,
+      "teacher_coin": 18
+    }
+  },
+  "dats-escape-test-2": {
+    "split": "train",
+    "turns": 864,
+    "labels": {
+      "observed_frontier": 38,
+      "teacher_frontier": 348,
+      "observed_cheese": 12,
+      "teacher_bag": 29,
+      "observed_dash": 82,
+      "teacher_cheese": 10,
+      "observed_gear_at_bag": 13,
+      "observed_bag": 3,
+      "observed_heal": 1,
+      "observed_coin": 1,
+      "teacher_delivery": 9,
+      "observed_turn": 1
+    }
+  },
+  "dats-escape-test-3": {
+    "split": "train",
+    "turns": 890,
+    "labels": {
+      "observed_dash": 254,
+      "teacher_frontier": 370,
+      "observed_cheese": 1,
+      "teacher_bag": 38,
+      "observed_bag": 7,
+      "observed_turn": 31,
+      "observed_gear_at_bag": 5,
+      "observed_heal": 2,
+      "teacher_delivery": 28,
+      "observed_frontier": 7,
+      "teacher_cheese": 1
+    }
+  },
+  "dats-escape-test-4": {
+    "split": "train",
+    "turns": 636,
+    "labels": {
+      "observed_frontier": 7,
+      "observed_gear_at_bag": 3,
+      "teacher_bag": 3,
+      "observed_dash": 91,
+      "teacher_frontier": 211,
+      "observed_turn": 4,
+      "observed_heal": 1,
+      "observed_bag": 1
+    }
+  },
+  "dats-escape-test-5": {
+    "split": "val",
+    "turns": 288,
+    "labels": {
+      "teacher_frontier": 90,
+      "observed_dash": 62,
+      "observed_frontier": 7,
+      "teacher_bag": 2,
+      "observed_bag": 2,
+      "observed_turn": 3,
+      "observed_gear_at_bag": 1,
+      "observed_coin": 1,
+      "observed_cheese": 1
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "exp_id": "exp_097_carrier_footsteps",
+  "version_id": "exp_097_carrier_footsteps",
+  "archetype": "go_carrier_footsteps",
+  "params": {},
+  "balance": {
+    "base_speed": 8,
+    "base_dash_range": 11,
+    "from_round": "dats-escape-test-49"
+  },
+  "description": "Носитель с HP ≤ 50 без кепки получает +4 к стоимости каждого шага без подтверждённого прохода."
+}

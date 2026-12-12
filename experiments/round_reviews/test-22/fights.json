@@ -1,0 +1,16 @@
+{
+  "False": {
+    "contact_turns": 144,
+    "legal_dash_turns": 83,
+    "selected_dash_turns": 25,
+    "sent_dash_turns": 25,
+    "legal_lethal_turns": 27
+  },
+  "True": {
+    "contact_turns": 144,
+    "legal_dash_turns": 83,
+    "selected_dash_turns": 25,
+    "sent_dash_turns": 27,
+    "legal_lethal_turns": 27
+  }
+}

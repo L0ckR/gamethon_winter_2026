@@ -1,0 +1,50 @@
+{
+  "49": {
+    "live": [
+      0,
+      23,
+      104,
+      133,
+      70
+    ],
+    "sim_on_same_visible_coordinates": [
+      0,
+      9,
+      83,
+      152,
+      86
+    ]
+  },
+  "50": {
+    "live": [
+      0,
+      11,
+      122,
+      159,
+      61
+    ],
+    "sim_on_same_visible_coordinates": [
+      0,
+      9,
+      114,
+      160,
+      70
+    ]
+  },
+  "51": {
+    "live": [
+      0,
+      7,
+      33,
+      48,
+      20
+    ],
+    "sim_on_same_visible_coordinates": [
+      0,
+      2,
+      30,
+      49,
+      27
+    ]
+  }
+}

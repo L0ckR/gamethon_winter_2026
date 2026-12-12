@@ -1,0 +1,32 @@
+{
+  "044": {
+    "kills": 93,
+    "losses": 283,
+    "attacks": 363,
+    "squad_wipes": 39,
+    "picked_coins": 323,
+    "delivered_coins": 46,
+    "healthy_stationary": 838,
+    "healthy_turns": 8970,
+    "score": 162.75,
+    "rank": 17.75,
+    "turn_ms": 11.585255729177232,
+    "p95_mean_ms": 21.73278675036272,
+    "delivery_pct": 14.241486068111454
+  },
+  "045": {
+    "kills": 90,
+    "losses": 239,
+    "attacks": 421,
+    "squad_wipes": 29,
+    "picked_coins": 350,
+    "delivered_coins": 92,
+    "healthy_stationary": 888,
+    "healthy_turns": 8496,
+    "score": 307.75,
+    "rank": 11.75,
+    "turn_ms": 13.2848266958293,
+    "p95_mean_ms": 26.180175751505885,
+    "delivery_pct": 26.285714285714285
+  }
+}

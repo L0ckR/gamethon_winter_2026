@@ -1,0 +1,152 @@
+{
+  "first": 257,
+  "last": 671,
+  "counts": {
+    "turns": 415,
+    "enemy_turns": 48,
+    "recalls": 1,
+    "attacks": 2,
+    "mouse_turns": 796,
+    "known_hatch_steps": 0,
+    "collision": 0,
+    "trap": 24,
+    "eligible": 22,
+    "healed": 13
+  },
+  "deaths": [
+    [
+      512,
+      "dead",
+      [
+        361,
+        415
+      ],
+      [
+        361,
+        415
+      ],
+      5
+    ],
+    [
+      533,
+      "trap",
+      [
+        177,
+        687
+      ],
+      [
+        180,
+        687
+      ],
+      0
+    ],
+    [
+      541,
+      "trap",
+      [
+        173,
+        677
+      ],
+      [
+        175,
+        680
+      ],
+      0
+    ],
+    [
+      580,
+      "trap",
+      [
+        190,
+        645
+      ],
+      [
+        193,
+        643
+      ],
+      0
+    ],
+    [
+      597,
+      "trap",
+      [
+        283,
+        609
+      ],
+      [
+        284,
+        609
+      ],
+      0
+    ],
+    [
+      630,
+      "teleport",
+      [
+        411,
+        40
+      ],
+      [
+        411,
+        47
+      ],
+      0
+    ],
+    [
+      648,
+      "trap",
+      [
+        400,
+        56
+      ],
+      [
+        396,
+        57
+      ],
+      0
+    ]
+  ],
+  "missed_heal_turns": [
+    270,
+    327,
+    367,
+    397,
+    410,
+    451,
+    468,
+    494,
+    498
+  ],
+  "leaderboard": {
+    "rank": 162,
+    "website_rank": 161,
+    "player": "Муравьиная ферма",
+    "points": 0,
+    "tourney_score": 0,
+    "counters": {
+      "kills": 1,
+      "deaths": 7,
+      "trapHits": 60,
+      "deadlyBalls": 1,
+      "bestRingLaps": 0,
+      "coinsEvacuated": 0,
+      "points": 0,
+      "miceEvacuated": 0,
+      "distanceTraveled": 3902,
+      "ballDeaths": 1
+    },
+    "score": 0,
+    "kills": 1,
+    "losses": 7,
+    "mice_evacuated": 0,
+    "coins_evacuated": 0
+  },
+  "realm": "dats-escape-test-24",
+  "version": "exp_054_pack_u280",
+  "ppo": {
+    "update": 329,
+    "previous": 317,
+    "gpu_pct_snapshot": 19,
+    "gpu_MiB": 10024
+  }
+}

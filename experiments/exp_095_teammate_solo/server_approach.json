@@ -1,0 +1,2574 @@
+{
+  "rounds": [
+    {
+      "round": 49,
+      "observed": 809,
+      "last": 898,
+      "turns_with_exit": 0,
+      "spans": [
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 27,
+          "start_distance": 339.6,
+          "nearest": 327.1,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 38
+        },
+        {
+          "id": "ef78936d-98a1-4397-aee6-57d72d1a2cf7",
+          "first": 37,
+          "start_distance": 382.8,
+          "nearest": 382.8,
+          "saw_team_exit": false,
+          "end": "wall",
+          "dead": true,
+          "last": 37,
+          "death_distance": 382.8
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 40,
+          "start_distance": 327.2,
+          "nearest": 318.5,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 44
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 47,
+          "start_distance": 312.0,
+          "nearest": 280.6,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 58
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 61,
+          "start_distance": 280.6,
+          "nearest": 275.5,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 64
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 63,
+          "start_distance": 295.7,
+          "nearest": 289.8,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 64
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 66,
+          "start_distance": 275.1,
+          "nearest": 267.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 72
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 66,
+          "start_distance": 285.8,
+          "nearest": 268.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 72
+        },
+        {
+          "id": "20d229aa-37b7-4b47-be3e-f11305d4435d",
+          "first": 69,
+          "start_distance": 378.7,
+          "nearest": 373.3,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 70,
+          "death_distance": 370.2
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 74,
+          "start_distance": 270.6,
+          "nearest": 257.1,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 78
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 74,
+          "start_distance": 270.0,
+          "nearest": 269.9,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 78
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 81,
+          "start_distance": 257.1,
+          "nearest": 244.1,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 91
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 81,
+          "start_distance": 269.9,
+          "nearest": 249.7,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 91
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 93,
+          "start_distance": 237.3,
+          "nearest": 222.7,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 97
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 93,
+          "start_distance": 244.9,
+          "nearest": 237.4,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 97
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 101,
+          "start_distance": 220.1,
+          "nearest": 219.2,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 105
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 101,
+          "start_distance": 232.7,
+          "nearest": 223.6,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 105
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 107,
+          "start_distance": 224.1,
+          "nearest": 220.2,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 111
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 107,
+          "start_distance": 225.0,
+          "nearest": 221.6,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 111
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 113,
+          "start_distance": 220.2,
+          "nearest": 196.8,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 125
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 113,
+          "start_distance": 215.8,
+          "nearest": 196.6,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 125
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 128,
+          "start_distance": 197.0,
+          "nearest": 197.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 131
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 128,
+          "start_distance": 196.6,
+          "nearest": 196.4,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 131
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 133,
+          "start_distance": 196.6,
+          "nearest": 196.1,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 139
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 133,
+          "start_distance": 196.7,
+          "nearest": 189.8,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 139
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 141,
+          "start_distance": 196.1,
+          "nearest": 191.3,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 144
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 141,
+          "start_distance": 189.8,
+          "nearest": 186.1,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 144
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 147,
+          "start_distance": 192.8,
+          "nearest": 189.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 156
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 147,
+          "start_distance": 182.0,
+          "nearest": 163.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 156
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 160,
+          "start_distance": 196.6,
+          "nearest": 167.7,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 171
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 160,
+          "start_distance": 166.9,
+          "nearest": 153.8,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 171
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 173,
+          "start_distance": 167.7,
+          "nearest": 163.8,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 185
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 173,
+          "start_distance": 156.4,
+          "nearest": 124.5,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 185
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 187,
+          "start_distance": 164.9,
+          "nearest": 123.8,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 205
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 187,
+          "start_distance": 127.8,
+          "nearest": 127.8,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 205
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 208,
+          "start_distance": 126.6,
+          "nearest": 126.6,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 218
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 208,
+          "start_distance": 134.2,
+          "nearest": 129.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 218
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 221,
+          "start_distance": 133.1,
+          "nearest": 130.1,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 225
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 221,
+          "start_distance": 129.0,
+          "nearest": 124.3,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 225
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 228,
+          "start_distance": 130.1,
+          "nearest": 130.1,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 238
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 228,
+          "start_distance": 126.7,
+          "nearest": 126.7,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 238
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 241,
+          "start_distance": 140.8,
+          "nearest": 138.1,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 259
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 241,
+          "start_distance": 135.4,
+          "nearest": 126.6,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 259
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 261,
+          "start_distance": 143.7,
+          "nearest": 134.8,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 265
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 261,
+          "start_distance": 145.6,
+          "nearest": 140.9,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 265
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 269,
+          "start_distance": 137.3,
+          "nearest": 136.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 272
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 269,
+          "start_distance": 140.9,
+          "nearest": 140.9,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 272
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 274,
+          "start_distance": 138.7,
+          "nearest": 137.3,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 278
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 274,
+          "start_distance": 141.2,
+          "nearest": 141.2,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 278
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 282,
+          "start_distance": 140.4,
+          "nearest": 137.4,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 284
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 282,
+          "start_distance": 146.5,
+          "nearest": 142.1,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 284
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 288,
+          "start_distance": 134.8,
+          "nearest": 134.8,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 292
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 288,
+          "start_distance": 145.6,
+          "nearest": 145.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 292
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 294,
+          "start_distance": 145.9,
+          "nearest": 140.9,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 304
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 294,
+          "start_distance": 145.0,
+          "nearest": 143.4,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 304
+        },
+        {
+          "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+          "first": 307,
+          "start_distance": 147.0,
+          "nearest": 135.5,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 318,
+          "death_distance": 150.1
+        },
+        {
+          "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+          "first": 307,
+          "start_distance": 146.2,
+          "nearest": 143.7,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 311,
+          "death_distance": 139.2
+        },
+        {
+          "id": "ef78936d-98a1-4397-aee6-57d72d1a2cf7",
+          "first": 440,
+          "start_distance": 317.9,
+          "nearest": 290.2,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 459
+        },
+        {
+          "id": "ef78936d-98a1-4397-aee6-57d72d1a2cf7",
+          "first": 461,
+          "start_distance": 290.2,
+          "nearest": 288.9,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 466
+        },
+        {
+          "id": "ef78936d-98a1-4397-aee6-57d72d1a2cf7",
+          "first": 469,
+          "start_distance": 291.1,
+          "nearest": 291.1,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 469,
+          "death_distance": 288.1
+        },
+        {
+          "id": "cc00bdfe-e0cb-40fe-b796-3d3208d81315",
+          "first": 472,
+          "start_distance": 284.9,
+          "nearest": 279.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 486
+        },
+        {
+          "id": "cc00bdfe-e0cb-40fe-b796-3d3208d81315",
+          "first": 488,
+          "start_distance": 283.0,
+          "nearest": 263.1,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 505
+        },
+        {
+          "id": "cc00bdfe-e0cb-40fe-b796-3d3208d81315",
+          "first": 508,
+          "start_distance": 263.2,
+          "nearest": 219.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 526
+        },
+        {
+          "id": "cc00bdfe-e0cb-40fe-b796-3d3208d81315",
+          "first": 528,
+          "start_distance": 219.0,
+          "nearest": 215.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 533
+        },
+        {
+          "id": "cc00bdfe-e0cb-40fe-b796-3d3208d81315",
+          "first": 535,
+          "start_distance": 215.0,
+          "nearest": 170.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 566
+        },
+        {
+          "id": "cc00bdfe-e0cb-40fe-b796-3d3208d81315",
+          "first": 568,
+          "start_distance": 170.1,
+          "nearest": 127.3,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 580,
+          "death_distance": 127.4
+        },
+        {
+          "id": "54e0371f-1b4b-4d9b-bd61-977d0b11b479",
+          "first": 621,
+          "start_distance": 319.3,
+          "nearest": 319.3,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 621,
+          "death_distance": 316.6
+        },
+        {
+          "id": "ef78936d-98a1-4397-aee6-57d72d1a2cf7",
+          "first": 864,
+          "start_distance": 300.5,
+          "nearest": 203.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 898
+        },
+        {
+          "id": "54e0371f-1b4b-4d9b-bd61-977d0b11b479",
+          "first": 866,
+          "start_distance": 294.9,
+          "nearest": 203.8,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 898
+        }
+      ]
+    },
+    {
+      "round": 50,
+      "observed": 810,
+      "last": 899,
+      "turns_with_exit": 0,
+      "spans": [
+        {
+          "id": "9a657b6b-2e33-4013-b733-c638a256044e",
+          "first": 12,
+          "start_distance": 380.4,
+          "nearest": 374.4,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 13
+        },
+        {
+          "id": "9a657b6b-2e33-4013-b733-c638a256044e",
+          "first": 15,
+          "start_distance": 368.5,
+          "nearest": 351.2,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 35
+        },
+        {
+          "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+          "first": 35,
+          "start_distance": 348.1,
+          "nearest": 348.1,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 35
+        },
+        {
+          "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+          "first": 37,
+          "start_distance": 348.1,
+          "nearest": 316.0,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 51,
+          "death_distance": 314.4
+        },
+        {
+          "id": "9a657b6b-2e33-4013-b733-c638a256044e",
+          "first": 37,
+          "start_distance": 354.4,
+          "nearest": 282.6,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 69
+        },
+        {
+          "id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+          "first": 47,
+          "start_distance": 331.2,
+          "nearest": 290.4,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 69
+        },
+        {
+          "id": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+          "first": 49,
+          "start_distance": 321.2,
+          "nearest": 277.9,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 69
+        },
+        {
+          "id": "9a657b6b-2e33-4013-b733-c638a256044e",
+          "first": 71,
+          "start_distance": 291.8,
+          "nearest": 289.1,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 74
+        },
+        {
+          "id": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+          "first": 71,
+          "start_distance": 277.9,
+          "nearest": 273.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 74
+        },
+        {
+          "id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+          "first": 71,
+          "start_distance": 293.4,
+          "nearest": 293.4,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 74
+        },
+        {
+          "id": "9a657b6b-2e33-4013-b733-c638a256044e",
+          "first": 76,
+          "start_distance": 289.1,
+          "nearest": 289.1,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 80,
+          "death_distance": 294.9
+        },
+        {
+          "id": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+          "first": 76,
+          "start_distance": 273.0,
+          "nearest": 262.0,
+          "saw_team_exit": false,
+          "end": "dead",
+          "dead": true,
+          "last": 79,
+          "death_distance": 262.0
+        },
+        {
+          "id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+          "first": 76,
+          "start_distance": 293.4,
+          "nearest": 293.4,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 80,
+          "death_distance": 294.9
+        },
+        {
+          "id": "9a657b6b-2e33-4013-b733-c638a256044e",
+          "first": 90,
+          "start_distance": 382.0,
+          "nearest": 353.6,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 121
+        },
+        {
+          "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+          "first": 102,
+          "start_distance": 358.3,
+          "nearest": 336.8,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 121
+        },
+        {
+          "id": "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+          "first": 102,
+          "start_distance": 353.9,
+          "nearest": 332.3,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 121
+        },
+        {
+          "id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+          "first": 115,
+          "start_distance": 304.7,
+          "nearest": 299.8,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 121
+        },
+        {
+          "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+          "first": 123,
+          "start_distance": 344.8,
+          "nearest": 344.8,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 129
+        },
+        {
+          "id": "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+          "first": 123,
+          "start_distance": 332.3,
+          "nearest": 308.7,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 129
+        },
+        {
+          "id": "9a657b6b-2e33-4013-b733-c638a256044e",
+          "first": 123,
+          "start_distance": 372.9,
+          "nearest": 358.3,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 129
+        },
+        {
+          "id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+          "first": 123,
+          "start_distance": 299.8,
+          "nearest": 288.4,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 129
+        },
+        {
+          "id": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+          "first": 129,
+          "start_distance": 323.4,
+          "nearest": 323.4,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 129
+        },
+        {
+          "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+          "first": 131,
+          "start_distance": 345.4,
+          "nearest": 336.4,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 134
+        },
+        {
+          "id": "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+          "first": 131,
+          "start_distance": 308.7,
+          "nearest": 303.8,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 134
+        },
+        {
+          "id": "9a657b6b-2e33-4013-b733-c638a256044e",
+          "first": 131,
+          "start_distance": 358.3,
+          "nearest": 358.3,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 133,
+          "death_distance": 370.9
+        },
+        {
+          "id": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+          "first": 131,
+          "start_distance": 323.4,
+          "nearest": 319.8,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 134
+        },
+        {
+          "id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+          "first": 131,
+          "start_distance": 292.2,
+          "nearest": 292.2,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 134
+        },
+        {
+          "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+          "first": 136,
+          "start_distance": 339.5,
+          "nearest": 339.5,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 140
+        },
+        {
+          "id": "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+          "first": 136,
+          "start_distance": 303.8,
+          "nearest": 297.4,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 140
+        },
+        {
+          "id": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+          "first": 136,
+          "start_distance": 324.5,
+          "nearest": 324.5,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 140
+        },
+        {
+          "id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+          "first": 136,
+          "start_distance": 294.5,
+          "nearest": 282.4,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 140
+        },
+        {
+          "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+          "first": 142,
+          "start_distance": 343.6,
+          "nearest": 323.8,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 149
+        },
+        {
+          "id": "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+          "first": 142,
+          "start_distance": 297.4,
+          "nearest": 272.1,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 149
+        },
+        {
+          "id": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+          "first": 142,
+          "start_distance": 329.9,
+          "nearest": 328.5,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 146,
+          "death_distance": 324.8
+        },
+        {
+          "id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+          "first": 142,
+          "start_distance": 282.4,
+          "nearest": 269.3,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 149
+        },
+        {
+          "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+          "first": 151,
+          "start_distance": 331.1,
+          "nearest": 325.6,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 155
+        },
+        {
+          "id": "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+          "first": 151,
+          "start_distance": 272.1,
+          "nearest": 265.2,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 155
+        },
+        {
+          "id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+          "first": 151,
+          "start_distance": 274.3,
+          "nearest": 264.7,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 155
+        },
+        {
+          "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+          "first": 157,
+          "start_distance": 330.2,
+          "nearest": 322.1,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 169
+        },
+        {
+          "id": "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+          "first": 157,
+          "start_distance": 265.2,
+          "nearest": 264.2,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 169
+        },
+        {
+          "id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+          "first": 157,
+          "start_distance": 264.7,
+          "nearest": 263.6,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 169
+        },
+        {
+          "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+          "first": 171,
+          "start_distance": 322.1,
+          "nearest": 319.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 175
+        },
+        {
+          "id": "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+          "first": 171,
+          "start_distance": 273.9,
+          "nearest": 266.6,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 175
+        },
+        {
+          "id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+          "first": 171,
+          "start_distance": 274.8,
+          "nearest": 272.2,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 175
+        },
+        {
+          "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+          "first": 177,
+          "start_distance": 319.0,
+          "nearest": 292.7,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 183,
+          "death_distance": 289.1
+        },
+        {
+          "id": "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+          "first": 177,
+          "start_distance": 266.6,
+          "nearest": 266.6,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 189
+        },
+        {
+          "id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+          "first": 177,
+          "start_distance": 272.2,
+          "nearest": 265.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 189
+        },
+        {
+          "id": "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+          "first": 191,
+          "start_distance": 279.0,
+          "nearest": 279.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 195
+        },
+        {
+          "id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+          "first": 191,
+          "start_distance": 279.8,
+          "nearest": 279.8,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 195
+        },
+        {
+          "id": "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+          "first": 197,
+          "start_distance": 283.0,
+          "nearest": 268.9,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 209
+        },
+        {
+          "id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+          "first": 197,
+          "start_distance": 289.3,
+          "nearest": 262.6,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 209
+        },
+        {
+          "id": "b3afd406-373a-4ff5-92f0-66fad192c71e",
+          "first": 204,
+          "start_distance": 234.9,
+          "nearest": 234.9,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 204,
+          "death_distance": 231.6
+        },
+        {
+          "id": "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+          "first": 211,
+          "start_distance": 268.9,
+          "nearest": 263.5,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 215
+        },
+        {
+          "id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+          "first": 211,
+          "start_distance": 262.6,
+          "nearest": 250.6,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 215
+        },
+        {
+          "id": "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+          "first": 217,
+          "start_distance": 258.9,
+          "nearest": 257.6,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 221
+        },
+        {
+          "id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+          "first": 217,
+          "start_distance": 252.8,
+          "nearest": 252.8,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 221
+        },
+        {
+          "id": "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+          "first": 223,
+          "start_distance": 258.5,
+          "nearest": 251.4,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 229
+        },
+        {
+          "id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+          "first": 223,
+          "start_distance": 253.1,
+          "nearest": 253.1,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 229
+        },
+        {
+          "id": "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+          "first": 231,
+          "start_distance": 251.4,
+          "nearest": 229.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 241
+        },
+        {
+          "id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+          "first": 231,
+          "start_distance": 254.0,
+          "nearest": 232.1,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 241
+        },
+        {
+          "id": "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+          "first": 243,
+          "start_distance": 229.0,
+          "nearest": 223.2,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 249
+        },
+        {
+          "id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+          "first": 243,
+          "start_distance": 235.7,
+          "nearest": 227.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 249
+        },
+        {
+          "id": "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+          "first": 251,
+          "start_distance": 225.4,
+          "nearest": 225.4,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 254
+        },
+        {
+          "id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+          "first": 251,
+          "start_distance": 227.0,
+          "nearest": 216.1,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 254
+        },
+        {
+          "id": "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+          "first": 257,
+          "start_distance": 229.4,
+          "nearest": 199.9,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 267
+        },
+        {
+          "id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+          "first": 257,
+          "start_distance": 218.8,
+          "nearest": 218.1,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 265,
+          "death_distance": 225.8
+        },
+        {
+          "id": "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+          "first": 269,
+          "start_distance": 204.7,
+          "nearest": 202.8,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 276,
+          "death_distance": 201.9
+        },
+        {
+          "id": "b3afd406-373a-4ff5-92f0-66fad192c71e",
+          "first": 360,
+          "start_distance": 263.7,
+          "nearest": 250.9,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 369
+        },
+        {
+          "id": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+          "first": 365,
+          "start_distance": 271.5,
+          "nearest": 249.9,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 369
+        },
+        {
+          "id": "b3afd406-373a-4ff5-92f0-66fad192c71e",
+          "first": 371,
+          "start_distance": 251.3,
+          "nearest": 245.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 375
+        },
+        {
+          "id": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+          "first": 371,
+          "start_distance": 249.9,
+          "nearest": 234.5,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 375
+        },
+        {
+          "id": "b3afd406-373a-4ff5-92f0-66fad192c71e",
+          "first": 377,
+          "start_distance": 245.0,
+          "nearest": 230.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 388
+        },
+        {
+          "id": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+          "first": 377,
+          "start_distance": 234.5,
+          "nearest": 224.9,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 388
+        },
+        {
+          "id": "b3afd406-373a-4ff5-92f0-66fad192c71e",
+          "first": 390,
+          "start_distance": 230.5,
+          "nearest": 230.5,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 391,
+          "death_distance": 224.9
+        },
+        {
+          "id": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+          "first": 390,
+          "start_distance": 237.7,
+          "nearest": 231.4,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 395
+        },
+        {
+          "id": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+          "first": 397,
+          "start_distance": 239.4,
+          "nearest": 239.4,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 397,
+          "death_distance": 238.9
+        },
+        {
+          "id": "9a657b6b-2e33-4013-b733-c638a256044e",
+          "first": 621,
+          "start_distance": 316.3,
+          "nearest": 316.3,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 621,
+          "death_distance": 312.3
+        },
+        {
+          "id": "59c4cf53-8a1f-4212-a97b-e70628771439",
+          "first": 735,
+          "start_distance": 367.0,
+          "nearest": 367.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 735
+        },
+        {
+          "id": "59c4cf53-8a1f-4212-a97b-e70628771439",
+          "first": 737,
+          "start_distance": 369.0,
+          "nearest": 368.1,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 742
+        },
+        {
+          "id": "59c4cf53-8a1f-4212-a97b-e70628771439",
+          "first": 744,
+          "start_distance": 378.1,
+          "nearest": 378.1,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 748,
+          "death_distance": 376.7
+        },
+        {
+          "id": "f6777dfd-31e5-43ce-bd9a-f98535427bd4",
+          "first": 769,
+          "start_distance": 366.5,
+          "nearest": 366.5,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 769
+        },
+        {
+          "id": "f6777dfd-31e5-43ce-bd9a-f98535427bd4",
+          "first": 771,
+          "start_distance": 366.5,
+          "nearest": 361.7,
+          "saw_team_exit": false,
+          "end": "wall",
+          "dead": true,
+          "last": 773,
+          "death_distance": 361.7
+        },
+        {
+          "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+          "first": 802,
+          "start_distance": 213.1,
+          "nearest": 203.0,
+          "saw_team_exit": false,
+          "end": "unknown",
+          "dead": false,
+          "last": 815
+        }
+      ]
+    },
+    {
+      "round": 51,
+      "observed": 834,
+      "last": 897,
+      "turns_with_exit": 0,
+      "spans": [
+        {
+          "id": "4ac0b0bd-b449-46d8-981f-4884fbd2d89d",
+          "first": 111,
+          "start_distance": 242.5,
+          "nearest": 214.3,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 123
+        },
+        {
+          "id": "7b594b9d-81db-4a83-a798-bc6c65c7a449",
+          "first": 122,
+          "start_distance": 210.1,
+          "nearest": 210.1,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 123
+        },
+        {
+          "id": "4ac0b0bd-b449-46d8-981f-4884fbd2d89d",
+          "first": 125,
+          "start_distance": 215.0,
+          "nearest": 203.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 242
+        },
+        {
+          "id": "7b594b9d-81db-4a83-a798-bc6c65c7a449",
+          "first": 125,
+          "start_distance": 210.8,
+          "nearest": 203.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 242
+        },
+        {
+          "id": "4ac0b0bd-b449-46d8-981f-4884fbd2d89d",
+          "first": 244,
+          "start_distance": 239.2,
+          "nearest": 226.2,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 263
+        },
+        {
+          "id": "7b594b9d-81db-4a83-a798-bc6c65c7a449",
+          "first": 244,
+          "start_distance": 233.8,
+          "nearest": 226.2,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 263
+        },
+        {
+          "id": "4ac0b0bd-b449-46d8-981f-4884fbd2d89d",
+          "first": 265,
+          "start_distance": 228.4,
+          "nearest": 228.4,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 269
+        },
+        {
+          "id": "7b594b9d-81db-4a83-a798-bc6c65c7a449",
+          "first": 265,
+          "start_distance": 234.5,
+          "nearest": 231.7,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 269
+        },
+        {
+          "id": "4ac0b0bd-b449-46d8-981f-4884fbd2d89d",
+          "first": 271,
+          "start_distance": 228.4,
+          "nearest": 228.4,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 282
+        },
+        {
+          "id": "7b594b9d-81db-4a83-a798-bc6c65c7a449",
+          "first": 271,
+          "start_distance": 231.7,
+          "nearest": 229.1,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 282
+        },
+        {
+          "id": "4ac0b0bd-b449-46d8-981f-4884fbd2d89d",
+          "first": 284,
+          "start_distance": 228.4,
+          "nearest": 228.4,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 289
+        },
+        {
+          "id": "7b594b9d-81db-4a83-a798-bc6c65c7a449",
+          "first": 284,
+          "start_distance": 229.1,
+          "nearest": 229.1,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 289
+        },
+        {
+          "id": "4ac0b0bd-b449-46d8-981f-4884fbd2d89d",
+          "first": 291,
+          "start_distance": 239.7,
+          "nearest": 234.8,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 309
+        },
+        {
+          "id": "7b594b9d-81db-4a83-a798-bc6c65c7a449",
+          "first": 291,
+          "start_distance": 232.9,
+          "nearest": 216.8,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 309
+        },
+        {
+          "id": "4ac0b0bd-b449-46d8-981f-4884fbd2d89d",
+          "first": 311,
+          "start_distance": 241.8,
+          "nearest": 236.7,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 350
+        },
+        {
+          "id": "7b594b9d-81db-4a83-a798-bc6c65c7a449",
+          "first": 311,
+          "start_distance": 216.8,
+          "nearest": 216.8,
+          "saw_team_exit": false,
+          "end": "unknown",
+          "dead": false,
+          "last": 317
+        },
+        {
+          "id": "4ac0b0bd-b449-46d8-981f-4884fbd2d89d",
+          "first": 352,
+          "start_distance": 246.8,
+          "nearest": 242.5,
+          "saw_team_exit": false,
+          "end": "wall",
+          "dead": true,
+          "last": 378,
+          "death_distance": 243.4
+        },
+        {
+          "id": "601e8e45-b13f-4a05-a000-82acb98fe1ef",
+          "first": 432,
+          "start_distance": 369.7,
+          "nearest": 343.5,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 461,
+          "death_distance": 347.6
+        },
+        {
+          "id": "7b594b9d-81db-4a83-a798-bc6c65c7a449",
+          "first": 668,
+          "start_distance": 312.0,
+          "nearest": 309.3,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 669
+        },
+        {
+          "id": "7b594b9d-81db-4a83-a798-bc6c65c7a449",
+          "first": 672,
+          "start_distance": 309.3,
+          "nearest": 286.6,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 683,
+          "death_distance": 283.8
+        },
+        {
+          "id": "094ba486-9f7b-419a-8d4d-828ff91f4cdc",
+          "first": 762,
+          "start_distance": 223.4,
+          "nearest": 221.5,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 763,
+          "death_distance": 220.3
+        },
+        {
+          "id": "1c6fee34-0a3c-4e13-b439-ade5ce72734b",
+          "first": 837,
+          "start_distance": 283.9,
+          "nearest": 272.7,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 850
+        },
+        {
+          "id": "26fb7cce-3765-4e5f-bc4e-88607404ca46",
+          "first": 838,
+          "start_distance": 268.4,
+          "nearest": 264.4,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 850
+        },
+        {
+          "id": "1c6fee34-0a3c-4e13-b439-ade5ce72734b",
+          "first": 852,
+          "start_distance": 278.9,
+          "nearest": 266.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 864
+        },
+        {
+          "id": "26fb7cce-3765-4e5f-bc4e-88607404ca46",
+          "first": 852,
+          "start_distance": 268.8,
+          "nearest": 259.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 864
+        },
+        {
+          "id": "1c6fee34-0a3c-4e13-b439-ade5ce72734b",
+          "first": 866,
+          "start_distance": 266.0,
+          "nearest": 246.1,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 870,
+          "death_distance": 248.0
+        },
+        {
+          "id": "26fb7cce-3765-4e5f-bc4e-88607404ca46",
+          "first": 866,
+          "start_distance": 259.0,
+          "nearest": 243.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 871
+        },
+        {
+          "id": "26fb7cce-3765-4e5f-bc4e-88607404ca46",
+          "first": 873,
+          "start_distance": 243.0,
+          "nearest": 204.0,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 885
+        },
+        {
+          "id": "26fb7cce-3765-4e5f-bc4e-88607404ca46",
+          "first": 887,
+          "start_distance": 204.0,
+          "nearest": 200.2,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 890
+        },
+        {
+          "id": "26fb7cce-3765-4e5f-bc4e-88607404ca46",
+          "first": 893,
+          "start_distance": 200.2,
+          "nearest": 198.6,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 897
+        }
+      ]
+    },
+    {
+      "round": 52,
+      "observed": 794,
+      "last": 899,
+      "turns_with_exit": 0,
+      "spans": [
+        {
+          "id": "ad4bb531-4b6b-438d-80e5-e6fa0748a0ca",
+          "first": 31,
+          "start_distance": 374.8,
+          "nearest": 360.6,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 38
+        },
+        {
+          "id": "ad4bb531-4b6b-438d-80e5-e6fa0748a0ca",
+          "first": 40,
+          "start_distance": 360.6,
+          "nearest": 360.6,
+          "saw_team_exit": false,
+          "end": "unknown",
+          "dead": false,
+          "last": 44
+        },
+        {
+          "id": "ad4bb531-4b6b-438d-80e5-e6fa0748a0ca",
+          "first": 123,
+          "start_distance": 334.2,
+          "nearest": 307.8,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 132
+        },
+        {
+          "id": "ad4bb531-4b6b-438d-80e5-e6fa0748a0ca",
+          "first": 134,
+          "start_distance": 307.9,
+          "nearest": 303.5,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 138
+        },
+        {
+          "id": "ad4bb531-4b6b-438d-80e5-e6fa0748a0ca",
+          "first": 140,
+          "start_distance": 317.5,
+          "nearest": 317.5,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 143,
+          "death_distance": 326.9
+        },
+        {
+          "id": "88cca80c-e876-4a2a-b64b-91306f260438",
+          "first": 272,
+          "start_distance": 340.7,
+          "nearest": 338.6,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 274,
+          "death_distance": 334.5
+        },
+        {
+          "id": "3f5f2111-a169-4efe-aa36-8909f9a7b2da",
+          "first": 301,
+          "start_distance": 266.3,
+          "nearest": 263.7,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 305
+        },
+        {
+          "id": "3f5f2111-a169-4efe-aa36-8909f9a7b2da",
+          "first": 307,
+          "start_distance": 263.7,
+          "nearest": 251.7,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 312
+        },
+        {
+          "id": "ad4bb531-4b6b-438d-80e5-e6fa0748a0ca",
+          "first": 856,
+          "start_distance": 367.7,
+          "nearest": 347.5,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 866
+        },
+        {
+          "id": "433a7028-ccd4-4e9d-b3cf-c69dfc43dcb0",
+          "first": 860,
+          "start_distance": 359.8,
+          "nearest": 340.5,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 866
+        },
+        {
+          "id": "ad4bb531-4b6b-438d-80e5-e6fa0748a0ca",
+          "first": 869,
+          "start_distance": 347.5,
+          "nearest": 339.2,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 872
+        },
+        {
+          "id": "433a7028-ccd4-4e9d-b3cf-c69dfc43dcb0",
+          "first": 869,
+          "start_distance": 340.5,
+          "nearest": 333.9,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 872
+        },
+        {
+          "id": "ad4bb531-4b6b-438d-80e5-e6fa0748a0ca",
+          "first": 877,
+          "start_distance": 335.2,
+          "nearest": 301.1,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 899
+        },
+        {
+          "id": "433a7028-ccd4-4e9d-b3cf-c69dfc43dcb0",
+          "first": 877,
+          "start_distance": 336.5,
+          "nearest": 330.0,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 885,
+          "death_distance": 333.0
+        }
+      ]
+    },
+    {
+      "round": 53,
+      "observed": 896,
+      "last": 898,
+      "turns_with_exit": 0,
+      "spans": [
+        {
+          "id": "de594177-68a6-4e5b-a453-7cea17426436",
+          "first": 44,
+          "start_distance": 356.0,
+          "nearest": 300.0,
+          "saw_team_exit": false,
+          "end": "unknown",
+          "dead": false,
+          "last": 135
+        },
+        {
+          "id": "e8abf4cc-cbf2-4f2f-bd51-754725295803",
+          "first": 259,
+          "start_distance": 316.5,
+          "nearest": 245.5,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 309,
+          "death_distance": 245.9
+        },
+        {
+          "id": "0c060478-6a98-426a-aea5-83fe034467da",
+          "first": 320,
+          "start_distance": 392.0,
+          "nearest": 270.6,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 375
+        },
+        {
+          "id": "5d963b61-693f-440b-aa5c-3c77ae11e4bb",
+          "first": 322,
+          "start_distance": 395.4,
+          "nearest": 272.5,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 375
+        },
+        {
+          "id": "5d963b61-693f-440b-aa5c-3c77ae11e4bb",
+          "first": 377,
+          "start_distance": 269.8,
+          "nearest": 212.1,
+          "saw_team_exit": false,
+          "end": "recalled",
+          "dead": true,
+          "last": 447,
+          "death_distance": 270.4
+        },
+        {
+          "id": "0c060478-6a98-426a-aea5-83fe034467da",
+          "first": 377,
+          "start_distance": 267.0,
+          "nearest": 212.4,
+          "saw_team_exit": false,
+          "end": "dead",
+          "dead": true,
+          "last": 429,
+          "death_distance": 250.9
+        },
+        {
+          "id": "0c060478-6a98-426a-aea5-83fe034467da",
+          "first": 550,
+          "start_distance": 308.3,
+          "nearest": 202.8,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 606,
+          "death_distance": 208.6
+        },
+        {
+          "id": "0c060478-6a98-426a-aea5-83fe034467da",
+          "first": 725,
+          "start_distance": 215.4,
+          "nearest": 202.6,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 758,
+          "death_distance": 215.4
+        },
+        {
+          "id": "54e6e167-6bfc-4473-afef-e7118dcfb204",
+          "first": 847,
+          "start_distance": 248.5,
+          "nearest": 246.5,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 851,
+          "death_distance": 244.5
+        }
+      ]
+    },
+    {
+      "round": 54,
+      "observed": 895,
+      "last": 899,
+      "turns_with_exit": 0,
+      "spans": [
+        {
+          "id": "e3d00392-20d3-4ef1-b22b-5d7bcc90b8e7",
+          "first": 6,
+          "start_distance": 394.1,
+          "nearest": 344.1,
+          "saw_team_exit": false,
+          "end": "unknown",
+          "dead": false,
+          "last": 62
+        },
+        {
+          "id": "d036d0ec-4435-400e-9ee0-601bfa99e3e4",
+          "first": 32,
+          "start_distance": 370.6,
+          "nearest": 327.6,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 67,
+          "death_distance": 340.4
+        },
+        {
+          "id": "056501b9-1482-4b11-adbd-8f0b0e6dbce8",
+          "first": 56,
+          "start_distance": 339.8,
+          "nearest": 327.6,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 90,
+          "death_distance": 330.1
+        },
+        {
+          "id": "b292e9a2-89d2-4950-8c30-19466a1fb33a",
+          "first": 63,
+          "start_distance": 327.3,
+          "nearest": 327.3,
+          "saw_team_exit": false,
+          "end": "dead",
+          "dead": true,
+          "last": 132,
+          "death_distance": 379.8
+        },
+        {
+          "id": "d2fc1b67-9f3a-4247-9907-1c9e51d73619",
+          "first": 92,
+          "start_distance": 362.1,
+          "nearest": 362.1,
+          "saw_team_exit": false,
+          "end": "unknown",
+          "dead": false,
+          "last": 106
+        },
+        {
+          "id": "d036d0ec-4435-400e-9ee0-601bfa99e3e4",
+          "first": 182,
+          "start_distance": 305.6,
+          "nearest": 290.8,
+          "saw_team_exit": false,
+          "end": "teleport",
+          "dead": true,
+          "last": 209,
+          "death_distance": 302.2
+        },
+        {
+          "id": "056501b9-1482-4b11-adbd-8f0b0e6dbce8",
+          "first": 269,
+          "start_distance": 341.5,
+          "nearest": 296.4,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 303,
+          "death_distance": 296.1
+        },
+        {
+          "id": "164894e5-17bb-489c-87a8-c463d157e7dd",
+          "first": 356,
+          "start_distance": 333.9,
+          "nearest": 329.3,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 384,
+          "death_distance": 355.3
+        },
+        {
+          "id": "056501b9-1482-4b11-adbd-8f0b0e6dbce8",
+          "first": 385,
+          "start_distance": 355.3,
+          "nearest": 350.3,
+          "saw_team_exit": false,
+          "end": "recalled",
+          "dead": true,
+          "last": 436,
+          "death_distance": 374.7
+        },
+        {
+          "id": "b292e9a2-89d2-4950-8c30-19466a1fb33a",
+          "first": 555,
+          "start_distance": 278.8,
+          "nearest": 273.0,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 557,
+          "death_distance": 271.4
+        },
+        {
+          "id": "f08137c5-f79e-4ea2-8a86-68f28804b3df",
+          "first": 614,
+          "start_distance": 335.9,
+          "nearest": 245.5,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 648,
+          "death_distance": 242.2
+        },
+        {
+          "id": "d521fde1-2c2b-49f6-ac43-662e64f0df1a",
+          "first": 745,
+          "start_distance": 212.5,
+          "nearest": 202.8,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 769,
+          "death_distance": 213.4
+        },
+        {
+          "id": "b292e9a2-89d2-4950-8c30-19466a1fb33a",
+          "first": 794,
+          "start_distance": 157.6,
+          "nearest": 121.3,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 841,
+          "death_distance": 126.9
+        },
+        {
+          "id": "5bca8377-d775-401a-978c-8bf59b07c169",
+          "first": 810,
+          "start_distance": 159.9,
+          "nearest": 108.8,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 899
+        }
+      ]
+    },
+    {
+      "round": 55,
+      "observed": 864,
+      "last": 898,
+      "turns_with_exit": 0,
+      "spans": [
+        {
+          "id": "5681aadc-ebb1-481d-9406-6b47d082f6f7",
+          "first": 9,
+          "start_distance": 395.0,
+          "nearest": 368.5,
+          "saw_team_exit": false,
+          "end": "unknown",
+          "dead": false,
+          "last": 21
+        },
+        {
+          "id": "56b4f58b-3996-48aa-9363-247d7be9316b",
+          "first": 11,
+          "start_distance": 388.1,
+          "nearest": 345.2,
+          "saw_team_exit": false,
+          "end": "recalled",
+          "dead": true,
+          "last": 70,
+          "death_distance": 351.1
+        },
+        {
+          "id": "15be060a-5b65-487e-89b9-decfa2be48d4",
+          "first": 237,
+          "start_distance": 354.0,
+          "nearest": 349.3,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 246,
+          "death_distance": 354.0
+        },
+        {
+          "id": "15be060a-5b65-487e-89b9-decfa2be48d4",
+          "first": 337,
+          "start_distance": 379.0,
+          "nearest": 372.8,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 340
+        },
+        {
+          "id": "15be060a-5b65-487e-89b9-decfa2be48d4",
+          "first": 342,
+          "start_distance": 372.8,
+          "nearest": 359.0,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 377,
+          "death_distance": 357.8
+        },
+        {
+          "id": "0a4983ac-6d17-43e0-a674-f469e25450d6",
+          "first": 422,
+          "start_distance": 251.4,
+          "nearest": 203.3,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 501
+        },
+        {
+          "id": "0a4983ac-6d17-43e0-a674-f469e25450d6",
+          "first": 504,
+          "start_distance": 256.3,
+          "nearest": 244.3,
+          "saw_team_exit": false,
+          "end": "recalled",
+          "dead": true,
+          "last": 519,
+          "death_distance": 249.9
+        }
+      ]
+    },
+    {
+      "round": 56,
+      "observed": 549,
+      "last": 575,
+      "turns_with_exit": 0,
+      "spans": [
+        {
+          "id": "2267a1cb-0ca0-471f-928b-c78494f48cfb",
+          "first": 105,
+          "start_distance": 344.8,
+          "nearest": 344.8,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 105
+        },
+        {
+          "id": "2267a1cb-0ca0-471f-928b-c78494f48cfb",
+          "first": 107,
+          "start_distance": 344.8,
+          "nearest": 317.2,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 112
+        },
+        {
+          "id": "651ee5f2-2020-4f6c-a405-6fef903fef77",
+          "first": 108,
+          "start_distance": 357.1,
+          "nearest": 343.3,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 112
+        },
+        {
+          "id": "2267a1cb-0ca0-471f-928b-c78494f48cfb",
+          "first": 115,
+          "start_distance": 317.2,
+          "nearest": 291.9,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 125
+        },
+        {
+          "id": "651ee5f2-2020-4f6c-a405-6fef903fef77",
+          "first": 115,
+          "start_distance": 343.3,
+          "nearest": 333.3,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 125
+        },
+        {
+          "id": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+          "first": 123,
+          "start_distance": 291.9,
+          "nearest": 287.8,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 125
+        },
+        {
+          "id": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+          "first": 127,
+          "start_distance": 287.8,
+          "nearest": 258.5,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 132
+        },
+        {
+          "id": "651ee5f2-2020-4f6c-a405-6fef903fef77",
+          "first": 127,
+          "start_distance": 333.5,
+          "nearest": 333.5,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 132
+        },
+        {
+          "id": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+          "first": 134,
+          "start_distance": 256.6,
+          "nearest": 256.6,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 139
+        },
+        {
+          "id": "651ee5f2-2020-4f6c-a405-6fef903fef77",
+          "first": 134,
+          "start_distance": 337.6,
+          "nearest": 337.6,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 139
+        },
+        {
+          "id": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+          "first": 142,
+          "start_distance": 260.0,
+          "nearest": 251.5,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 145
+        },
+        {
+          "id": "651ee5f2-2020-4f6c-a405-6fef903fef77",
+          "first": 142,
+          "start_distance": 340.8,
+          "nearest": 332.9,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 145
+        },
+        {
+          "id": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+          "first": 147,
+          "start_distance": 251.5,
+          "nearest": 236.5,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 150,
+          "death_distance": 236.4
+        },
+        {
+          "id": "651ee5f2-2020-4f6c-a405-6fef903fef77",
+          "first": 147,
+          "start_distance": 332.9,
+          "nearest": 203.2,
+          "saw_team_exit": false,
+          "end": "recalled",
+          "dead": true,
+          "last": 231,
+          "death_distance": 213.0
+        },
+        {
+          "id": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+          "first": 285,
+          "start_distance": 289.3,
+          "nearest": 267.3,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 292
+        },
+        {
+          "id": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+          "first": 294,
+          "start_distance": 267.3,
+          "nearest": 266.6,
+          "saw_team_exit": false,
+          "end": "censored",
+          "dead": false,
+          "last": 300
+        },
+        {
+          "id": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+          "first": 302,
+          "start_distance": 275.8,
+          "nearest": 275.8,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 310,
+          "death_distance": 275.1
+        },
+        {
+          "id": "e69ccf86-1fa3-4c2e-9e04-599783dc6b2e",
+          "first": 311,
+          "start_distance": 275.1,
+          "nearest": 274.4,
+          "saw_team_exit": false,
+          "end": "recalled",
+          "dead": true,
+          "last": 320,
+          "death_distance": 287.1
+        },
+        {
+          "id": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+          "first": 413,
+          "start_distance": 309.3,
+          "nearest": 237.0,
+          "saw_team_exit": false,
+          "end": "trap",
+          "dead": true,
+          "last": 491,
+          "death_distance": 234.1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "exp_id": "exp_010_seppuku_A",
+  "archetype": "assassin_pack",
+  "description": "Class-A Per-Mouse Assassin Beam + SeppukuController + Subgoal + AFK-bypass",
+  "params": {
+    "enable_recall": true,
+    "recall_margin": 1.1,
+    "expected_squad_rate": 20.0
+  },
+  "metrics": {
+    "mean_score": 868.3,
+    "p50_score": 766,
+    "winrate": 50.0,
+    "avg_expeditions": 6.5,
+    "avg_losses": 33.67,
+    "avg_kills": 8.0,
+    "turn_ms": 3.21
+  },
+  "per_seed": [
+    {
+      "seed": 201,
+      "score": 698,
+      "rank": 2,
+      "won": 0,
+      "kills": 12,
+      "losses": 25,
+      "expeditions": 6,
+      "turn_ms": 2.382621534371765,
+      "standings": [
+        {
+          "team_id": "opp0_greedy_farmer",
+          "score": 998,
+          "kills": 0,
+          "losses": 23,
+          "steps": 4629,
+          "expeditions": 5,
+          "rank": 1
+        },
+        {
+          "team_id": "cand_assassin_pack",
+          "score": 698,
+          "kills": 12,
+          "losses": 25,
+          "steps": 4834,
+          "expeditions": 6,
+          "rank": 2
+        },
+        {
+          "team_id": "opp2_center_camper_ganker",
+          "score": 571,
+          "kills": 5,
+          "losses": 56,
+          "steps": 6095,
+          "expeditions": 10,
+          "rank": 3
+        },
+        {
+          "team_id": "opp4_ring_sweeper",
+          "score": 437,
+          "kills": 1,
+          "losses": 61,
+          "steps": 4235,
+          "expeditions": 9,
+          "rank": 4
+        },
+        {
+          "team_id": "opp3_tank_survivor",
+          "score": 245,
+          "kills": 1,
+          "losses": 29,
+          "steps": 3369,
+          "expeditions": 4,
+          "rank": 5
+        },
+        {
+          "team_id": "opp1_explorer_rusher",
+          "score": 233,
+          "kills": 0,
+          "losses": 36,
+          "steps": 5388,
+          "expeditions": 7,
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "seed": 202,
+      "score": 766,
+      "rank": 3,
+      "won": 0,
+      "kills": 7,
+      "losses": 17,
+      "expeditions": 4,
+      "turn_ms": 4.374140156259898,
+      "standings": [
+        {
+          "team_id": "opp0_greedy_farmer",
+          "score": 853,
+          "kills": 0,
+          "losses": 21,
+          "steps": 5633,
+          "expeditions": 4,
+          "rank": 1
+        },
+        {
+          "team_id": "opp3_tank_survivor",
+          "score": 840,
+          "kills": 1,
+          "losses": 13,
+          "steps": 5855,
+          "expeditions": 3,
+          "rank": 2
+        },
+        {
+          "team_id": "cand_assassin_pack",
+          "score": 766,
+          "kills": 7,
+          "losses": 17,
+          "steps": 7106,
+          "expeditions": 4,
+          "rank": 3
+        },
+        {
+          "team_id": "opp4_ring_sweeper",
+          "score": 502,
+          "kills": 1,
+          "losses": 25,
+          "steps": 7598,
+          "expeditions": 5,
+          "rank": 4
+        },
+        {
+          "team_id": "opp2_center_camper_ganker",
+          "score": 498,
+          "kills": 4,
+          "losses": 46,
+          "steps": 7024,
+          "expeditions": 10,
+          "rank": 5
+        },
+        {
+          "team_id": "opp1_explorer_rusher",
+          "score": 144,
+          "kills": 0,
+          "losses": 42,
+          "steps": 6359,
+          "expeditions": 6,
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "seed": 203,
+      "score": 607,
+      "rank": 3,
+      "won": 0,
+      "kills": 3,
+      "losses": 64,
+      "expeditions": 10,
+      "turn_ms": 2.55205328439132,
+      "standings": [
+        {
+          "team_id": "opp0_greedy_farmer",
+          "score": 841,
+          "kills": 0,
+          "losses": 12,
+          "steps": 3542,
+          "expeditions": 3,
+          "rank": 1
+        },
+        {
+          "team_id": "opp2_center_camper_ganker",
+          "score": 663,
+          "kills": 8,
+          "losses": 49,
+          "steps": 6198,
+          "expeditions": 10,
+          "rank": 2
+        },
+        {
+          "team_id": "cand_assassin_pack",
+          "score": 607,
+          "kills": 3,
+          "losses": 64,
+          "steps": 4753,
+          "expeditions": 10,
+          "rank": 3
+        },
+        {
+          "team_id": "opp3_tank_survivor",
+          "score": 496,
+          "kills": 1,
+          "losses": 21,
+          "steps": 4068,
+          "expeditions": 3,
+          "rank": 4
+        },
+        {
+          "team_id": "opp4_ring_sweeper",
+          "score": 338,
+          "kills": 2,
+          "losses": 59,
+          "steps": 5851,
+          "expeditions": 9,
+          "rank": 5
+        },
+        {
+          "team_id": "opp1_explorer_rusher",
+          "score": 154,
+          "kills": 0,
+          "losses": 70,
+          "steps": 5031,
+          "expeditions": 10,
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "seed": 204,
+      "score": 1147,
+      "rank": 1,
+      "won": 1,
+      "kills": 13,
+      "losses": 28,
+      "expeditions": 7,
+      "turn_ms": 4.155648821874536,
+      "standings": [
+        {
+          "team_id": "cand_assassin_pack",
+          "score": 1147,
+          "kills": 13,
+          "losses": 28,
+          "steps": 6920,
+          "expeditions": 7,
+          "rank": 1
+        },
+        {
+          "team_id": "opp0_greedy_farmer",
+          "score": 932,
+          "kills": 0,
+          "losses": 44,
+          "steps": 4848,
+          "expeditions": 7,
+          "rank": 2
+        },
+        {
+          "team_id": "opp2_center_camper_ganker",
+          "score": 618,
+          "kills": 10,
+          "losses": 28,
+          "steps": 8917,
+          "expeditions": 7,
+          "rank": 3
+        },
+        {
+          "team_id": "opp3_tank_survivor",
+          "score": 488,
+          "kills": 2,
+          "losses": 18,
+          "steps": 4568,
+          "expeditions": 3,
+          "rank": 4
+        },
+        {
+          "team_id": "opp4_ring_sweeper",
+          "score": 470,
+          "kills": 9,
+          "losses": 30,
+          "steps": 6834,
+          "expeditions": 4,
+          "rank": 5
+        },
+        {
+          "team_id": "opp1_explorer_rusher",
+          "score": 325,
+          "kills": 0,
+          "losses": 20,
+          "steps": 7069,
+          "expeditions": 3,
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "seed": 205,
+      "score": 1337,
+      "rank": 1,
+      "won": 1,
+      "kills": 8,
+      "losses": 38,
+      "expeditions": 7,
+      "turn_ms": 3.3310595405936283,
+      "standings": [
+        {
+          "team_id": "cand_assassin_pack",
+          "score": 1337,
+          "kills": 8,
+          "losses": 38,
+          "steps": 8380,
+          "expeditions": 7,
+          "rank": 1
+        },
+        {
+          "team_id": "opp2_center_camper_ganker",
+          "score": 1014,
+          "kills": 4,
+          "losses": 46,
+          "steps": 7507,
+          "expeditions": 9,
+          "rank": 2
+        },
+        {
+          "team_id": "opp0_greedy_farmer",
+          "score": 877,
+          "kills": 0,
+          "losses": 24,
+          "steps": 5610,
+          "expeditions": 5,
+          "rank": 3
+        },
+        {
+          "team_id": "opp3_tank_survivor",
+          "score": 814,
+          "kills": 2,
+          "losses": 24,
+          "steps": 6260,
+          "expeditions": 4,
+          "rank": 4
+        },
+        {
+          "team_id": "opp4_ring_sweeper",
+          "score": 688,
+          "kills": 2,
+          "losses": 31,
+          "steps": 6172,
+          "expeditions": 5,
+          "rank": 5
+        },
+        {
+          "team_id": "opp1_explorer_rusher",
+          "score": 494,
+          "kills": 0,
+          "losses": 19,
+          "steps": 6168,
+          "expeditions": 3,
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "seed": 206,
+      "score": 655,
+      "rank": 1,
+      "won": 1,
+      "kills": 5,
+      "losses": 30,
+      "expeditions": 5,
+      "turn_ms": 2.4485399906325256,
+      "standings": [
+        {
+          "team_id": "cand_assassin_pack",
+          "score": 655,
+          "kills": 5,
+          "losses": 30,
+          "steps": 4284,
+          "expeditions": 5,
+          "rank": 1
+        },
+        {
+          "team_id": "opp3_tank_survivor",
+          "score": 421,
+          "kills": 3,
+          "losses": 27,
+          "steps": 3672,
+          "expeditions": 4,
+          "rank": 2
+        },
+        {
+          "team_id": "opp2_center_camper_ganker",
+          "score": 369,
+          "kills": 7,
+          "losses": 32,
+          "steps": 5483,
+          "expeditions": 8,
+          "rank": 3
+        },
+        {
+          "team_id": "opp4_ring_sweeper",
+          "score": 340,
+          "kills": 4,
+          "losses": 44,
+          "steps": 5033,
+          "expeditions": 6,
+          "rank": 4
+        },
+        {
+          "team_id": "opp0_greedy_farmer",
+          "score": 329,
+          "kills": 0,
+          "losses": 27,
+          "steps": 5801,
+          "expeditions": 6,
+          "rank": 5
+        },
+        {
+          "team_id": "opp1_explorer_rusher",
+          "score": 307,
+          "kills": 0,
+          "losses": 22,
+          "steps": 3939,
+          "expeditions": 3,
+          "rank": 6
+        }
+      ]
+    }
+  ]
+}

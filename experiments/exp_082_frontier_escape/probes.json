@@ -1,0 +1,282 @@
+[
+  {
+    "round": 51,
+    "start_turn": 432,
+    "position": [
+      563,
+      748
+    ],
+    "variant": "exp_0_0",
+    "shortest_possible_steps": 225,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 26.2,
+    "most_repeated_position": [
+      [
+        566,
+        747
+      ],
+      2
+    ]
+  },
+  {
+    "round": 51,
+    "start_turn": 432,
+    "position": [
+      563,
+      748
+    ],
+    "variant": "exp_0.6_0.7",
+    "shortest_possible_steps": 225,
+    "turns": 139,
+    "reached": true,
+    "best_inward": 55.5,
+    "most_repeated_position": [
+      [
+        584,
+        725
+      ],
+      2
+    ]
+  },
+  {
+    "round": 51,
+    "start_turn": 432,
+    "position": [
+      563,
+      748
+    ],
+    "variant": "exp_0_1.5",
+    "shortest_possible_steps": 225,
+    "turns": 97,
+    "reached": true,
+    "best_inward": 55.5,
+    "most_repeated_position": [
+      [
+        563,
+        748
+      ],
+      1
+    ]
+  },
+  {
+    "round": 51,
+    "start_turn": 432,
+    "position": [
+      563,
+      748
+    ],
+    "variant": "exp_1_1.5",
+    "shortest_possible_steps": 225,
+    "turns": 121,
+    "reached": true,
+    "best_inward": 55.5,
+    "most_repeated_position": [
+      [
+        604,
+        724
+      ],
+      2
+    ]
+  },
+  {
+    "round": 51,
+    "start_turn": 432,
+    "position": [
+      563,
+      748
+    ],
+    "variant": "exp_0.4_2.4",
+    "shortest_possible_steps": 225,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 40.6,
+    "most_repeated_position": [
+      [
+        643,
+        730
+      ],
+      2
+    ]
+  },
+  {
+    "round": 51,
+    "start_turn": 432,
+    "position": [
+      563,
+      748
+    ],
+    "variant": "exp_1.2_0",
+    "shortest_possible_steps": 225,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 42.3,
+    "most_repeated_position": [
+      [
+        589,
+        723
+      ],
+      3
+    ]
+  },
+  {
+    "round": 51,
+    "start_turn": 432,
+    "position": [
+      563,
+      748
+    ],
+    "variant": "exp_2.4_1.5",
+    "shortest_possible_steps": 225,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 26.9,
+    "most_repeated_position": [
+      [
+        566,
+        747
+      ],
+      2
+    ]
+  },
+  {
+    "round": 52,
+    "start_turn": 123,
+    "position": [
+      739,
+      475
+    ],
+    "variant": "exp_0_0",
+    "shortest_possible_steps": 302,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 33.8,
+    "most_repeated_position": [
+      [
+        727,
+        470
+      ],
+      2
+    ]
+  },
+  {
+    "round": 52,
+    "start_turn": 123,
+    "position": [
+      739,
+      475
+    ],
+    "variant": "exp_0.6_0.7",
+    "shortest_possible_steps": 302,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 33.8,
+    "most_repeated_position": [
+      [
+        727,
+        470
+      ],
+      2
+    ]
+  },
+  {
+    "round": 52,
+    "start_turn": 123,
+    "position": [
+      739,
+      475
+    ],
+    "variant": "exp_0_1.5",
+    "shortest_possible_steps": 302,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 33.8,
+    "most_repeated_position": [
+      [
+        727,
+        470
+      ],
+      2
+    ]
+  },
+  {
+    "round": 52,
+    "start_turn": 123,
+    "position": [
+      739,
+      475
+    ],
+    "variant": "exp_1_1.5",
+    "shortest_possible_steps": 302,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 33.8,
+    "most_repeated_position": [
+      [
+        727,
+        470
+      ],
+      2
+    ]
+  },
+  {
+    "round": 52,
+    "start_turn": 123,
+    "position": [
+      739,
+      475
+    ],
+    "variant": "exp_0.4_2.4",
+    "shortest_possible_steps": 302,
+    "turns": 134,
+    "reached": true,
+    "best_inward": 56.2,
+    "most_repeated_position": [
+      [
+        727,
+        470
+      ],
+      2
+    ]
+  },
+  {
+    "round": 52,
+    "start_turn": 123,
+    "position": [
+      739,
+      475
+    ],
+    "variant": "exp_1.2_0",
+    "shortest_possible_steps": 302,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 33.8,
+    "most_repeated_position": [
+      [
+        727,
+        470
+      ],
+      2
+    ]
+  },
+  {
+    "round": 52,
+    "start_turn": 123,
+    "position": [
+      739,
+      475
+    ],
+    "variant": "exp_2.4_1.5",
+    "shortest_possible_steps": 302,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 33.8,
+    "most_repeated_position": [
+      [
+        727,
+        470
+      ],
+      2
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "21": {
+    "turns_with_server_errors": 16,
+    "contact_turns": 183,
+    "sent_mouse_attacks": 9,
+    "dash_completed": 7,
+    "dash_collision": 2
+  },
+  "23": {
+    "turns_with_server_errors": 5,
+    "contact_turns": 118,
+    "sent_mouse_attacks": 4,
+    "dash_completed": 4
+  }
+}

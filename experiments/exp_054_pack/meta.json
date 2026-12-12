@@ -1,0 +1,19 @@
+{
+  "checkpoint": "/home/ivan/projects/gt/experiments/exp_054_pack/start.pt",
+  "teams": 25,
+  "turns": 900,
+  "seeds": [
+    54101,
+    54102,
+    54103,
+    54104
+  ],
+  "soft_pack_radius": 6,
+  "excess_growth_penalty": 0.015,
+  "excess_growth_cap": 0.09,
+  "collision_penalty": 0.04,
+  "before": "original decoder",
+  "after": "leader follow with endpoint reservations",
+  "spaced": "leader follow with occupied paths and sidesteps",
+  "optimizer": "Muon on trainable matrices, AdamW on remaining tensors"
+}

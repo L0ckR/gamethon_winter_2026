@@ -1,0 +1,19 @@
+{
+  "exp_054_pack_u280": {
+    "recall_commands": 1,
+    "hatch_path_steps": 0,
+    "low_hp_cheese_mouse_turns": 18,
+    "heal_orders": 11,
+    "healed_when_low_and_stocked": 11,
+    "one_mouse_one_coin_turns": 0,
+    "reported_dead_moves": 7,
+    "dead_reason_dead": 2,
+    "trap_move_outcomes": 17,
+    "dead_reason_trap": 5,
+    "carrier_dead_moves": 2,
+    "turns": 254,
+    "first": 2,
+    "last": 256,
+    "min_radius": 225.9
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "jobs": [
+    [
+      "exp_028_genetic_moves",
+      "solo_history_bc",
+      {
+        "ckpt": "/home/ivan/projects/gt/experiments/exp_027_solo_history/comparison.pt",
+        "genetic_moves": true
+      },
+      [
+        "greedy_farmer",
+        "assassin_pack",
+        "centralized_squad",
+        "hydra_pack_breakthrough"
+      ],
+      9131,
+      360,
+      "large",
+      false
+    ],
+    [
+      "exp_028_genetic_moves",
+      "solo_history_bc",
+      {
+        "ckpt": "/home/ivan/projects/gt/experiments/exp_027_solo_history/comparison.pt",
+        "genetic_moves": true
+      },
+      [
+        "greedy_farmer",
+        "assassin_pack",
+        "centralized_squad",
+        "hydra_pack_breakthrough"
+      ],
+      9132,
+      360,
+      "large",
+      false
+    ],
+    [
+      "exp_028_genetic_moves",
+      "solo_history_bc",
+      {
+        "ckpt": "/home/ivan/projects/gt/experiments/exp_027_solo_history/comparison.pt",
+        "genetic_moves": true
+      },
+      [
+        "greedy_farmer",
+        "assassin_pack",
+        "centralized_squad",
+        "hydra_pack_breakthrough"
+      ],
+      9133,
+      360,
+      "large",
+      false
+    ],
+    [
+      "exp_028_genetic_moves",
+      "solo_history_bc",
+      {
+        "ckpt": "/home/ivan/projects/gt/experiments/exp_027_solo_history/comparison.pt",
+        "genetic_moves": true
+      },
+      [
+        "greedy_farmer",
+        "assassin_pack",
+        "centralized_squad",
+        "hydra_pack_breakthrough"
+      ],
+      9134,
+      360,
+      "large",
+      false
+    ]
+  ],
+  "rows": [
+    {
+      "seed": 9131,
+      "score": 1378,
+      "rank": 2,
+      "won": 0,
+      "kills": 6,
+      "losses": 13,
+      "expeditions": 4,
+      "turn_ms": 43.48005197777588,
+      "standings": [
+        {
+          "team_id": "opp0_greedy_farmer",
+          "score": 1688,
+          "kills": 0,
+          "losses": 32,
+          "steps": 9654,
+          "expeditions": 6,
+          "rank": 1
+        },
+        {
+          "team_id": "cand_solo_history_bc",
+          "score": 1378,
+          "kills": 6,
+          "losses": 13,
+          "steps": 9565,
+          "expeditions": 4,
+          "rank": 2
+        },
+        {
+          "team_id": "opp1_assassin_pack",
+          "score": 1345,
+          "kills": 6,
+          "losses": 39,
+          "steps": 9995,
+          "expeditions": 6,
+          "rank": 3
+        },
+        {
+          "team_id": "opp3_hydra_pack_breakthrough",
+          "score": 670,
+          "kills": 5,
+          "losses": 8,
+          "steps": 11363,
+          "expeditions": 3,
+          "rank": 4
+        },
+        {
+          "team_id": "opp2_centralized_squad",
+          "score": 360,
+          "kills": 2,
+          "losses": 14,
+          "steps": 2866,
+          "expeditions": 3,
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "seed": 9132,
+      "score": 513,
+      "rank": 3,
+      "won": 0,
+      "kills": 6,
+      "losses": 21,
+      "expeditions": 3,
+      "turn_ms": 39.15667714723491,
+      "standings": [
+        {
+          "team_id": "opp1_assassin_pack",
+          "score": 956,
+          "kills": 4,
+          "losses": 36,
+          "steps": 8937,
+          "expeditions": 5,
+          "rank": 1
+        },
+        {
+          "team_id": "opp0_greedy_farmer",
+          "score": 705,
+          "kills": 0,
+          "losses": 45,
+          "steps": 8739,
+          "expeditions": 6,
+          "rank": 2
+        },
+        {
+          "team_id": "cand_solo_history_bc",
+          "score": 513,
+          "kills": 6,
+          "losses": 21,
+          "steps": 7720,
+          "expeditions": 3,
+          "rank": 3
+        },
+        {
+          "team_id": "opp2_centralized_squad",
+          "score": 444,
+          "kills": 10,
+          "losses": 55,
+          "steps": 9064,
+          "expeditions": 8,
+          "rank": 4
+        },
+        {
+          "team_id": "opp3_hydra_pack_breakthrough",
+          "score": 254,
+          "kills": 2,
+          "losses": 6,
+          "steps": 14443,
+          "expeditions": 2,
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "seed": 9133,
+      "score": 394,
+      "rank": 3,
+      "won": 0,
+      "kills": 0,
+      "losses": 15,
+      "expeditions": 5,
+      "turn_ms": 11.433985558323911,
+      "standings": [
+        {
+          "team_id": "opp1_assassin_pack",
+          "score": 1338,
+          "kills": 4,
+          "losses": 13,
+          "steps": 5251,
+          "expeditions": 7,
+          "rank": 1
+        },
+        {
+          "team_id": "opp0_greedy_farmer",
+          "score": 424,
+          "kills": 0,
+          "losses": 14,
+          "steps": 4262,
+          "expeditions": 5,
+          "rank": 2
+        },
+        {
+          "team_id": "cand_solo_history_bc",
+          "score": 394,
+          "kills": 0,
+          "losses": 15,
+          "steps": 4874,
+          "expeditions": 5,
+          "rank": 3
+        },
+        {
+          "team_id": "opp2_centralized_squad",
+          "score": 311,
+          "kills": 2,
+          "losses": 51,
+          "steps": 5250,
+          "expeditions": 12,
+          "rank": 4
+        },
+        {
+          "team_id": "opp3_hydra_pack_breakthrough",
+          "score": 274,
+          "kills": 1,
+          "losses": 3,
+          "steps": 3021,
+          "expeditions": 3,
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "seed": 9134,
+      "score": 186,
+      "rank": 4,
+      "won": 0,
+      "kills": 1,
+      "losses": 16,
+      "expeditions": 4,
+      "turn_ms": 30.074536230555776,
+      "standings": [
+        {
+          "team_id": "opp2_centralized_squad",
+          "score": 611,
+          "kills": 2,
+          "losses": 32,
+          "steps": 4861,
+          "expeditions": 9,
+          "rank": 1
+        },
+        {
+          "team_id": "opp1_assassin_pack",
+          "score": 563,
+          "kills": 3,
+          "losses": 24,
+          "steps": 5365,
+          "expeditions": 7,
+          "rank": 2
+        },
+        {
+          "team_id": "opp0_greedy_farmer",
+          "score": 437,
+          "kills": 0,
+          "losses": 25,
+          "steps": 4830,
+          "expeditions": 7,
+          "rank": 3
+        },
+        {
+          "team_id": "cand_solo_history_bc",
+          "score": 186,
+          "kills": 1,
+          "losses": 16,
+          "steps": 4779,
+          "expeditions": 4,
+          "rank": 4
+        },
+        {
+          "team_id": "opp3_hydra_pack_breakthrough",
+          "score": 152,
+          "kills": 2,
+          "losses": 3,
+          "steps": 5118,
+          "expeditions": 2,
+          "rank": 5
+        }
+      ]
+    }
+  ]
+}

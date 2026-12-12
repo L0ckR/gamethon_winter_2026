@@ -1,0 +1,530 @@
+{
+  "49": {
+    "counts": {
+      "identified_hits": 17,
+      "single_guess": 5,
+      "single_correct": 5,
+      "any_guess": 5,
+      "includes_actual": 5,
+      "midpath_covered": 2
+    },
+    "examples": [
+      {
+        "turn": 341,
+        "mouse": "a0df7777-85d7-417c-ad8e-30bbba052d00",
+        "actual": [
+          448,
+          39
+        ],
+        "end": [
+          448,
+          40
+        ],
+        "candidates": [
+          [
+            448,
+            39
+          ]
+        ]
+      },
+      {
+        "turn": 410,
+        "mouse": "f41e6963-146d-4137-97d2-9b4bb591078a",
+        "actual": [
+          44,
+          435
+        ],
+        "end": [
+          45,
+          435
+        ],
+        "candidates": [
+          [
+            44,
+            435
+          ]
+        ]
+      }
+    ]
+  },
+  "50": {
+    "counts": {
+      "identified_hits": 23,
+      "single_guess": 9,
+      "single_correct": 9,
+      "any_guess": 13,
+      "includes_actual": 13,
+      "midpath_covered": 9
+    },
+    "examples": [
+      {
+        "turn": 328,
+        "mouse": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+        "actual": [
+          695,
+          556
+        ],
+        "end": [
+          692,
+          555
+        ],
+        "candidates": [
+          [
+            694,
+            556
+          ],
+          [
+            695,
+            556
+          ]
+        ]
+      },
+      {
+        "turn": 328,
+        "mouse": "a545e3df-574d-4f1f-854b-6c956b612da0",
+        "actual": [
+          695,
+          556
+        ],
+        "end": [
+          694,
+          556
+        ],
+        "candidates": [
+          [
+            694,
+            556
+          ],
+          [
+            695,
+            556
+          ]
+        ]
+      },
+      {
+        "turn": 372,
+        "mouse": "b3afd406-373a-4ff5-92f0-66fad192c71e",
+        "actual": [
+          646,
+          499
+        ],
+        "end": [
+          644,
+          499
+        ],
+        "candidates": [
+          [
+            644,
+            499
+          ],
+          [
+            645,
+            499
+          ],
+          [
+            646,
+            499
+          ]
+        ]
+      },
+      {
+        "turn": 646,
+        "mouse": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+        "actual": [
+          536,
+          64
+        ],
+        "end": [
+          536,
+          66
+        ],
+        "candidates": [
+          [
+            536,
+            64
+          ],
+          [
+            536,
+            65
+          ],
+          [
+            536,
+            66
+          ]
+        ]
+      },
+      {
+        "turn": 646,
+        "mouse": "f6777dfd-31e5-43ce-bd9a-f98535427bd4",
+        "actual": [
+          536,
+          64
+        ],
+        "end": [
+          535,
+          66
+        ],
+        "candidates": [
+          [
+            536,
+            64
+          ]
+        ]
+      },
+      {
+        "turn": 646,
+        "mouse": "9a657b6b-2e33-4013-b733-c638a256044e",
+        "actual": [
+          536,
+          63
+        ],
+        "end": [
+          534,
+          66
+        ],
+        "candidates": [
+          [
+            536,
+            63
+          ]
+        ]
+      },
+      {
+        "turn": 646,
+        "mouse": "cc9c050a-5874-4955-ab4c-4311056b3125",
+        "actual": [
+          536,
+          64
+        ],
+        "end": [
+          535,
+          65
+        ],
+        "candidates": [
+          [
+            536,
+            64
+          ]
+        ]
+      },
+      {
+        "turn": 646,
+        "mouse": "c1646864-b093-4246-b203-13f091c6b95d",
+        "actual": [
+          536,
+          64
+        ],
+        "end": [
+          535,
+          67
+        ],
+        "candidates": [
+          [
+            536,
+            64
+          ]
+        ]
+      },
+      {
+        "turn": 646,
+        "mouse": "2991d18f-309f-4e1d-b731-e5486792f34a",
+        "actual": [
+          536,
+          63
+        ],
+        "end": [
+          535,
+          64
+        ],
+        "candidates": [
+          [
+            536,
+            63
+          ]
+        ]
+      }
+    ]
+  },
+  "51": {
+    "counts": {
+      "identified_hits": 6,
+      "single_guess": 4,
+      "single_correct": 4,
+      "any_guess": 4,
+      "includes_actual": 4
+    },
+    "examples": []
+  },
+  "52": {
+    "counts": {
+      "identified_hits": 18,
+      "any_guess": 11,
+      "includes_actual": 11,
+      "midpath_covered": 7,
+      "single_guess": 9,
+      "single_correct": 9
+    },
+    "examples": [
+      {
+        "turn": 269,
+        "mouse": "88cca80c-e876-4a2a-b64b-91306f260438",
+        "actual": [
+          331,
+          87
+        ],
+        "end": [
+          329,
+          87
+        ],
+        "candidates": [
+          [
+            329,
+            87
+          ],
+          [
+            330,
+            87
+          ],
+          [
+            331,
+            87
+          ]
+        ]
+      },
+      {
+        "turn": 404,
+        "mouse": "d6888c1b-e346-4f4f-b9ac-39818883182c",
+        "actual": [
+          660,
+          240
+        ],
+        "end": [
+          660,
+          239
+        ],
+        "candidates": [
+          [
+            660,
+            240
+          ]
+        ]
+      },
+      {
+        "turn": 540,
+        "mouse": "88cca80c-e876-4a2a-b64b-91306f260438",
+        "actual": [
+          756,
+          404
+        ],
+        "end": [
+          755,
+          404
+        ],
+        "candidates": [
+          [
+            756,
+            404
+          ]
+        ]
+      },
+      {
+        "turn": 664,
+        "mouse": "25dd2892-6e40-434e-b93e-ce382e3a12be",
+        "actual": [
+          675,
+          492
+        ],
+        "end": [
+          674,
+          491
+        ],
+        "candidates": [
+          [
+            675,
+            492
+          ]
+        ]
+      },
+      {
+        "turn": 676,
+        "mouse": "745ce5bd-5403-4b3d-beb1-3e0af377613c",
+        "actual": [
+          627,
+          471
+        ],
+        "end": [
+          627,
+          469
+        ],
+        "candidates": [
+          [
+            627,
+            471
+          ]
+        ]
+      },
+      {
+        "turn": 798,
+        "mouse": "433a7028-ccd4-4e9d-b3cf-c69dfc43dcb0",
+        "actual": [
+          740,
+          552
+        ],
+        "end": [
+          737,
+          552
+        ],
+        "candidates": [
+          [
+            740,
+            552
+          ]
+        ]
+      },
+      {
+        "turn": 806,
+        "mouse": "d1e9cc5e-3637-4680-ba3c-3df8b36ef199",
+        "actual": [
+          720,
+          539
+        ],
+        "end": [
+          718,
+          539
+        ],
+        "candidates": [
+          [
+            720,
+            539
+          ]
+        ]
+      }
+    ]
+  },
+  "53": {
+    "counts": {
+      "identified_hits": 9,
+      "any_guess": 5,
+      "includes_actual": 5,
+      "midpath_covered": 3,
+      "single_guess": 3,
+      "single_correct": 3
+    },
+    "examples": [
+      {
+        "turn": 47,
+        "mouse": "0c060478-6a98-426a-aea5-83fe034467da",
+        "actual": [
+          408,
+          755
+        ],
+        "end": [
+          408,
+          756
+        ],
+        "candidates": [
+          [
+            408,
+            755
+          ],
+          [
+            408,
+            756
+          ]
+        ]
+      },
+      {
+        "turn": 199,
+        "mouse": "de594177-68a6-4e5b-a453-7cea17426436",
+        "actual": [
+          507,
+          60
+        ],
+        "end": [
+          507,
+          62
+        ],
+        "candidates": [
+          [
+            507,
+            60
+          ],
+          [
+            507,
+            61
+          ],
+          [
+            507,
+            62
+          ]
+        ]
+      },
+      {
+        "turn": 408,
+        "mouse": "0c060478-6a98-426a-aea5-83fe034467da",
+        "actual": [
+          344,
+          631
+        ],
+        "end": [
+          346,
+          632
+        ],
+        "candidates": [
+          [
+            344,
+            631
+          ]
+        ]
+      }
+    ]
+  },
+  "54": {
+    "counts": {
+      "identified_hits": 4,
+      "single_guess": 2,
+      "single_correct": 2,
+      "any_guess": 2,
+      "includes_actual": 2,
+      "midpath_covered": 2
+    },
+    "examples": [
+      {
+        "turn": 66,
+        "mouse": "d036d0ec-4435-400e-9ee0-601bfa99e3e4",
+        "actual": [
+          124,
+          228
+        ],
+        "end": [
+          123,
+          231
+        ],
+        "candidates": [
+          [
+            124,
+            228
+          ]
+        ]
+      },
+      {
+        "turn": 68,
+        "mouse": "056501b9-1482-4b11-adbd-8f0b0e6dbce8",
+        "actual": [
+          124,
+          228
+        ],
+        "end": [
+          123,
+          229
+        ],
+        "candidates": [
+          [
+            124,
+            228
+          ]
+        ]
+      }
+    ]
+  }
+}

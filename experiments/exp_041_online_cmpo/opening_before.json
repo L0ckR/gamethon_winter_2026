@@ -1,0 +1,38 @@
+[
+  {
+    "seed": 20390,
+    "scale": "large",
+    "mouse_turns": 649,
+    "repeat": 17,
+    "stationary": 64,
+    "kills": 3,
+    "attacks": 16
+  },
+  {
+    "seed": 20390,
+    "scale": "server",
+    "mouse_turns": 472,
+    "repeat": 7,
+    "stationary": 4,
+    "kills": 0,
+    "attacks": 0
+  },
+  {
+    "seed": 20491,
+    "scale": "large",
+    "mouse_turns": 298,
+    "repeat": 11,
+    "stationary": 17,
+    "kills": 1,
+    "attacks": 10
+  },
+  {
+    "seed": 20491,
+    "scale": "server",
+    "mouse_turns": 257,
+    "repeat": 52,
+    "stationary": 55,
+    "kills": 0,
+    "attacks": 2
+  }
+]

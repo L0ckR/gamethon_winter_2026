@@ -1,0 +1,12 @@
+{
+  "round": "dats-escape-test-53",
+  "turn": 377,
+  "mice": 6,
+  "response": {
+    "code": 0,
+    "errors": []
+  },
+  "right": "exp_079_enemy_tracks",
+  "left": "exp_079_enemy_tracks",
+  "log": "experiments/live_logs/dats-escape-test-53_exp_079_enemy_tracks_20261212_143927.jsonl"
+}

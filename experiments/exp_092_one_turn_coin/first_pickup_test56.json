@@ -1,0 +1,104 @@
+{
+  "turn": 107,
+  "mouse": "651ee5f2-2020-4f6c-a405-6fef903fef77",
+  "start": [
+    356,
+    60
+  ],
+  "goal": [
+    357,
+    58
+  ],
+  "before": {
+    "cheese": 1,
+    "coins": 0
+  },
+  "after": {
+    "cheese": 1,
+    "coins": 1
+  },
+  "move": {
+    "mouseId": "651ee5f2-2020-4f6c-a405-6fef903fef77",
+    "action": "move",
+    "requested": 3,
+    "steps": 3,
+    "completed": true,
+    "alive": true,
+    "position": [
+      357,
+      58
+    ],
+    "facing": "right"
+  },
+  "response": {
+    "code": 0,
+    "errors": []
+  },
+  "http": 200,
+  "closest": {
+    "turn": 192,
+    "radius": 203.2,
+    "mouse": {
+      "id": "651ee5f2-2020-4f6c-a405-6fef903fef77",
+      "position": [
+        401,
+        208
+      ],
+      "facing": "down",
+      "hp": 100,
+      "speed": 8,
+      "immunityTurns": 0,
+      "dashCooldown": 0,
+      "pocket": {
+        "cheese": 0,
+        "coins": 2
+      },
+      "equipment": {
+        "boots": 0,
+        "belt": 1,
+        "armor": 1,
+        "cap": 0
+      }
+    }
+  },
+  "last_alive": {
+    "turn": 231,
+    "radius": 213.0,
+    "mouse": {
+      "id": "651ee5f2-2020-4f6c-a405-6fef903fef77",
+      "position": [
+        412,
+        198
+      ],
+      "facing": "up",
+      "hp": 50,
+      "speed": 8,
+      "immunityTurns": 0,
+      "dashCooldown": 0,
+      "pocket": {
+        "cheese": 0,
+        "coins": 2
+      },
+      "equipment": {
+        "boots": 0,
+        "belt": 1,
+        "armor": 1,
+        "cap": 0
+      }
+    }
+  },
+  "terminal_event": {
+    "mouseId": "651ee5f2-2020-4f6c-a405-6fef903fef77",
+    "action": "recall",
+    "requested": 0,
+    "steps": 0,
+    "completed": false,
+    "reason": "recalled",
+    "alive": false,
+    "position": [
+      412,
+      198
+    ],
+    "facing": "up"
+  }
+}

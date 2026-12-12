@@ -1,0 +1,12 @@
+{
+  "exp_id": "exp_098_spawn_edges",
+  "version_id": "exp_098_spawn_edges",
+  "archetype": "go_spawn_edges",
+  "params": {},
+  "balance": {
+    "base_speed": 8,
+    "base_dash_range": 11,
+    "from_round": "dats-escape-test-49"
+  },
+  "description": "После подтверждённого отказа spawn исключает из поиска конкретный направленный переход на этот раунд."
+}

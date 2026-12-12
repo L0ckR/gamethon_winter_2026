@@ -1,0 +1,124 @@
+{
+  "exp_078_portal_detour": {
+    "first": 2,
+    "last": 375,
+    "accepted_turns": 346,
+    "move_errors": 13,
+    "recalls": [
+      {
+        "turn": 169,
+        "coins": 0
+      },
+      {
+        "turn": 311,
+        "coins": 0
+      }
+    ],
+    "mice": {
+      "moves": 1220,
+      "requested": 7109,
+      "steps": 6551,
+      "walls": 268,
+      "predicted_wall_hits": 169,
+      "collisions": 39
+    },
+    "loaded": {
+      "moves": 243,
+      "requested": 1523,
+      "steps": 1352,
+      "walls": 87,
+      "predicted_wall_hits": 60,
+      "collisions": 11
+    },
+    "nearest_loaded": {
+      "turn": 306,
+      "distance": 245.5,
+      "coins": 2,
+      "hp": 20,
+      "position": [
+        467,
+        172
+      ]
+    },
+    "first_accepted": 2,
+    "p50_ms": 2.9,
+    "p95_ms": 7.51
+  },
+  "exp_079_enemy_tracks": {
+    "first": 377,
+    "last": 565,
+    "accepted_turns": 183,
+    "move_errors": 1,
+    "recalls": [
+      {
+        "turn": 447,
+        "coins": 4
+      }
+    ],
+    "mice": {
+      "moves": 568,
+      "requested": 3317,
+      "steps": 2958,
+      "walls": 141,
+      "predicted_wall_hits": 98,
+      "collisions": 64
+    },
+    "loaded": {
+      "moves": 138,
+      "requested": 899,
+      "steps": 781,
+      "walls": 59,
+      "predicted_wall_hits": 44,
+      "collisions": 9
+    },
+    "nearest_loaded": {
+      "turn": 395,
+      "distance": 212.1,
+      "coins": 4,
+      "hp": 100,
+      "position": [
+        353,
+        615
+      ]
+    },
+    "first_accepted": 377,
+    "p50_ms": 5.3,
+    "p95_ms": 9.66
+  },
+  "exp_083_wall_evidence": {
+    "first": 566,
+    "last": 898,
+    "accepted_turns": 322,
+    "move_errors": 1,
+    "recalls": [],
+    "mice": {
+      "moves": 1261,
+      "requested": 8158,
+      "steps": 7876,
+      "walls": 136,
+      "predicted_wall_hits": 34,
+      "collisions": 35
+    },
+    "loaded": {
+      "moves": 77,
+      "requested": 488,
+      "steps": 446,
+      "walls": 20,
+      "predicted_wall_hits": 7,
+      "collisions": 0
+    },
+    "nearest_loaded": {
+      "turn": 733,
+      "distance": 202.6,
+      "coins": 2,
+      "hp": 100,
+      "position": [
+        292,
+        575
+      ]
+    },
+    "first_accepted": 567,
+    "p50_ms": 7.66,
+    "p95_ms": 13.88
+  }
+}

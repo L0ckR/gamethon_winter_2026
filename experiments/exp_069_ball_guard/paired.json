@@ -1,0 +1,122 @@
+{
+  "groups": {
+    "matches": [
+      {
+        "seed": 97110,
+        "rank": 1,
+        "won": 1,
+        "score": 916,
+        "picked_coins": 89,
+        "delivered_coins": 65,
+        "losses": 19,
+        "trap_hp_lost": 5075,
+        "collisions": 12,
+        "turn_ms_p95": 11.368482009856962,
+        "turn_ms": 5.225290822159473,
+        "expeditions": 6,
+        "kills": 0
+      },
+      {
+        "seed": 97111,
+        "rank": 5,
+        "won": 0,
+        "score": 459,
+        "picked_coins": 37,
+        "delivered_coins": 32,
+        "losses": 28,
+        "trap_hp_lost": 2875,
+        "collisions": 625,
+        "turn_ms_p95": 10.084501991514117,
+        "turn_ms": 3.6722705000203053,
+        "expeditions": 6,
+        "kills": 0
+      },
+      {
+        "seed": 97112,
+        "rank": 8,
+        "won": 0,
+        "score": 177,
+        "picked_coins": 29,
+        "delivered_coins": 12,
+        "losses": 9,
+        "trap_hp_lost": 2075,
+        "collisions": 566,
+        "turn_ms_p95": 7.886421997682191,
+        "turn_ms": 3.1015243123046172,
+        "expeditions": 2,
+        "kills": 2
+      }
+    ],
+    "totals": {
+      "won": 1,
+      "score": 1552,
+      "picked_coins": 155,
+      "delivered_coins": 109,
+      "losses": 56,
+      "trap_hp_lost": 10025,
+      "collisions": 1203,
+      "expeditions": 14,
+      "kills": 2
+    }
+  },
+  "groups_ball_guard": {
+    "matches": [
+      {
+        "seed": 97110,
+        "rank": 4,
+        "won": 0,
+        "score": 460,
+        "picked_coins": 39,
+        "delivered_coins": 31,
+        "losses": 5,
+        "trap_hp_lost": 2025,
+        "collisions": 600,
+        "turn_ms_p95": 4.793329004314728,
+        "turn_ms": 2.1397191009762335,
+        "expeditions": 2,
+        "kills": 1
+      },
+      {
+        "seed": 97111,
+        "rank": 4,
+        "won": 0,
+        "score": 375,
+        "picked_coins": 31,
+        "delivered_coins": 25,
+        "losses": 11,
+        "trap_hp_lost": 2375,
+        "collisions": 609,
+        "turn_ms_p95": 7.18269900244195,
+        "turn_ms": 3.207130123418109,
+        "expeditions": 3,
+        "kills": 0
+      },
+      {
+        "seed": 97112,
+        "rank": 8,
+        "won": 0,
+        "score": 294,
+        "picked_coins": 28,
+        "delivered_coins": 20,
+        "losses": 7,
+        "trap_hp_lost": 1475,
+        "collisions": 604,
+        "turn_ms_p95": 5.704248003894463,
+        "turn_ms": 2.296130494166088,
+        "expeditions": 2,
+        "kills": 2
+      }
+    ],
+    "totals": {
+      "won": 0,
+      "score": 1129,
+      "picked_coins": 98,
+      "delivered_coins": 76,
+      "losses": 23,
+      "trap_hp_lost": 5875,
+      "collisions": 1813,
+      "expeditions": 7,
+      "kills": 3
+    }
+  }
+}

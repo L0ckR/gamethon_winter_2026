@@ -1,0 +1,26 @@
+{
+  "through_turn": 869,
+  "counts": {
+    "outer": {
+      "floor": 14738,
+      "mouse_ticks": 2494,
+      "bags": 21,
+      "has_cap": 27,
+      "cheese": 30,
+      "coins": 22,
+      "has_cheese": 189,
+      "has_coins": 286
+    },
+    "middle": {
+      "floor": 4823,
+      "mouse_ticks": 692,
+      "has_cheese": 259,
+      "has_coins": 366,
+      "cheese": 27,
+      "bags": 16,
+      "coins": 15,
+      "has_cap": 13
+    },
+    "inner": {}
+  }
+}

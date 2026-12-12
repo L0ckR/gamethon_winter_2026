@@ -1,0 +1,33 @@
+{
+  "seed": 97302,
+  "reset": true,
+  "braid_prob": 0.3,
+  "event": {},
+  "next_delivery": null,
+  "score": 873,
+  "rank": 1,
+  "delivered": 61,
+  "losses": 18,
+  "waves": [
+    {
+      "spawn": 0,
+      "first_delivery": 145
+    },
+    {
+      "spawn": 284,
+      "first_delivery": 437
+    },
+    {
+      "spawn": 464,
+      "first_delivery": 595
+    },
+    {
+      "spawn": 607,
+      "first_delivery": 722
+    },
+    {
+      "spawn": 749,
+      "first_delivery": 882
+    }
+  ]
+}

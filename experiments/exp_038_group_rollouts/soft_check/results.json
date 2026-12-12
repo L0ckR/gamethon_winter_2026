@@ -1,0 +1,37 @@
+{
+  "setup": {
+    "train_groups": 12,
+    "copies": 10,
+    "horizon": 12
+  },
+  "parent": {
+    "groups": 8,
+    "mean_regret": 6.40060830116272,
+    "top_action_optimal": 0.375,
+    "pair_accuracy": 0.5969219208795213
+  },
+  "ce": {
+    "groups": 8,
+    "mean_regret": 4.925545811653137,
+    "top_action_optimal": 0.5,
+    "pair_accuracy": 0.5956983380086687
+  },
+  "rank": {
+    "groups": 8,
+    "mean_regret": 6.40060830116272,
+    "top_action_optimal": 0.375,
+    "pair_accuracy": 0.5972578987742304
+  },
+  "soft": {
+    "groups": 8,
+    "mean_regret": 6.40060830116272,
+    "top_action_optimal": 0.375,
+    "pair_accuracy": 0.5942945200257512
+  },
+  "grpo": {
+    "groups": 8,
+    "mean_regret": 6.40060830116272,
+    "top_action_optimal": 0.375,
+    "pair_accuracy": 0.5953889770301297
+  }
+}

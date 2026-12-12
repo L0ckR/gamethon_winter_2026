@@ -1,0 +1,35 @@
+{
+  "round": "dats-escape-test-49",
+  "mouse": "20d229aa-37b7-4b47-be3e-f11305d4435d",
+  "source": "dats-escape-test-49_exp_063_boots_waypoint_20261212_130006.jsonl",
+  "observations": [
+    {
+      "position": [
+        259,
+        736
+      ],
+      "equipment": {
+        "boots": 0,
+        "belt": 0,
+        "armor": 0,
+        "cap": 0
+      },
+      "speed": 8,
+      "turn": 21
+    },
+    {
+      "position": [
+        255,
+        740
+      ],
+      "equipment": {
+        "boots": 1,
+        "belt": 0,
+        "armor": 0,
+        "cap": 0
+      },
+      "speed": 10,
+      "turn": 22
+    }
+  ]
+}

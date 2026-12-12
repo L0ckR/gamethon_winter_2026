@@ -1,0 +1,38 @@
+{
+  "round": 49,
+  "variant": "patient_retry",
+  "through": 898,
+  "additional_first_recalls": [],
+  "observed_waves": [
+    {
+      "first_seen": 3,
+      "closest": 123.8,
+      "last_seen": 318
+    },
+    {
+      "first_seen": 324,
+      "closest": 332.7,
+      "last_seen": 393
+    },
+    {
+      "first_seen": 400,
+      "closest": 127.3,
+      "last_seen": 581
+    },
+    {
+      "first_seen": 587,
+      "closest": 208.9,
+      "last_seen": 675
+    },
+    {
+      "first_seen": 681,
+      "closest": 294.7,
+      "last_seen": 804
+    },
+    {
+      "first_seen": 810,
+      "closest": 203.0,
+      "last_seen": 898
+    }
+  ]
+}

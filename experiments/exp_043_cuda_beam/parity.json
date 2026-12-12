@@ -1,0 +1,18 @@
+{
+  "seeds": 5,
+  "kinds": [
+    "collision",
+    "heal",
+    "pickup",
+    "kill_drop",
+    "armor",
+    "immune",
+    "side",
+    "invalid_cd",
+    "collision_tie",
+    "wall",
+    "evacuate"
+  ],
+  "turns_checked": 230,
+  "simultaneous_dash_checks": 10
+}

@@ -1,0 +1,73 @@
+{
+  "round": 50,
+  "variant": "supplied_retry",
+  "through": 899,
+  "additional_first_recalls": [
+    {
+      "wave": 86,
+      "turn": 206,
+      "alive": 2,
+      "remaining": 694,
+      "radius": 274.3,
+      "coins": 4,
+      "health": [
+        100,
+        100
+      ],
+      "actual_recall": false
+    }
+  ],
+  "observed_waves": [
+    {
+      "first_seen": 3,
+      "closest": 262.0,
+      "last_seen": 80
+    },
+    {
+      "first_seen": 86,
+      "closest": 199.9,
+      "last_seen": 276,
+      "retry": 206
+    },
+    {
+      "first_seen": 282,
+      "closest": 224.9,
+      "last_seen": 398
+    },
+    {
+      "first_seen": 404,
+      "closest": 270.6,
+      "last_seen": 465
+    },
+    {
+      "first_seen": 471,
+      "closest": 322.5,
+      "last_seen": 493
+    },
+    {
+      "first_seen": 499,
+      "closest": 274.0,
+      "last_seen": 558
+    },
+    {
+      "first_seen": 564,
+      "closest": 289.0,
+      "last_seen": 625
+    },
+    {
+      "first_seen": 631,
+      "closest": 296.4,
+      "last_seen": 692
+    },
+    {
+      "first_seen": 698,
+      "closest": 172.4,
+      "last_seen": 840
+    },
+    {
+      "first_seen": 846,
+      "closest": 353.6,
+      "last_seen": 899
+    }
+  ]
+}

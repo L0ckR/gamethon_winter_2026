@@ -1,0 +1,246 @@
+{
+  "49": {
+    "known_floor_opportunities": 7,
+    "positions_without_observed_pickup": 2,
+    "examples": [
+      [
+        12,
+        [
+          239,
+          753
+        ],
+        [
+          7,
+          "f41e6963-146d-4137-97d2-9b4bb591078a",
+          100
+        ]
+      ],
+      [
+        14,
+        [
+          239,
+          753
+        ],
+        [
+          3,
+          "a0df7777-85d7-417c-ad8e-30bbba052d00",
+          100
+        ]
+      ],
+      [
+        19,
+        [
+          260,
+          735
+        ],
+        [
+          6,
+          "ef78936d-98a1-4397-aee6-57d72d1a2cf7",
+          100
+        ]
+      ],
+      [
+        21,
+        [
+          260,
+          735
+        ],
+        [
+          3,
+          "ef78936d-98a1-4397-aee6-57d72d1a2cf7",
+          100
+        ]
+      ]
+    ]
+  },
+  "50": {
+    "known_floor_opportunities": 13,
+    "positions_without_observed_pickup": 8,
+    "examples": [
+      [
+        15,
+        [
+          653,
+          128
+        ],
+        [
+          2,
+          "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+          100
+        ]
+      ],
+      [
+        97,
+        [
+          732,
+          228
+        ],
+        [
+          2,
+          "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+          100
+        ]
+      ],
+      [
+        98,
+        [
+          719,
+          228
+        ],
+        [
+          7,
+          "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+          100
+        ]
+      ],
+      [
+        100,
+        [
+          723,
+          244
+        ],
+        [
+          7,
+          "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+          100
+        ]
+      ]
+    ]
+  },
+  "51": {
+    "known_floor_opportunities": 10,
+    "positions_without_observed_pickup": 3,
+    "examples": [
+      [
+        25,
+        [
+          658,
+          182
+        ],
+        [
+          6,
+          "4ac0b0bd-b449-46d8-981f-4884fbd2d89d",
+          100
+        ]
+      ],
+      [
+        26,
+        [
+          658,
+          182
+        ],
+        [
+          6,
+          "7b594b9d-81db-4a83-a798-bc6c65c7a449",
+          100
+        ]
+      ],
+      [
+        27,
+        [
+          658,
+          182
+        ],
+        [
+          3,
+          "4ac0b0bd-b449-46d8-981f-4884fbd2d89d",
+          100
+        ]
+      ],
+      [
+        28,
+        [
+          658,
+          182
+        ],
+        [
+          3,
+          "7b594b9d-81db-4a83-a798-bc6c65c7a449",
+          100
+        ]
+      ]
+    ]
+  },
+  "52": {
+    "known_floor_opportunities": 2,
+    "positions_without_observed_pickup": 0,
+    "examples": []
+  },
+  "53": {
+    "known_floor_opportunities": 1,
+    "positions_without_observed_pickup": 1,
+    "examples": [
+      [
+        3,
+        [
+          407,
+          803
+        ],
+        [
+          3,
+          "5d963b61-693f-440b-aa5c-3c77ae11e4bb",
+          100
+        ]
+      ]
+    ]
+  },
+  "54": {
+    "known_floor_opportunities": 18,
+    "positions_without_observed_pickup": 7,
+    "examples": [
+      [
+        32,
+        [
+          112,
+          204
+        ],
+        [
+          7,
+          "b292e9a2-89d2-4950-8c30-19466a1fb33a",
+          100
+        ]
+      ],
+      [
+        38,
+        [
+          112,
+          204
+        ],
+        [
+          5,
+          "056501b9-1482-4b11-adbd-8f0b0e6dbce8",
+          90
+        ]
+      ],
+      [
+        41,
+        [
+          140,
+          206
+        ],
+        [
+          5,
+          "056501b9-1482-4b11-adbd-8f0b0e6dbce8",
+          90
+        ]
+      ],
+      [
+        42,
+        [
+          145,
+          207
+        ],
+        [
+          7,
+          "056501b9-1482-4b11-adbd-8f0b0e6dbce8",
+          90
+        ]
+      ]
+    ]
+  },
+  "55": {
+    "known_floor_opportunities": 4,
+    "positions_without_observed_pickup": 0,
+    "examples": []
+  }
+}

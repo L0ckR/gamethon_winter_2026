@@ -1,0 +1,252 @@
+{
+  "matches": {
+    "043": {
+      "score": 1164,
+      "kills": 94,
+      "losses": 254,
+      "squad_wipes": 32,
+      "picked_coins": 457,
+      "delivered_coins": 88,
+      "attacks": 375,
+      "ranks": [
+        20,
+        16,
+        17,
+        15
+      ],
+      "scores": [
+        124,
+        532,
+        341,
+        167
+      ],
+      "p95": [
+        22.23372200023732,
+        20.014303998323157,
+        17.90616700236569,
+        19.096200001513353
+      ],
+      "repeats": 45
+    },
+    "044": {
+      "score": 1545,
+      "kills": 98,
+      "losses": 267,
+      "squad_wipes": 27,
+      "picked_coins": 460,
+      "delivered_coins": 120,
+      "attacks": 345,
+      "ranks": [
+        14,
+        16,
+        9,
+        10
+      ],
+      "scores": [
+        271,
+        391,
+        557,
+        326
+      ],
+      "p95": [
+        25.484501999017084,
+        20.26738000131445,
+        21.945226999378065,
+        20.11129699894809
+      ],
+      "repeats": 57
+    }
+  },
+  "missed": {
+    "043": {
+      "attacks": 1,
+      "profitable_attacks": 1,
+      "regret": 11.147837120753069
+    },
+    "044": {
+      "attacks": 1,
+      "profitable_attacks": 1,
+      "regret": 11.147837120753069
+    },
+    "heads_only": {
+      "attacks": 1,
+      "profitable_attacks": 1,
+      "regret": 11.147837120753069
+    },
+    "responses_only": {
+      "attacks": 1,
+      "profitable_attacks": 1,
+      "regret": 11.147837120753069
+    },
+    "historical043": {
+      "attacks": 2,
+      "profitable_attacks": 1,
+      "regret": 11.828767065818493
+    },
+    "historical044": {
+      "attacks": 1,
+      "profitable_attacks": 1,
+      "regret": 11.410778178618504
+    }
+  },
+  "groups": {
+    "all": {
+      "n": 32,
+      "better": 12,
+      "tie": 11,
+      "worse": 9,
+      "median_delta_points": 0.0,
+      "mean_delta_points": -2.53125,
+      "delta": {
+        "kills": 5,
+        "losses": 7,
+        "delivered": -3
+      }
+    },
+    "lethal": {
+      "n": 7,
+      "better": 3,
+      "tie": 3,
+      "worse": 1,
+      "median_delta_points": 0.0,
+      "mean_delta_points": -4.857142857142857,
+      "delta": {
+        "kills": 2,
+        "losses": 4,
+        "delivered": -2
+      }
+    },
+    "not_lethal": {
+      "n": 25,
+      "better": 9,
+      "tie": 8,
+      "worse": 8,
+      "median_delta_points": 0.0,
+      "mean_delta_points": -1.88,
+      "delta": {
+        "kills": 3,
+        "losses": 3,
+        "delivered": -1
+      }
+    },
+    "fragile_squad": {
+      "n": 10,
+      "better": 2,
+      "tie": 3,
+      "worse": 5,
+      "median_delta_points": -1.0,
+      "mean_delta_points": -7.9,
+      "delta": {
+        "kills": -3,
+        "losses": 2,
+        "delivered": -4
+      }
+    },
+    "three_plus": {
+      "n": 22,
+      "better": 10,
+      "tie": 8,
+      "worse": 4,
+      "median_delta_points": 0.0,
+      "mean_delta_points": -0.09090909090909091,
+      "delta": {
+        "kills": 8,
+        "losses": 5,
+        "delivered": 1
+      }
+    },
+    "evac_estimate_down": {
+      "n": 13,
+      "better": 4,
+      "tie": 5,
+      "worse": 4,
+      "median_delta_points": 0.0,
+      "mean_delta_points": -9.076923076923077,
+      "delta": {
+        "kills": 6,
+        "losses": -6,
+        "delivered": -7
+      }
+    },
+    "evac_estimate_up": {
+      "n": 6,
+      "better": 3,
+      "tie": 1,
+      "worse": 2,
+      "median_delta_points": 0.5,
+      "mean_delta_points": 7.833333333333333,
+      "delta": {
+        "kills": -2,
+        "losses": 1,
+        "delivered": 4
+      }
+    },
+    "chosen_attack": {
+      "n": 18,
+      "better": 8,
+      "tie": 6,
+      "worse": 4,
+      "median_delta_points": 0.0,
+      "mean_delta_points": -1.2222222222222223,
+      "delta": {
+        "kills": 5,
+        "losses": 5,
+        "delivered": 0
+      }
+    },
+    "chosen_passive": {
+      "n": 14,
+      "better": 4,
+      "tie": 5,
+      "worse": 5,
+      "median_delta_points": 0.0,
+      "mean_delta_points": -4.214285714285714,
+      "delta": {
+        "kills": 0,
+        "losses": 2,
+        "delivered": -3
+      }
+    },
+    "carrying": {
+      "n": 25,
+      "better": 9,
+      "tie": 8,
+      "worse": 8,
+      "median_delta_points": 0.0,
+      "mean_delta_points": -3.32,
+      "delta": {
+        "kills": 3,
+        "losses": 0,
+        "delivered": -3
+      }
+    },
+    "empty": {
+      "n": 7,
+      "better": 3,
+      "tie": 3,
+      "worse": 1,
+      "median_delta_points": 0.0,
+      "mean_delta_points": 0.2857142857142857,
+      "delta": {
+        "kills": 2,
+        "losses": 7,
+        "delivered": 0
+      }
+    }
+  },
+  "observed_8": [
+    0.28125,
+    0.03125,
+    0.125
+  ],
+  "predicted_8": [
+    0.22391094255726784,
+    0.04153793988473353,
+    0.1785429727169685
+  ],
+  "brier_8": [
+    0.22829827785611773,
+    0.01960783553478296,
+    0.10888366429946075
+  ]
+}

@@ -1,0 +1,222 @@
+[
+  {
+    "round": 48,
+    "last_turn": 899,
+    "trail_cells": 357,
+    "previously_unseen": 39,
+    "later_seen_as_floor": 13,
+    "observed_walls_on_trail": 0,
+    "nonadjacent_consecutive_steps": 0,
+    "possible_portals": [
+      {
+        "turn": 379,
+        "entrance": [
+          548,
+          640
+        ],
+        "landing": [
+          547,
+          636
+        ]
+      }
+    ]
+  },
+  {
+    "round": 49,
+    "last_turn": 898,
+    "trail_cells": 955,
+    "previously_unseen": 115,
+    "later_seen_as_floor": 72,
+    "observed_walls_on_trail": 0,
+    "nonadjacent_consecutive_steps": 0,
+    "possible_portals": [
+      {
+        "turn": 577,
+        "entrance": [
+          72,
+          409
+        ],
+        "landing": [
+          72,
+          399
+        ]
+      }
+    ]
+  },
+  {
+    "round": 50,
+    "last_turn": 899,
+    "trail_cells": 1110,
+    "previously_unseen": 136,
+    "later_seen_as_floor": 87,
+    "observed_walls_on_trail": 0,
+    "nonadjacent_consecutive_steps": 0,
+    "possible_portals": [
+      {
+        "turn": 34,
+        "entrance": [
+          635,
+          134
+        ],
+        "landing": [
+          629,
+          128
+        ]
+      },
+      {
+        "turn": 390,
+        "entrance": [
+          651,
+          534
+        ],
+        "landing": [
+          655,
+          536
+        ]
+      },
+      {
+        "turn": 524,
+        "entrance": [
+          111,
+          591
+        ],
+        "landing": [
+          111,
+          599
+        ]
+      }
+    ]
+  },
+  {
+    "round": 51,
+    "last_turn": 897,
+    "trail_cells": 850,
+    "previously_unseen": 78,
+    "later_seen_as_floor": 62,
+    "observed_walls_on_trail": 0,
+    "nonadjacent_consecutive_steps": 0,
+    "possible_portals": [
+      {
+        "turn": 224,
+        "entrance": [
+          579,
+          249
+        ],
+        "landing": [
+          571,
+          247
+        ]
+      },
+      {
+        "turn": 643,
+        "entrance": [
+          314,
+          743
+        ],
+        "landing": [
+          319,
+          746
+        ]
+      },
+      {
+        "turn": 867,
+        "entrance": [
+          399,
+          670
+        ],
+        "landing": [
+          407,
+          672
+        ]
+      }
+    ]
+  },
+  {
+    "round": 52,
+    "last_turn": 899,
+    "trail_cells": 2016,
+    "previously_unseen": 242,
+    "later_seen_as_floor": 191,
+    "observed_walls_on_trail": 0,
+    "nonadjacent_consecutive_steps": 0,
+    "possible_portals": [
+      {
+        "turn": 188,
+        "entrance": [
+          340,
+          764
+        ],
+        "landing": [
+          343,
+          766
+        ]
+      },
+      {
+        "turn": 344,
+        "entrance": [
+          720,
+          208
+        ],
+        "landing": [
+          719,
+          216
+        ]
+      },
+      {
+        "turn": 562,
+        "entrance": [
+          767,
+          413
+        ],
+        "landing": [
+          771,
+          409
+        ]
+      },
+      {
+        "turn": 888,
+        "entrance": [
+          210,
+          671
+        ],
+        "landing": [
+          208,
+          665
+        ]
+      }
+    ]
+  },
+  {
+    "round": 53,
+    "last_turn": 452,
+    "trail_cells": 955,
+    "previously_unseen": 142,
+    "later_seen_as_floor": 108,
+    "observed_walls_on_trail": 0,
+    "nonadjacent_consecutive_steps": 0,
+    "possible_portals": [
+      {
+        "turn": 9,
+        "entrance": [
+          412,
+          787
+        ],
+        "landing": [
+          411,
+          780
+        ]
+      },
+      {
+        "turn": 20,
+        "entrance": [
+          415,
+          779
+        ],
+        "landing": [
+          411,
+          780
+        ]
+      }
+    ]
+  }
+]

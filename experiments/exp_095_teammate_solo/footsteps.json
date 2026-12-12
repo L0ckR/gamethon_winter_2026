@@ -1,0 +1,112 @@
+{
+  "rounds": [
+    {
+      "round": 49,
+      "last": 898,
+      "counts": {
+        "previously_crossed": {
+          "steps": 169
+        },
+        "no_confirmed_crossing": {
+          "steps": 567,
+          "fatal_trap_endpoints": 6
+        }
+      }
+    },
+    {
+      "round": 50,
+      "last": 899,
+      "counts": {
+        "previously_crossed": {
+          "steps": 497,
+          "fatal_trap_endpoints": 3
+        },
+        "no_confirmed_crossing": {
+          "steps": 245,
+          "fatal_trap_endpoints": 8
+        }
+      }
+    },
+    {
+      "round": 51,
+      "last": 897,
+      "counts": {
+        "previously_crossed": {
+          "steps": 110
+        },
+        "no_confirmed_crossing": {
+          "steps": 97,
+          "fatal_trap_endpoints": 4
+        }
+      }
+    },
+    {
+      "round": 52,
+      "last": 899,
+      "counts": {
+        "previously_crossed": {
+          "steps": 115,
+          "fatal_trap_endpoints": 2
+        },
+        "no_confirmed_crossing": {
+          "steps": 73,
+          "fatal_trap_endpoints": 1
+        }
+      }
+    },
+    {
+      "round": 53,
+      "last": 898,
+      "counts": {
+        "previously_crossed": {
+          "steps": 204,
+          "fatal_trap_endpoints": 1
+        },
+        "no_confirmed_crossing": {
+          "steps": 139,
+          "fatal_trap_endpoints": 2
+        }
+      }
+    },
+    {
+      "round": 54,
+      "last": 899,
+      "counts": {
+        "previously_crossed": {
+          "steps": 715,
+          "fatal_trap_endpoints": 2
+        },
+        "no_confirmed_crossing": {
+          "steps": 245,
+          "fatal_trap_endpoints": 4
+        }
+      }
+    },
+    {
+      "round": 55,
+      "last": 898,
+      "counts": {
+        "previously_crossed": {
+          "steps": 306
+        },
+        "no_confirmed_crossing": {
+          "steps": 78,
+          "fatal_trap_endpoints": 1
+        }
+      }
+    },
+    {
+      "round": 56,
+      "last": 647,
+      "counts": {
+        "previously_crossed": {
+          "steps": 271
+        },
+        "no_confirmed_crossing": {
+          "steps": 539,
+          "fatal_trap_endpoints": 4
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1082 @@
+{
+  "round": 50,
+  "through": 899,
+  "repeat": [
+    {
+      "mid": "c1646864-b093-4246-b203-13f091c6b95d",
+      "cell": [
+        403,
+        788
+      ],
+      "seconds": 7.483,
+      "ticks": 5,
+      "time": "2026-12-12T10:40:21.64443717Z"
+    },
+    {
+      "mid": "2991d18f-309f-4e1d-b731-e5486792f34a",
+      "cell": [
+        416,
+        732
+      ],
+      "seconds": 7.483,
+      "ticks": 5,
+      "time": "2026-12-12T10:40:41.146161647Z"
+    },
+    {
+      "mid": "cc9c050a-5874-4955-ab4c-4311056b3125",
+      "cell": [
+        427,
+        728
+      ],
+      "seconds": 7.489,
+      "ticks": 5,
+      "time": "2026-12-12T10:40:45.640132382Z"
+    }
+  ],
+  "cases": [
+    {
+      "turn": 22,
+      "mid": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+      "start": [
+        639,
+        117
+      ],
+      "hp": 50,
+      "cargo": 0,
+      "control": {},
+      "candidate": {
+        "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+        "path": [
+          [
+            639,
+            116
+          ]
+        ]
+      },
+      "actual": {
+        "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+        "path": [
+          [
+            639,
+            118
+          ],
+          [
+            639,
+            119
+          ],
+          [
+            639,
+            120
+          ],
+          [
+            638,
+            120
+          ],
+          [
+            637,
+            120
+          ]
+        ]
+      },
+      "end_previously_walked": true
+    },
+    {
+      "turn": 46,
+      "mid": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+      "start": [
+        606,
+        140
+      ],
+      "hp": 50,
+      "cargo": 2,
+      "control": {},
+      "candidate": {
+        "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+        "path": [
+          [
+            607,
+            140
+          ]
+        ]
+      },
+      "actual": {
+        "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+        "path": [
+          [
+            605,
+            140
+          ],
+          [
+            604,
+            140
+          ],
+          [
+            603,
+            140
+          ],
+          [
+            602,
+            140
+          ],
+          [
+            601,
+            140
+          ],
+          [
+            601,
+            141
+          ],
+          [
+            600,
+            141
+          ],
+          [
+            600,
+            142
+          ]
+        ]
+      },
+      "end_previously_walked": true
+    },
+    {
+      "turn": 113,
+      "mid": "b3afd406-373a-4ff5-92f0-66fad192c71e",
+      "start": [
+        682,
+        255
+      ],
+      "hp": 100,
+      "cargo": 0,
+      "control": {},
+      "candidate": {
+        "id": "b3afd406-373a-4ff5-92f0-66fad192c71e",
+        "path": [
+          [
+            681,
+            255
+          ]
+        ]
+      },
+      "actual": {
+        "id": "b3afd406-373a-4ff5-92f0-66fad192c71e",
+        "path": [
+          [
+            681,
+            255
+          ],
+          [
+            680,
+            255
+          ],
+          [
+            679,
+            255
+          ],
+          [
+            679,
+            256
+          ],
+          [
+            679,
+            257
+          ],
+          [
+            679,
+            258
+          ],
+          [
+            679,
+            259
+          ],
+          [
+            678,
+            259
+          ],
+          [
+            677,
+            259
+          ]
+        ]
+      },
+      "end_previously_walked": true
+    },
+    {
+      "turn": 117,
+      "mid": "a545e3df-574d-4f1f-854b-6c956b612da0",
+      "start": [
+        668,
+        248
+      ],
+      "hp": 50,
+      "cargo": 0,
+      "control": {},
+      "candidate": {
+        "id": "a545e3df-574d-4f1f-854b-6c956b612da0",
+        "path": [
+          [
+            669,
+            248
+          ]
+        ]
+      },
+      "actual": {
+        "id": "a545e3df-574d-4f1f-854b-6c956b612da0",
+        "path": [
+          [
+            667,
+            248
+          ],
+          [
+            667,
+            249
+          ]
+        ]
+      },
+      "end_previously_walked": true
+    },
+    {
+      "turn": 140,
+      "mid": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+      "start": [
+        690,
+        235
+      ],
+      "hp": 50,
+      "cargo": 1,
+      "control": {},
+      "candidate": {
+        "id": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+        "path": [
+          [
+            689,
+            235
+          ]
+        ]
+      },
+      "actual": {
+        "id": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+        "path": [
+          [
+            691,
+            235
+          ],
+          [
+            692,
+            235
+          ],
+          [
+            692,
+            234
+          ],
+          [
+            692,
+            233
+          ],
+          [
+            692,
+            232
+          ],
+          [
+            691,
+            232
+          ],
+          [
+            690,
+            232
+          ],
+          [
+            689,
+            232
+          ]
+        ]
+      },
+      "end_previously_walked": true
+    },
+    {
+      "turn": 142,
+      "mid": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+      "start": [
+        690,
+        235
+      ],
+      "hp": 50,
+      "cargo": 1,
+      "control": {},
+      "candidate": {
+        "id": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+        "path": [
+          [
+            689,
+            235
+          ]
+        ]
+      },
+      "actual": {
+        "id": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+        "path": [
+          [
+            691,
+            235
+          ],
+          [
+            692,
+            235
+          ],
+          [
+            692,
+            234
+          ],
+          [
+            692,
+            233
+          ],
+          [
+            692,
+            232
+          ],
+          [
+            691,
+            232
+          ],
+          [
+            690,
+            232
+          ],
+          [
+            689,
+            232
+          ]
+        ]
+      },
+      "end_previously_walked": true
+    },
+    {
+      "turn": 180,
+      "mid": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+      "start": [
+        700,
+        295
+      ],
+      "hp": 50,
+      "cargo": 1,
+      "control": {},
+      "candidate": {
+        "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+        "path": [
+          [
+            701,
+            295
+          ]
+        ]
+      },
+      "actual": {
+        "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+        "path": [
+          [
+            699,
+            295
+          ],
+          [
+            698,
+            295
+          ],
+          [
+            697,
+            295
+          ],
+          [
+            696,
+            295
+          ],
+          [
+            695,
+            295
+          ],
+          [
+            694,
+            295
+          ],
+          [
+            693,
+            295
+          ],
+          [
+            692,
+            295
+          ]
+        ]
+      },
+      "end_previously_walked": true
+    },
+    {
+      "turn": 363,
+      "mid": "b3afd406-373a-4ff5-92f0-66fad192c71e",
+      "start": [
+        645,
+        511
+      ],
+      "hp": 50,
+      "cargo": 2,
+      "control": {},
+      "candidate": {
+        "id": "b3afd406-373a-4ff5-92f0-66fad192c71e",
+        "path": [
+          [
+            646,
+            511
+          ]
+        ]
+      },
+      "actual": {
+        "id": "b3afd406-373a-4ff5-92f0-66fad192c71e",
+        "path": [
+          [
+            644,
+            511
+          ],
+          [
+            644,
+            510
+          ],
+          [
+            644,
+            509
+          ],
+          [
+            644,
+            508
+          ],
+          [
+            644,
+            507
+          ],
+          [
+            643,
+            507
+          ],
+          [
+            642,
+            507
+          ],
+          [
+            641,
+            507
+          ]
+        ]
+      },
+      "end_previously_walked": true
+    },
+    {
+      "turn": 380,
+      "mid": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+      "start": [
+        607,
+        529
+      ],
+      "hp": 25,
+      "cargo": 3,
+      "control": {},
+      "candidate": {
+        "id": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+        "path": [
+          [
+            607,
+            530
+          ]
+        ]
+      },
+      "actual": {
+        "id": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+        "path": [
+          [
+            607,
+            528
+          ],
+          [
+            607,
+            527
+          ],
+          [
+            607,
+            526
+          ],
+          [
+            607,
+            525
+          ],
+          [
+            606,
+            525
+          ],
+          [
+            605,
+            525
+          ]
+        ]
+      },
+      "end_previously_walked": true
+    },
+    {
+      "turn": 508,
+      "mid": "f6777dfd-31e5-43ce-bd9a-f98535427bd4",
+      "start": [
+        140,
+        652
+      ],
+      "hp": 50,
+      "cargo": 0,
+      "control": {},
+      "candidate": {
+        "id": "f6777dfd-31e5-43ce-bd9a-f98535427bd4",
+        "path": [
+          [
+            140,
+            651
+          ]
+        ]
+      },
+      "actual": {
+        "id": "f6777dfd-31e5-43ce-bd9a-f98535427bd4",
+        "path": [
+          [
+            139,
+            652
+          ],
+          [
+            138,
+            652
+          ],
+          [
+            137,
+            652
+          ],
+          [
+            136,
+            652
+          ],
+          [
+            135,
+            652
+          ],
+          [
+            134,
+            652
+          ],
+          [
+            133,
+            652
+          ],
+          [
+            132,
+            652
+          ]
+        ]
+      },
+      "end_previously_walked": true
+    },
+    {
+      "turn": 514,
+      "mid": "e51cd21d-242b-40df-ada5-60e9551cf5ac",
+      "start": [
+        157,
+        631
+      ],
+      "hp": 50,
+      "cargo": 0,
+      "control": {},
+      "candidate": {
+        "id": "e51cd21d-242b-40df-ada5-60e9551cf5ac",
+        "path": [
+          [
+            156,
+            631
+          ]
+        ]
+      },
+      "actual": {
+        "id": "e51cd21d-242b-40df-ada5-60e9551cf5ac",
+        "path": [
+          [
+            158,
+            631
+          ],
+          [
+            159,
+            631
+          ],
+          [
+            160,
+            631
+          ],
+          [
+            160,
+            630
+          ]
+        ]
+      },
+      "end_previously_walked": true
+    },
+    {
+      "turn": 714,
+      "mid": "c1646864-b093-4246-b203-13f091c6b95d",
+      "start": [
+        403,
+        788
+      ],
+      "hp": 50,
+      "cargo": 0,
+      "control": {},
+      "candidate": {
+        "id": "c1646864-b093-4246-b203-13f091c6b95d",
+        "path": [
+          [
+            404,
+            788
+          ]
+        ]
+      },
+      "actual": {},
+      "end_previously_walked": true
+    },
+    {
+      "turn": 715,
+      "mid": "c1646864-b093-4246-b203-13f091c6b95d",
+      "start": [
+        403,
+        788
+      ],
+      "hp": 50,
+      "cargo": 0,
+      "control": {},
+      "candidate": {
+        "id": "c1646864-b093-4246-b203-13f091c6b95d",
+        "path": [
+          [
+            404,
+            788
+          ]
+        ]
+      },
+      "actual": {},
+      "end_previously_walked": true
+    },
+    {
+      "turn": 716,
+      "mid": "c1646864-b093-4246-b203-13f091c6b95d",
+      "start": [
+        403,
+        788
+      ],
+      "hp": 50,
+      "cargo": 0,
+      "control": {},
+      "candidate": {
+        "id": "c1646864-b093-4246-b203-13f091c6b95d",
+        "path": [
+          [
+            404,
+            788
+          ]
+        ]
+      },
+      "actual": {},
+      "end_previously_walked": true
+    },
+    {
+      "turn": 717,
+      "mid": "c1646864-b093-4246-b203-13f091c6b95d",
+      "start": [
+        403,
+        788
+      ],
+      "hp": 50,
+      "cargo": 0,
+      "control": {},
+      "candidate": {
+        "id": "c1646864-b093-4246-b203-13f091c6b95d",
+        "path": [
+          [
+            404,
+            788
+          ]
+        ]
+      },
+      "actual": {},
+      "end_previously_walked": true
+    },
+    {
+      "turn": 718,
+      "mid": "c1646864-b093-4246-b203-13f091c6b95d",
+      "start": [
+        403,
+        788
+      ],
+      "hp": 50,
+      "cargo": 0,
+      "control": {},
+      "candidate": {
+        "id": "c1646864-b093-4246-b203-13f091c6b95d",
+        "path": [
+          [
+            404,
+            788
+          ]
+        ]
+      },
+      "actual": {},
+      "end_previously_walked": true
+    },
+    {
+      "turn": 727,
+      "mid": "2991d18f-309f-4e1d-b731-e5486792f34a",
+      "start": [
+        416,
+        732
+      ],
+      "hp": 50,
+      "cargo": 0,
+      "control": {},
+      "candidate": {
+        "id": "2991d18f-309f-4e1d-b731-e5486792f34a",
+        "path": [
+          [
+            416,
+            731
+          ]
+        ]
+      },
+      "actual": {},
+      "end_previously_walked": true
+    },
+    {
+      "turn": 728,
+      "mid": "2991d18f-309f-4e1d-b731-e5486792f34a",
+      "start": [
+        416,
+        732
+      ],
+      "hp": 50,
+      "cargo": 0,
+      "control": {},
+      "candidate": {
+        "id": "2991d18f-309f-4e1d-b731-e5486792f34a",
+        "path": [
+          [
+            416,
+            731
+          ]
+        ]
+      },
+      "actual": {},
+      "end_previously_walked": true
+    },
+    {
+      "turn": 729,
+      "mid": "2991d18f-309f-4e1d-b731-e5486792f34a",
+      "start": [
+        416,
+        732
+      ],
+      "hp": 50,
+      "cargo": 0,
+      "control": {},
+      "candidate": {
+        "id": "2991d18f-309f-4e1d-b731-e5486792f34a",
+        "path": [
+          [
+            416,
+            731
+          ]
+        ]
+      },
+      "actual": {},
+      "end_previously_walked": true
+    },
+    {
+      "turn": 730,
+      "mid": "cc9c050a-5874-4955-ab4c-4311056b3125",
+      "start": [
+        427,
+        728
+      ],
+      "hp": 50,
+      "cargo": 0,
+      "control": {},
+      "candidate": {
+        "id": "cc9c050a-5874-4955-ab4c-4311056b3125",
+        "path": [
+          [
+            427,
+            727
+          ]
+        ]
+      },
+      "actual": {},
+      "end_previously_walked": false
+    },
+    {
+      "turn": 730,
+      "mid": "2991d18f-309f-4e1d-b731-e5486792f34a",
+      "start": [
+        416,
+        732
+      ],
+      "hp": 50,
+      "cargo": 0,
+      "control": {},
+      "candidate": {
+        "id": "2991d18f-309f-4e1d-b731-e5486792f34a",
+        "path": [
+          [
+            416,
+            731
+          ]
+        ]
+      },
+      "actual": {},
+      "end_previously_walked": true
+    },
+    {
+      "turn": 731,
+      "mid": "cc9c050a-5874-4955-ab4c-4311056b3125",
+      "start": [
+        427,
+        728
+      ],
+      "hp": 50,
+      "cargo": 0,
+      "control": {},
+      "candidate": {
+        "id": "cc9c050a-5874-4955-ab4c-4311056b3125",
+        "path": [
+          [
+            427,
+            727
+          ]
+        ]
+      },
+      "actual": {},
+      "end_previously_walked": true
+    },
+    {
+      "turn": 731,
+      "mid": "2991d18f-309f-4e1d-b731-e5486792f34a",
+      "start": [
+        416,
+        732
+      ],
+      "hp": 50,
+      "cargo": 0,
+      "control": {},
+      "candidate": {
+        "id": "2991d18f-309f-4e1d-b731-e5486792f34a",
+        "path": [
+          [
+            416,
+            731
+          ]
+        ]
+      },
+      "actual": {},
+      "end_previously_walked": true
+    },
+    {
+      "turn": 732,
+      "mid": "cc9c050a-5874-4955-ab4c-4311056b3125",
+      "start": [
+        427,
+        728
+      ],
+      "hp": 50,
+      "cargo": 0,
+      "control": {},
+      "candidate": {
+        "id": "cc9c050a-5874-4955-ab4c-4311056b3125",
+        "path": [
+          [
+            427,
+            727
+          ]
+        ]
+      },
+      "actual": {},
+      "end_previously_walked": true
+    },
+    {
+      "turn": 733,
+      "mid": "cc9c050a-5874-4955-ab4c-4311056b3125",
+      "start": [
+        427,
+        728
+      ],
+      "hp": 50,
+      "cargo": 0,
+      "control": {},
+      "candidate": {
+        "id": "cc9c050a-5874-4955-ab4c-4311056b3125",
+        "path": [
+          [
+            427,
+            727
+          ]
+        ]
+      },
+      "actual": {},
+      "end_previously_walked": true
+    },
+    {
+      "turn": 734,
+      "mid": "cc9c050a-5874-4955-ab4c-4311056b3125",
+      "start": [
+        427,
+        728
+      ],
+      "hp": 50,
+      "cargo": 0,
+      "control": {},
+      "candidate": {
+        "id": "cc9c050a-5874-4955-ab4c-4311056b3125",
+        "path": [
+          [
+            427,
+            727
+          ]
+        ]
+      },
+      "actual": {},
+      "end_previously_walked": true
+    },
+    {
+      "turn": 740,
+      "mid": "9a657b6b-2e33-4013-b733-c638a256044e",
+      "start": [
+        438,
+        728
+      ],
+      "hp": 50,
+      "cargo": 0,
+      "control": {},
+      "candidate": {
+        "id": "9a657b6b-2e33-4013-b733-c638a256044e",
+        "path": [
+          [
+            438,
+            727
+          ]
+        ]
+      },
+      "actual": {},
+      "end_previously_walked": true
+    },
+    {
+      "turn": 811,
+      "mid": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+      "start": [
+        414,
+        614
+      ],
+      "hp": 30,
+      "cargo": 7,
+      "control": {},
+      "candidate": {
+        "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+        "path": [
+          [
+            414,
+            615
+          ]
+        ]
+      },
+      "actual": {},
+      "end_previously_walked": true
+    },
+    {
+      "turn": 812,
+      "mid": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+      "start": [
+        414,
+        614
+      ],
+      "hp": 30,
+      "cargo": 7,
+      "control": {},
+      "candidate": {
+        "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+        "path": [
+          [
+            414,
+            615
+          ]
+        ]
+      },
+      "actual": {},
+      "end_previously_walked": true
+    },
+    {
+      "turn": 813,
+      "mid": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+      "start": [
+        414,
+        614
+      ],
+      "hp": 30,
+      "cargo": 7,
+      "control": {},
+      "candidate": {
+        "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+        "path": [
+          [
+            414,
+            615
+          ]
+        ]
+      },
+      "actual": {},
+      "end_previously_walked": true
+    },
+    {
+      "turn": 814,
+      "mid": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+      "start": [
+        414,
+        614
+      ],
+      "hp": 30,
+      "cargo": 7,
+      "control": {},
+      "candidate": {
+        "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+        "path": [
+          [
+            414,
+            615
+          ]
+        ]
+      },
+      "actual": {},
+      "end_previously_walked": true
+    },
+    {
+      "turn": 815,
+      "mid": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+      "start": [
+        414,
+        614
+      ],
+      "hp": 30,
+      "cargo": 7,
+      "control": {},
+      "candidate": {
+        "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+        "path": [
+          [
+            414,
+            615
+          ]
+        ]
+      },
+      "actual": {},
+      "end_previously_walked": true
+    }
+  ]
+}

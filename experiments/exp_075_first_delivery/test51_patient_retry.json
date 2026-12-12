@@ -1,0 +1,86 @@
+{
+  "round": 51,
+  "variant": "patient_retry",
+  "through": 897,
+  "actual_recalls": [
+    {
+      "turn": 498,
+      "alive": 2,
+      "coins": 0,
+      "control_recall": true,
+      "candidate_recall": true,
+      "move_response": {
+        "code": 0,
+        "errors": []
+      }
+    },
+    {
+      "turn": 599,
+      "alive": 1,
+      "coins": 0,
+      "control_recall": true,
+      "candidate_recall": true,
+      "move_response": {
+        "code": 0,
+        "errors": []
+      }
+    }
+  ],
+  "additional_first_recalls": [
+    {
+      "wave": 3,
+      "turn": 194,
+      "alive": 2,
+      "remaining": 706,
+      "radius": 227.0,
+      "coins": 3,
+      "health": [
+        100,
+        100
+      ],
+      "actual_recall": false
+    },
+    {
+      "wave": 504,
+      "turn": 595,
+      "alive": 2,
+      "remaining": 305,
+      "radius": 356.3,
+      "coins": 0,
+      "health": [
+        50,
+        30
+      ],
+      "actual_recall": false
+    }
+  ],
+  "observed_waves": [
+    {
+      "first_seen": 3,
+      "closest": 203.0,
+      "last_seen": 378,
+      "retry": 194
+    },
+    {
+      "first_seen": 384,
+      "closest": 278.5,
+      "last_seen": 498
+    },
+    {
+      "first_seen": 504,
+      "closest": 324.9,
+      "last_seen": 599,
+      "retry": 595
+    },
+    {
+      "first_seen": 605,
+      "closest": 209.6,
+      "last_seen": 766
+    },
+    {
+      "first_seen": 772,
+      "closest": 198.6,
+      "last_seen": 897
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "exp_id": "exp_047_search_limits",
+  "parent_id": "exp_046_root_budget",
+  "archetype": "cuda_squad_beam",
+  "params": {
+    "ckpt": "experiments/exp_042_arena_return/current.pt",
+    "cuda_search_width": 2048,
+    "beam_roots": 96,
+    "beam_guard": 2,
+    "stall_recall": true,
+    "cover_attack": true,
+    "avoid_loops": true,
+    "fight_model": "experiments/exp_044_fight_value/model.json",
+    "cuda_search_depth": 6,
+    "reserve_attack_plies": 0
+  },
+  "seeds": [
+    471101,
+    471102,
+    471103,
+    471104
+  ],
+  "turns": 900,
+  "teams": 25,
+  "replay_seed": 471101,
+  "registered_variant": "r96w2048",
+  "selection": "Highest mean score among new variants on four matched seeds; mean rank breaks ties."
+}

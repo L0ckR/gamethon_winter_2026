@@ -1,0 +1,154 @@
+{
+  "turns": 900,
+  "teams": 25,
+  "squad": 7,
+  "map_size": [
+    823,
+    823
+  ],
+  "seeds": [
+    97001,
+    97002,
+    97003
+  ],
+  "full": {
+    "exp_068": {
+      "matches": [
+        {
+          "seed": 97001,
+          "rank": 1,
+          "score": 569,
+          "picked_coins": 67,
+          "delivered_coins": 41,
+          "losses": 29,
+          "collisions": 9,
+          "evacuated_mice": 10,
+          "healthy_turns": 2157,
+          "healthy_stationary": 231,
+          "cap_absorptions": 9,
+          "trap_hp_lost": 6650
+        },
+        {
+          "seed": 97002,
+          "rank": 2,
+          "score": 730,
+          "picked_coins": 98,
+          "delivered_coins": 55,
+          "losses": 29,
+          "collisions": 18,
+          "evacuated_mice": 12,
+          "healthy_turns": 2682,
+          "healthy_stationary": 274,
+          "cap_absorptions": 5,
+          "trap_hp_lost": 6625
+        },
+        {
+          "seed": 97003,
+          "rank": 1,
+          "score": 836,
+          "picked_coins": 94,
+          "delivered_coins": 58,
+          "losses": 19,
+          "collisions": 22,
+          "evacuated_mice": 11,
+          "healthy_turns": 2577,
+          "healthy_stationary": 274,
+          "cap_absorptions": 9,
+          "trap_hp_lost": 5825
+        }
+      ],
+      "totals": {
+        "score": 2135,
+        "picked_coins": 259,
+        "delivered_coins": 154,
+        "losses": 77,
+        "collisions": 49,
+        "evacuated_mice": 33,
+        "healthy_turns": 7416,
+        "healthy_stationary": 779,
+        "cap_absorptions": 23,
+        "trap_hp_lost": 19100
+      }
+    },
+    "exp_066": {
+      "matches": [
+        {
+          "seed": 97001,
+          "rank": 1,
+          "score": 1945,
+          "picked_coins": 175,
+          "delivered_coins": 137,
+          "losses": 24,
+          "collisions": 61,
+          "evacuated_mice": 27,
+          "healthy_turns": 3425,
+          "healthy_stationary": 19,
+          "cap_absorptions": 11,
+          "trap_hp_lost": 8150
+        },
+        {
+          "seed": 97002,
+          "rank": 1,
+          "score": 1812,
+          "picked_coins": 193,
+          "delivered_coins": 141,
+          "losses": 44,
+          "collisions": 99,
+          "evacuated_mice": 25,
+          "healthy_turns": 3309,
+          "healthy_stationary": 130,
+          "cap_absorptions": 18,
+          "trap_hp_lost": 9575
+        },
+        {
+          "seed": 97003,
+          "rank": 1,
+          "score": 1838,
+          "picked_coins": 156,
+          "delivered_coins": 134,
+          "losses": 27,
+          "collisions": 422,
+          "evacuated_mice": 30,
+          "healthy_turns": 3427,
+          "healthy_stationary": 324,
+          "cap_absorptions": 13,
+          "trap_hp_lost": 8400
+        }
+      ],
+      "totals": {
+        "score": 5595,
+        "picked_coins": 524,
+        "delivered_coins": 412,
+        "losses": 95,
+        "collisions": 582,
+        "evacuated_mice": 82,
+        "healthy_turns": 10161,
+        "healthy_stationary": 473,
+        "cap_absorptions": 42,
+        "trap_hp_lost": 26125
+      }
+    }
+  },
+  "opening_seed_97001": {
+    "groups": {
+      "turn": 179,
+      "observed": 12261,
+      "alive": 5,
+      "distinct_frontiers": 3,
+      "follower_turns": 363,
+      "follower_moves": 135,
+      "cheese_picked_min": 18,
+      "guide_turns": 315,
+      "guide_moves": 304
+    },
+    "caps_frontier": {
+      "turn": 179,
+      "observed": 21180,
+      "alive": 4,
+      "distinct_frontiers": null,
+      "guide_turns": 927,
+      "guide_moves": 894,
+      "cheese_picked_min": 48
+    }
+  }
+}

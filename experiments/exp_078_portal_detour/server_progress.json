@@ -1,0 +1,70 @@
+{
+  "49": {
+    "through": 898,
+    "mice_seen": 10,
+    "loaded_mice_seen": 6,
+    "closest_visible_exit_frames": 0,
+    "closest_any": 123.8,
+    "closest_carrier": [
+      [
+        123.8,
+        "013588ff-42ab-45b5-900e-8baa3491cf82",
+        204,
+        6,
+        100
+      ]
+    ],
+    "directed_teleport_plans": 0
+  },
+  "50": {
+    "through": 899,
+    "mice_seen": 13,
+    "loaded_mice_seen": 8,
+    "closest_visible_exit_frames": 0,
+    "closest_any": 172.4,
+    "closest_carrier": [
+      [
+        199.9,
+        "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+        265,
+        5,
+        25
+      ]
+    ],
+    "directed_teleport_plans": 0
+  },
+  "51": {
+    "through": 897,
+    "mice_seen": 10,
+    "loaded_mice_seen": 6,
+    "closest_visible_exit_frames": 0,
+    "closest_any": 198.6,
+    "closest_carrier": [
+      [
+        198.6,
+        "26fb7cce-3765-4e5f-bc4e-88607404ca46",
+        895,
+        1,
+        25
+      ]
+    ],
+    "directed_teleport_plans": 0
+  },
+  "52": {
+    "through": 735,
+    "mice_seen": 13,
+    "loaded_mice_seen": 3,
+    "closest_visible_exit_frames": 0,
+    "closest_any": 209.2,
+    "closest_carrier": [
+      [
+        251.7,
+        "3f5f2111-a169-4efe-aa36-8909f9a7b2da",
+        312,
+        2,
+        50
+      ]
+    ],
+    "directed_teleport_plans": 1
+  }
+}

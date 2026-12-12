@@ -1,0 +1,7 @@
+{
+  "exp_id": "exp_059_evac_scout",
+  "version_id": "exp_059_evac_scout",
+  "archetype": "evac_scout",
+  "params": {},
+  "description": "Поиск пути к выходу по наблюдаемым коридорам с выбором клетки для входа в туман. Первый груз получает приоритет эвакуации."
+}

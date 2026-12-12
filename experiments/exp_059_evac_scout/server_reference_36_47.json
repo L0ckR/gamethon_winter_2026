@@ -1,0 +1,41 @@
+{
+  "leader": {
+    "points": 272.67,
+    "kills": 8.75,
+    "deaths": 11.75,
+    "ballDeaths": 2.08,
+    "trapHits": 106.33,
+    "distanceTraveled": 13037.58,
+    "coinsEvacuated": 18.92,
+    "miceEvacuated": 3.33,
+    "traps_per_thousand_steps": 8.16,
+    "coins_per_evacuated_mouse": 5.67,
+    "rows": 12
+  },
+  "top10": {
+    "points": 133.08,
+    "kills": 52.19,
+    "deaths": 30.4,
+    "ballDeaths": 1.55,
+    "trapHits": 58.41,
+    "distanceTraveled": 12407.78,
+    "coinsEvacuated": 6.49,
+    "miceEvacuated": 1.09,
+    "traps_per_thousand_steps": 4.71,
+    "coins_per_evacuated_mouse": 5.95,
+    "rows": 120
+  },
+  "our": {
+    "points": 2.42,
+    "kills": 8.75,
+    "deaths": 39.5,
+    "ballDeaths": 7.92,
+    "trapHits": 102.58,
+    "distanceTraveled": 10069.33,
+    "coinsEvacuated": 0.0,
+    "miceEvacuated": 0.0,
+    "traps_per_thousand_steps": 10.19,
+    "coins_per_evacuated_mouse": null,
+    "rows": 12
+  }
+}

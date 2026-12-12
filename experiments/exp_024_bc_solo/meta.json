@@ -1,0 +1,9 @@
+{
+  "exp_id": "exp_024_bc_solo",
+  "archetype": "neural_bc",
+  "params": {
+    "ckpt": "/home/ivan/projects/gt/ml/checkpoints/bc_v2_256.pt",
+    "independent": true
+  },
+  "promoted_at": "2026-12-11T20:11:16.051553"
+}

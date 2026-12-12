@@ -1,0 +1,452 @@
+{
+  "49": {
+    "clock": [
+      {
+        "gaps": 58,
+        "pairs": 2
+      },
+      []
+    ],
+    "ring_deaths": [
+      {
+        "t": 673,
+        "id": "ef78936d-98a1-4397-aee6-57d72d1a2cf7",
+        "pos": [
+          332,
+          212
+        ],
+        "radius": 214,
+        "kind": "was crushed by a rolling ball",
+        "hp": 50,
+        "cargo": 0,
+        "visible_floor": true,
+        "prior_trap": false,
+        "crossed": true,
+        "ball_age": 2
+      },
+      {
+        "t": 674,
+        "id": "3ccd29c3-3c2d-4429-ace3-96925c72321a",
+        "pos": [
+          332,
+          207
+        ],
+        "radius": 219,
+        "kind": "was crushed by a rolling ball",
+        "hp": 25,
+        "cargo": 0,
+        "visible_floor": false,
+        "prior_trap": false,
+        "crossed": false,
+        "ball_age": 3
+      }
+    ]
+  },
+  "50": {
+    "clock": [
+      {
+        "gaps": 69,
+        "pairs": 4,
+        "elapsed": 2
+      },
+      [
+        [
+          329,
+          331,
+          [
+            688,
+            556
+          ],
+          [
+            676,
+            556
+          ],
+          "elapsed"
+        ],
+        [
+          535,
+          537,
+          [
+            176,
+            640
+          ],
+          [
+            176,
+            628
+          ],
+          "elapsed"
+        ]
+      ]
+    ],
+    "ring_deaths": [
+      {
+        "t": 204,
+        "id": "b3afd406-373a-4ff5-92f0-66fad192c71e",
+        "pos": [
+          604,
+          283
+        ],
+        "radius": 232,
+        "kind": "fell into a hatch",
+        "hp": 50,
+        "cargo": 1,
+        "visible_floor": true,
+        "prior_trap": false,
+        "crossed": false,
+        "ball_age": null
+      },
+      {
+        "t": 265,
+        "id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+        "pos": [
+          619,
+          323
+        ],
+        "radius": 226,
+        "kind": "was crushed by a rolling ball",
+        "hp": 50,
+        "cargo": 1,
+        "visible_floor": true,
+        "prior_trap": false,
+        "crossed": true,
+        "ball_age": null
+      },
+      {
+        "t": 276,
+        "id": "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+        "pos": [
+          595,
+          328
+        ],
+        "radius": 202,
+        "kind": "fell into a hatch",
+        "hp": 25,
+        "cargo": 5,
+        "visible_floor": true,
+        "prior_trap": false,
+        "crossed": false,
+        "ball_age": null
+      },
+      {
+        "t": 391,
+        "id": "b3afd406-373a-4ff5-92f0-66fad192c71e",
+        "pos": [
+          618,
+          499
+        ],
+        "radius": 225,
+        "kind": "fell into a hatch",
+        "hp": 25,
+        "cargo": 2,
+        "visible_floor": true,
+        "prior_trap": false,
+        "crossed": false,
+        "ball_age": null
+      }
+    ]
+  },
+  "51": {
+    "clock": [
+      {
+        "gaps": 41,
+        "pairs": 2,
+        "elapsed": 2
+      },
+      [
+        [
+          551,
+          553,
+          [
+            436,
+            751
+          ],
+          [
+            448,
+            751
+          ],
+          "elapsed"
+        ],
+        [
+          563,
+          566,
+          [
+            447,
+            786
+          ],
+          [
+            447,
+            768
+          ],
+          "elapsed"
+        ]
+      ]
+    ],
+    "ring_deaths": [
+      {
+        "t": 766,
+        "id": "1d1f9e67-ffa0-4709-af31-60a49628e986",
+        "pos": [
+          351,
+          624
+        ],
+        "radius": 221,
+        "kind": "was crushed by a rolling ball",
+        "hp": 50,
+        "cargo": 0,
+        "visible_floor": true,
+        "prior_trap": false,
+        "crossed": false,
+        "ball_age": 3
+      }
+    ]
+  },
+  "52": {
+    "clock": [
+      {
+        "gaps": 76,
+        "pairs": 2,
+        "elapsed": 1
+      },
+      [
+        [
+          258,
+          260,
+          [
+            320,
+            78
+          ],
+          [
+            320,
+            66
+          ],
+          "elapsed"
+        ]
+      ]
+    ],
+    "ring_deaths": [
+      {
+        "t": 622,
+        "id": "ad4bb531-4b6b-438d-80e5-e6fa0748a0ca",
+        "pos": [
+          630,
+          410
+        ],
+        "radius": 219,
+        "kind": "fell into a hatch",
+        "hp": 25,
+        "cargo": 0,
+        "visible_floor": true,
+        "prior_trap": false,
+        "crossed": false,
+        "ball_age": null
+      },
+      {
+        "t": 690,
+        "id": "25dd2892-6e40-434e-b93e-ce382e3a12be",
+        "pos": [
+          612,
+          469
+        ],
+        "radius": 209,
+        "kind": "fell into a hatch",
+        "hp": 25,
+        "cargo": 0,
+        "visible_floor": true,
+        "prior_trap": false,
+        "crossed": true,
+        "ball_age": null
+      },
+      {
+        "t": 692,
+        "id": "745ce5bd-5403-4b3d-beb1-3e0af377613c",
+        "pos": [
+          612,
+          474
+        ],
+        "radius": 211,
+        "kind": "fell into a hatch",
+        "hp": 25,
+        "cargo": 0,
+        "visible_floor": true,
+        "prior_trap": false,
+        "crossed": false,
+        "ball_age": null
+      }
+    ]
+  },
+  "53": {
+    "clock": [
+      {
+        "gaps": 1
+      },
+      []
+    ],
+    "ring_deaths": [
+      {
+        "t": 407,
+        "id": "de594177-68a6-4e5b-a453-7cea17426436",
+        "pos": [
+          344,
+          631
+        ],
+        "radius": 230,
+        "kind": "was crushed by a rolling ball",
+        "hp": 50,
+        "cargo": 0,
+        "visible_floor": true,
+        "prior_trap": false,
+        "crossed": true,
+        "ball_age": 16
+      },
+      {
+        "t": 606,
+        "id": "0c060478-6a98-426a-aea5-83fe034467da",
+        "pos": [
+          235,
+          523
+        ],
+        "radius": 209,
+        "kind": "was crushed by a rolling ball",
+        "hp": 75,
+        "cargo": 5,
+        "visible_floor": true,
+        "prior_trap": false,
+        "crossed": true,
+        "ball_age": 9
+      },
+      {
+        "t": 758,
+        "id": "0c060478-6a98-426a-aea5-83fe034467da",
+        "pos": [
+          299,
+          595
+        ],
+        "radius": 215,
+        "kind": "was crushed by a rolling ball",
+        "hp": 50,
+        "cargo": 3,
+        "visible_floor": true,
+        "prior_trap": false,
+        "crossed": true,
+        "ball_age": 14
+      },
+      {
+        "t": 764,
+        "id": "f0322164-a76c-481c-a3eb-ba5f28bf937a",
+        "pos": [
+          299,
+          595
+        ],
+        "radius": 215,
+        "kind": "was crushed by a rolling ball",
+        "hp": 50,
+        "cargo": 0,
+        "visible_floor": true,
+        "prior_trap": true,
+        "crossed": true,
+        "ball_age": 20
+      }
+    ]
+  },
+  "54": {
+    "clock": [
+      {
+        "gaps": 3,
+        "pairs": 1
+      },
+      []
+    ],
+    "ring_deaths": [
+      {
+        "t": 748,
+        "id": "d036d0ec-4435-400e-9ee0-601bfa99e3e4",
+        "pos": [
+          344,
+          225
+        ],
+        "radius": 198,
+        "kind": "fell into a hatch",
+        "hp": 50,
+        "cargo": 0,
+        "visible_floor": true,
+        "prior_trap": false,
+        "crossed": false,
+        "ball_age": null
+      },
+      {
+        "t": 769,
+        "id": "d521fde1-2c2b-49f6-ac43-662e64f0df1a",
+        "pos": [
+          387,
+          199
+        ],
+        "radius": 213,
+        "kind": "was crushed by a rolling ball",
+        "hp": 75,
+        "cargo": 1,
+        "visible_floor": true,
+        "prior_trap": false,
+        "crossed": false,
+        "ball_age": null
+      }
+    ]
+  },
+  "55": {
+    "clock": [
+      {
+        "gaps": 25
+      },
+      []
+    ],
+    "ring_deaths": [
+      {
+        "t": 431,
+        "id": "0b02bb74-358d-47f1-bd20-59391209d041",
+        "pos": [
+          220,
+          546
+        ],
+        "radius": 234,
+        "kind": "fell into a hatch",
+        "hp": 50,
+        "cargo": 0,
+        "visible_floor": true,
+        "prior_trap": false,
+        "crossed": false,
+        "ball_age": null
+      },
+      {
+        "t": 844,
+        "id": "48a90556-02f8-4c46-83d4-5b4ea671b293",
+        "pos": [
+          272,
+          266
+        ],
+        "radius": 201,
+        "kind": "fell into a hatch",
+        "hp": 25,
+        "cargo": 0,
+        "visible_floor": true,
+        "prior_trap": false,
+        "crossed": false,
+        "ball_age": null
+      },
+      {
+        "t": 854,
+        "id": "f9ba1a8e-9df0-43c8-9e78-adadaf579b5d",
+        "pos": [
+          283,
+          267
+        ],
+        "radius": 193,
+        "kind": "was crushed by a rolling ball",
+        "hp": 25,
+        "cargo": 0,
+        "visible_floor": true,
+        "prior_trap": false,
+        "crossed": false,
+        "ball_age": 3
+      }
+    ]
+  }
+}

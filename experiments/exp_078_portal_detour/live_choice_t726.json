@@ -1,0 +1,65 @@
+{
+  "turn": 726,
+  "start": [
+    482,
+    776
+  ],
+  "cargo": 0,
+  "estimate": {
+    "turn": 726,
+    "mouse_id": "433a7028-ccd4-4e9d-b3cf-c69dfc43dcb0",
+    "entrance": [
+      476,
+      775
+    ],
+    "approach": 15,
+    "walk_cost": 80,
+    "expected_after": 54.84,
+    "gain": 9.16
+  },
+  "command": {
+    "id": "433a7028-ccd4-4e9d-b3cf-c69dfc43dcb0",
+    "path": [
+      [
+        483,
+        776
+      ],
+      [
+        483,
+        777
+      ],
+      [
+        483,
+        778
+      ],
+      [
+        483,
+        779
+      ],
+      [
+        482,
+        779
+      ],
+      [
+        481,
+        779
+      ],
+      [
+        480,
+        779
+      ],
+      [
+        479,
+        779
+      ]
+    ]
+  },
+  "http": 200,
+  "response": {
+    "code": 0,
+    "errors": [
+      "command is for turn 726, the current turn is 728"
+    ]
+  },
+  "next_move": null
+}

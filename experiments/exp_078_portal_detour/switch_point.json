@@ -1,0 +1,16 @@
+{
+  "realm": "dats-escape-test-52",
+  "round_id": "18561-68a7eb",
+  "version": "exp_078_portal_detour",
+  "variant": "portal_only",
+  "previous": "exp_075_first_delivery",
+  "first_accepted": 652,
+  "mice": 5,
+  "move_http": 200,
+  "move_response": {
+    "code": 0,
+    "errors": []
+  },
+  "log": "experiments/live_logs/dats-escape-test-52_exp_078_portal_detour_20261212_142345.jsonl",
+  "left": "exp_078_portal_detour"
+}

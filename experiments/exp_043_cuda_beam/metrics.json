@@ -1,0 +1,586 @@
+{
+  "development": {
+    "parent": {
+      "score": 637,
+      "kills": 36,
+      "losses": 111,
+      "squad_wipes": 21,
+      "picked_coins": 167,
+      "delivered_coins": 49,
+      "collisions": 119,
+      "trap_hits": 167,
+      "attacks": 186,
+      "ranks": [
+        18,
+        18
+      ],
+      "turn_p95_ms": [
+        16.25,
+        14.59
+      ],
+      "mean_turn_ms": 7.614248311136988,
+      "repeats_3_in_10": 43,
+      "attack_funnel": {
+        "contact": 1192,
+        "decoded_attack": 535,
+        "proposed_attack": 488,
+        "selected_attack": 172,
+        "search_turns": 0,
+        "changed_choice": 0,
+        "search_capacity_fallback": 0,
+        "stall_recalls": 0
+      }
+    },
+    "current": {
+      "score": 725,
+      "kills": 33,
+      "losses": 106,
+      "squad_wipes": 17,
+      "picked_coins": 219,
+      "delivered_coins": 55,
+      "collisions": 131,
+      "trap_hits": 154,
+      "attacks": 146,
+      "ranks": [
+        14,
+        19
+      ],
+      "turn_p95_ms": [
+        14.25,
+        10.62
+      ],
+      "mean_turn_ms": 6.975960492801379,
+      "repeats_3_in_10": 20,
+      "attack_funnel": {
+        "contact": 1128,
+        "decoded_attack": 514,
+        "proposed_attack": 471,
+        "selected_attack": 139,
+        "search_turns": 0,
+        "changed_choice": 0,
+        "search_capacity_fallback": 0,
+        "stall_recalls": 0
+      }
+    },
+    "beam-32-12": {
+      "score": 637,
+      "kills": 44,
+      "losses": 116,
+      "squad_wipes": 17,
+      "picked_coins": 221,
+      "delivered_coins": 49,
+      "collisions": 171,
+      "trap_hits": 160,
+      "attacks": 177,
+      "ranks": [
+        16,
+        23
+      ],
+      "turn_p95_ms": [
+        15.54,
+        19.24
+      ],
+      "mean_turn_ms": 8.568883576099324,
+      "repeats_3_in_10": 52,
+      "attack_funnel": {
+        "contact": 1110,
+        "decoded_attack": 447,
+        "proposed_attack": 405,
+        "selected_attack": 168,
+        "search_turns": 1091,
+        "changed_choice": 115,
+        "search_capacity_fallback": 0,
+        "stall_recalls": 0
+      }
+    },
+    "beam-128-12": {
+      "score": 758,
+      "kills": 48,
+      "losses": 111,
+      "squad_wipes": 15,
+      "picked_coins": 214,
+      "delivered_coins": 59,
+      "collisions": 126,
+      "trap_hits": 175,
+      "attacks": 167,
+      "ranks": [
+        16,
+        11
+      ],
+      "turn_p95_ms": [
+        16.92,
+        20.11
+      ],
+      "mean_turn_ms": 9.817229327268755,
+      "repeats_3_in_10": 28,
+      "attack_funnel": {
+        "contact": 1076,
+        "decoded_attack": 419,
+        "proposed_attack": 381,
+        "selected_attack": 162,
+        "search_turns": 1057,
+        "changed_choice": 124,
+        "search_capacity_fallback": 0,
+        "stall_recalls": 0
+      }
+    },
+    "beam-512-12": {
+      "score": 656,
+      "kills": 48,
+      "losses": 109,
+      "squad_wipes": 19,
+      "picked_coins": 200,
+      "delivered_coins": 49,
+      "collisions": 165,
+      "trap_hits": 178,
+      "attacks": 175,
+      "ranks": [
+        24,
+        8
+      ],
+      "turn_p95_ms": [
+        20.21,
+        18.49
+      ],
+      "mean_turn_ms": 10.148828188854774,
+      "repeats_3_in_10": 15,
+      "attack_funnel": {
+        "contact": 1111,
+        "decoded_attack": 473,
+        "proposed_attack": 429,
+        "selected_attack": 165,
+        "search_turns": 1092,
+        "changed_choice": 131,
+        "search_capacity_fallback": 0,
+        "stall_recalls": 0
+      }
+    },
+    "beam-32-36": {
+      "score": 492,
+      "kills": 42,
+      "losses": 105,
+      "squad_wipes": 16,
+      "picked_coins": 165,
+      "delivered_coins": 35,
+      "collisions": 90,
+      "trap_hits": 162,
+      "attacks": 168,
+      "ranks": [
+        20,
+        26
+      ],
+      "turn_p95_ms": [
+        19.11,
+        16.24
+      ],
+      "mean_turn_ms": 8.786353524988549,
+      "repeats_3_in_10": 24,
+      "attack_funnel": {
+        "contact": 1084,
+        "decoded_attack": 385,
+        "proposed_attack": 370,
+        "selected_attack": 160,
+        "search_turns": 1076,
+        "changed_choice": 135,
+        "search_capacity_fallback": 0,
+        "stall_recalls": 0
+      }
+    },
+    "beam-32-12-guard": {
+      "score": 654,
+      "kills": 40,
+      "losses": 102,
+      "squad_wipes": 16,
+      "picked_coins": 153,
+      "delivered_coins": 48,
+      "collisions": 119,
+      "trap_hits": 146,
+      "attacks": 166,
+      "ranks": [
+        15,
+        25
+      ],
+      "turn_p95_ms": [
+        19.45,
+        18.25
+      ],
+      "mean_turn_ms": 10.034146966162453,
+      "repeats_3_in_10": 17,
+      "attack_funnel": {
+        "contact": 1105,
+        "decoded_attack": 445,
+        "proposed_attack": 411,
+        "selected_attack": 160,
+        "search_turns": 1085,
+        "changed_choice": 67,
+        "search_capacity_fallback": 0,
+        "stall_recalls": 0
+      }
+    },
+    "beam-32-12-fog": {
+      "score": 553,
+      "kills": 44,
+      "losses": 102,
+      "squad_wipes": 17,
+      "picked_coins": 191,
+      "delivered_coins": 41,
+      "collisions": 101,
+      "trap_hits": 138,
+      "attacks": 171,
+      "ranks": [
+        15,
+        25
+      ],
+      "turn_p95_ms": [
+        18.96,
+        17.79
+      ],
+      "mean_turn_ms": 10.248422599413768,
+      "repeats_3_in_10": 16,
+      "attack_funnel": {
+        "contact": 1080,
+        "decoded_attack": 450,
+        "proposed_attack": 411,
+        "selected_attack": 163,
+        "search_turns": 1061,
+        "changed_choice": 60,
+        "search_capacity_fallback": 0,
+        "stall_recalls": 0
+      }
+    }
+  },
+  "holdout": {
+    "current": {
+      "score": 367,
+      "kills": 38,
+      "losses": 114,
+      "squad_wipes": 21,
+      "picked_coins": 167,
+      "delivered_coins": 27,
+      "collisions": 137,
+      "trap_hits": 188,
+      "attacks": 133,
+      "ranks": [
+        11,
+        23
+      ],
+      "turn_p95_ms": [
+        18.08,
+        17.85
+      ],
+      "mean_turn_ms": 10.36151992115467,
+      "repeats_3_in_10": 20,
+      "attack_funnel": {
+        "contact": 1048,
+        "decoded_attack": 419,
+        "proposed_attack": 381,
+        "selected_attack": 125,
+        "search_turns": 0,
+        "changed_choice": 0,
+        "search_capacity_fallback": 0,
+        "stall_recalls": 0
+      }
+    },
+    "beam-32-12-guard": {
+      "score": 389,
+      "kills": 62,
+      "losses": 120,
+      "squad_wipes": 21,
+      "picked_coins": 159,
+      "delivered_coins": 29,
+      "collisions": 122,
+      "trap_hits": 190,
+      "attacks": 192,
+      "ranks": [
+        8,
+        23
+      ],
+      "turn_p95_ms": [
+        20.47,
+        20.22
+      ],
+      "mean_turn_ms": 11.636383379431614,
+      "repeats_3_in_10": 49,
+      "attack_funnel": {
+        "contact": 1133,
+        "decoded_attack": 495,
+        "proposed_attack": 424,
+        "selected_attack": 181,
+        "search_turns": 1089,
+        "changed_choice": 80,
+        "search_capacity_fallback": 0,
+        "stall_recalls": 0
+      }
+    },
+    "beam-32-12-fog": {
+      "score": 432,
+      "kills": 51,
+      "losses": 114,
+      "squad_wipes": 22,
+      "picked_coins": 148,
+      "delivered_coins": 32,
+      "collisions": 93,
+      "trap_hits": 190,
+      "attacks": 177,
+      "ranks": [
+        6,
+        20
+      ],
+      "turn_p95_ms": [
+        17.09,
+        18.07
+      ],
+      "mean_turn_ms": 8.858165822801109,
+      "repeats_3_in_10": 30,
+      "attack_funnel": {
+        "contact": 1074,
+        "decoded_attack": 467,
+        "proposed_attack": 410,
+        "selected_attack": 169,
+        "search_turns": 1040,
+        "changed_choice": 58,
+        "search_capacity_fallback": 0,
+        "stall_recalls": 0
+      }
+    }
+  },
+  "25teams": {
+    "current": {
+      "score": 444,
+      "kills": 41,
+      "losses": 285,
+      "squad_wipes": 23,
+      "picked_coins": 338,
+      "delivered_coins": 35,
+      "collisions": 384,
+      "trap_hits": 391,
+      "attacks": 316,
+      "ranks": [
+        19,
+        14,
+        22
+      ],
+      "turn_p95_ms": [
+        21.42,
+        34.35,
+        27.2
+      ],
+      "mean_turn_ms": 15.012606280747775,
+      "repeats_3_in_10": 487,
+      "attack_funnel": {
+        "contact": 2050,
+        "decoded_attack": 1125,
+        "proposed_attack": 936,
+        "selected_attack": 280,
+        "search_turns": 0,
+        "changed_choice": 0,
+        "search_capacity_fallback": 0,
+        "stall_recalls": 0
+      }
+    },
+    "beam-32-12-fog": {
+      "score": 664,
+      "kills": 52,
+      "losses": 205,
+      "squad_wipes": 19,
+      "picked_coins": 245,
+      "delivered_coins": 57,
+      "collisions": 224,
+      "trap_hits": 306,
+      "attacks": 294,
+      "ranks": [
+        16,
+        16,
+        13
+      ],
+      "turn_p95_ms": [
+        11.31,
+        30.35,
+        29.09
+      ],
+      "mean_turn_ms": 12.560289058503123,
+      "repeats_3_in_10": 1022,
+      "attack_funnel": {
+        "contact": 1540,
+        "decoded_attack": 792,
+        "proposed_attack": 621,
+        "selected_attack": 262,
+        "search_turns": 1434,
+        "changed_choice": 109,
+        "search_capacity_fallback": 0,
+        "stall_recalls": 0
+      }
+    },
+    "beam-32-12-recall": {
+      "score": 914,
+      "kills": 90,
+      "losses": 288,
+      "squad_wipes": 23,
+      "picked_coins": 301,
+      "delivered_coins": 77,
+      "collisions": 370,
+      "trap_hits": 406,
+      "attacks": 412,
+      "ranks": [
+        2,
+        16,
+        13
+      ],
+      "turn_p95_ms": [
+        26.48,
+        29.55,
+        29.14
+      ],
+      "mean_turn_ms": 14.041112632205317,
+      "repeats_3_in_10": 214,
+      "attack_funnel": {
+        "contact": 2055,
+        "decoded_attack": 1160,
+        "proposed_attack": 900,
+        "selected_attack": 368,
+        "search_turns": 1898,
+        "changed_choice": 168,
+        "search_capacity_fallback": 0,
+        "stall_recalls": 1
+      }
+    },
+    "beam-32-12-leaf": {
+      "score": 751,
+      "kills": 126,
+      "losses": 293,
+      "squad_wipes": 25,
+      "picked_coins": 306,
+      "delivered_coins": 65,
+      "collisions": 426,
+      "trap_hits": 405,
+      "attacks": 511,
+      "ranks": [
+        14,
+        20,
+        10
+      ],
+      "turn_p95_ms": [
+        23.74,
+        30.59,
+        27.26
+      ],
+      "mean_turn_ms": 12.505888431188835,
+      "repeats_3_in_10": 180,
+      "attack_funnel": {
+        "contact": 2020,
+        "decoded_attack": 1171,
+        "proposed_attack": 938,
+        "selected_attack": 441,
+        "search_turns": 1855,
+        "changed_choice": 214,
+        "search_capacity_fallback": 0,
+        "stall_recalls": 1
+      }
+    }
+  },
+  "fresh25": {
+    "current": {
+      "score": 533,
+      "kills": 21,
+      "losses": 131,
+      "squad_wipes": 23,
+      "picked_coins": 146,
+      "delivered_coins": 47,
+      "collisions": 89,
+      "trap_hits": 226,
+      "attacks": 122,
+      "ranks": [
+        11,
+        17
+      ],
+      "turn_p95_ms": [
+        16.78,
+        17.33
+      ],
+      "mean_turn_ms": 9.315134799502022,
+      "repeats_3_in_10": 32,
+      "attack_funnel": {
+        "contact": 1005,
+        "decoded_attack": 439,
+        "proposed_attack": 388,
+        "selected_attack": 117,
+        "search_turns": 0,
+        "changed_choice": 0,
+        "search_capacity_fallback": 0,
+        "stall_recalls": 0
+      }
+    },
+    "beam-32-12-recall": {
+      "score": 567,
+      "kills": 44,
+      "losses": 121,
+      "squad_wipes": 18,
+      "picked_coins": 159,
+      "delivered_coins": 45,
+      "collisions": 95,
+      "trap_hits": 213,
+      "attacks": 166,
+      "ranks": [
+        10,
+        15
+      ],
+      "turn_p95_ms": [
+        18.93,
+        15.21
+      ],
+      "mean_turn_ms": 9.790736294417002,
+      "repeats_3_in_10": 14,
+      "attack_funnel": {
+        "contact": 1021,
+        "decoded_attack": 420,
+        "proposed_attack": 380,
+        "selected_attack": 155,
+        "search_turns": 1002,
+        "changed_choice": 67,
+        "search_capacity_fallback": 0,
+        "stall_recalls": 0
+      }
+    }
+  },
+  "held_out_tactics": {
+    "policy": {
+      "positions": 20,
+      "mean_regret": 7.784022401561989,
+      "best_choices": 2
+    },
+    "32": {
+      "positions": 20,
+      "mean_regret": 2.641458813598207,
+      "best_choices": 7,
+      "p95_search_ms": 2.439315451738366,
+      "mean_transitions": 1860.0
+    },
+    "128": {
+      "positions": 20,
+      "mean_regret": 3.150024247858467,
+      "best_choices": 6,
+      "p95_search_ms": 2.5965969998651417,
+      "mean_transitions": 5185.2
+    },
+    "512": {
+      "positions": 20,
+      "mean_regret": 3.150024247858467,
+      "best_choices": 6,
+      "p95_search_ms": 3.0833269502181784,
+      "mean_transitions": 12546.0
+    },
+    "fog": {
+      "positions": 20,
+      "mean_regret": 3.8045948584553835,
+      "best_choices": 6
+    }
+  },
+  "historical": {
+    "all_iterations_match": true,
+    "positions": 185,
+    "better_attack": 30,
+    "misses": 13,
+    "chose_attack": 2,
+    "chose_attack_and_gained": 1
+  }
+}

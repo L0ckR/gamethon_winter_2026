@@ -1,0 +1,62 @@
+{
+  "test21_0": {
+    "observed_turns": 811,
+    "contact": 183,
+    "legal_dash": 115,
+    "chosen_dash": 29,
+    "chosen_fight": 87,
+    "dispatch_turns": 27,
+    "dispatched_mice": 31,
+    "focus_turns": 1
+  },
+  "test21_1": {
+    "observed_turns": 811,
+    "contact": 183,
+    "legal_dash": 115,
+    "chosen_dash": 29,
+    "chosen_fight": 87,
+    "dispatch_turns": 27,
+    "dispatched_mice": 31,
+    "focus_turns": 1
+  },
+  "test23_0": {
+    "observed_turns": 828,
+    "contact": 112,
+    "legal_dash": 67,
+    "chosen_dash": 13,
+    "chosen_fight": 45,
+    "dispatch_turns": 13,
+    "dispatched_mice": 14,
+    "focus_turns": 0
+  },
+  "test23_1": {
+    "observed_turns": 828,
+    "contact": 112,
+    "legal_dash": 67,
+    "chosen_dash": 13,
+    "chosen_fight": 45,
+    "dispatch_turns": 15,
+    "dispatched_mice": 17,
+    "focus_turns": 1
+  },
+  "test21_2": {
+    "observed_turns": 811,
+    "contact": 183,
+    "legal_dash": 115,
+    "chosen_dash": 29,
+    "chosen_fight": 87,
+    "dispatch_turns": 36,
+    "dispatched_mice": 40,
+    "focus_turns": 1
+  },
+  "test23_2": {
+    "observed_turns": 871,
+    "contact": 125,
+    "legal_dash": 67,
+    "chosen_dash": 13,
+    "chosen_fight": 45,
+    "dispatch_turns": 17,
+    "dispatched_mice": 19,
+    "focus_turns": 1
+  }
+}

@@ -1,0 +1,722 @@
+[
+  {
+    "round": 49,
+    "t": 70,
+    "id": "20d229aa-37b7-4b47-be3e-f11305d4435d",
+    "pos": [
+      267,
+      752
+    ],
+    "radius": 370,
+    "kind": "fell into a hatch",
+    "hp": 50,
+    "cargo": 1,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": null,
+    "escort_min_manhattan": 126
+  },
+  {
+    "round": 49,
+    "t": 311,
+    "id": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+    "pos": [
+      327,
+      522
+    ],
+    "radius": 139,
+    "kind": "fell into a hatch",
+    "hp": 25,
+    "cargo": 7,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": null,
+    "escort_min_manhattan": 9
+  },
+  {
+    "round": 49,
+    "t": 318,
+    "id": "013588ff-42ab-45b5-900e-8baa3491cf82",
+    "pos": [
+      311,
+      523
+    ],
+    "radius": 150,
+    "kind": "fell into a hatch",
+    "hp": 25,
+    "cargo": 7,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": null,
+    "escort_min_manhattan": null
+  },
+  {
+    "round": 49,
+    "t": 469,
+    "id": "ef78936d-98a1-4397-aee6-57d72d1a2cf7",
+    "pos": [
+      124,
+      436
+    ],
+    "radius": 288,
+    "kind": "fell into a hatch",
+    "hp": 50,
+    "cargo": 1,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": null,
+    "escort_min_manhattan": 10
+  },
+  {
+    "round": 49,
+    "t": 580,
+    "id": "cc00bdfe-e0cb-40fe-b796-3d3208d81315",
+    "pos": [
+      284,
+      421
+    ],
+    "radius": 127,
+    "kind": "fell into a hatch",
+    "hp": 50,
+    "cargo": 7,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": null,
+    "escort_min_manhattan": 234
+  },
+  {
+    "round": 49,
+    "t": 621,
+    "id": "54e0371f-1b4b-4d9b-bd61-977d0b11b479",
+    "pos": [
+      284,
+      121
+    ],
+    "radius": 317,
+    "kind": "fell into a hatch",
+    "hp": 50,
+    "cargo": 1,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": null,
+    "escort_min_manhattan": 4
+  },
+  {
+    "round": 50,
+    "t": 51,
+    "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+    "pos": [
+      599,
+      159
+    ],
+    "radius": 314,
+    "kind": "was crushed by a rolling ball",
+    "hp": 50,
+    "cargo": 3,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": true,
+    "ball_age": 1,
+    "escort_min_manhattan": 18
+  },
+  {
+    "round": 50,
+    "t": 79,
+    "id": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+    "pos": [
+      586,
+      216
+    ],
+    "radius": 262,
+    "kind": "was crushed by a rolling ball",
+    "hp": 25,
+    "cargo": 2,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": true,
+    "ball_age": null,
+    "escort_min_manhattan": 42
+  },
+  {
+    "round": 50,
+    "t": 80,
+    "id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+    "pos": [
+      598,
+      183
+    ],
+    "radius": 295,
+    "kind": "was crushed by a rolling ball",
+    "hp": 75,
+    "cargo": 1,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": true,
+    "ball_age": 16,
+    "escort_min_manhattan": 1
+  },
+  {
+    "round": 50,
+    "t": 80,
+    "id": "9a657b6b-2e33-4013-b733-c638a256044e",
+    "pos": [
+      598,
+      183
+    ],
+    "radius": 295,
+    "kind": "was crushed by a rolling ball",
+    "hp": 75,
+    "cargo": 1,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": true,
+    "ball_age": 16,
+    "escort_min_manhattan": 1
+  },
+  {
+    "round": 50,
+    "t": 133,
+    "id": "9a657b6b-2e33-4013-b733-c638a256044e",
+    "pos": [
+      724,
+      212
+    ],
+    "radius": 371,
+    "kind": "was crushed by a rolling ball",
+    "hp": 25,
+    "cargo": 1,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": true,
+    "ball_age": 10,
+    "escort_min_manhattan": 65
+  },
+  {
+    "round": 50,
+    "t": 146,
+    "id": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+    "pos": [
+      684,
+      235
+    ],
+    "radius": 325,
+    "kind": "was crushed by a rolling ball",
+    "hp": 50,
+    "cargo": 1,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": 10,
+    "escort_min_manhattan": 53
+  },
+  {
+    "round": 50,
+    "t": 183,
+    "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+    "pos": [
+      674,
+      291
+    ],
+    "radius": 289,
+    "kind": "fell into a hatch",
+    "hp": 50,
+    "cargo": 1,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": null,
+    "escort_min_manhattan": 56
+  },
+  {
+    "round": 50,
+    "t": 204,
+    "id": "b3afd406-373a-4ff5-92f0-66fad192c71e",
+    "pos": [
+      604,
+      283
+    ],
+    "radius": 232,
+    "kind": "fell into a hatch",
+    "hp": 50,
+    "cargo": 1,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": null,
+    "escort_min_manhattan": 59
+  },
+  {
+    "round": 50,
+    "t": 265,
+    "id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+    "pos": [
+      619,
+      323
+    ],
+    "radius": 226,
+    "kind": "was crushed by a rolling ball",
+    "hp": 50,
+    "cargo": 1,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": true,
+    "ball_age": null,
+    "escort_min_manhattan": null
+  },
+  {
+    "round": 50,
+    "t": 276,
+    "id": "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+    "pos": [
+      595,
+      328
+    ],
+    "radius": 202,
+    "kind": "fell into a hatch",
+    "hp": 25,
+    "cargo": 5,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": null,
+    "escort_min_manhattan": null
+  },
+  {
+    "round": 50,
+    "t": 391,
+    "id": "b3afd406-373a-4ff5-92f0-66fad192c71e",
+    "pos": [
+      618,
+      499
+    ],
+    "radius": 225,
+    "kind": "fell into a hatch",
+    "hp": 25,
+    "cargo": 2,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": null,
+    "escort_min_manhattan": 59
+  },
+  {
+    "round": 50,
+    "t": 397,
+    "id": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+    "pos": [
+      622,
+      523
+    ],
+    "radius": 239,
+    "kind": "was crushed by a rolling ball",
+    "hp": 25,
+    "cargo": 3,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": null,
+    "escort_min_manhattan": 53
+  },
+  {
+    "round": 50,
+    "t": 621,
+    "id": "9a657b6b-2e33-4013-b733-c638a256044e",
+    "pos": [
+      99,
+      424
+    ],
+    "radius": 312,
+    "kind": "fell into a hatch",
+    "hp": 50,
+    "cargo": 1,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": null,
+    "escort_min_manhattan": null
+  },
+  {
+    "round": 50,
+    "t": 748,
+    "id": "59c4cf53-8a1f-4212-a97b-e70628771439",
+    "pos": [
+      388,
+      787
+    ],
+    "radius": 377,
+    "kind": "fell into a hatch",
+    "hp": 50,
+    "cargo": 2,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": null,
+    "escort_min_manhattan": 12
+  },
+  {
+    "round": 51,
+    "t": 461,
+    "id": "601e8e45-b13f-4a05-a000-82acb98fe1ef",
+    "pos": [
+      574,
+      718
+    ],
+    "radius": 348,
+    "kind": "fell into a hatch",
+    "hp": 25,
+    "cargo": 1,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": null,
+    "escort_min_manhattan": null
+  },
+  {
+    "round": 51,
+    "t": 683,
+    "id": "7b594b9d-81db-4a83-a798-bc6c65c7a449",
+    "pos": [
+      312,
+      677
+    ],
+    "radius": 284,
+    "kind": "fell into a hatch",
+    "hp": 50,
+    "cargo": 7,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": null,
+    "escort_min_manhattan": 33
+  },
+  {
+    "round": 52,
+    "t": 143,
+    "id": "ad4bb531-4b6b-438d-80e5-e6fa0748a0ca",
+    "pos": [
+      732,
+      473
+    ],
+    "radius": 327,
+    "kind": "was crushed by a rolling ball",
+    "hp": 25,
+    "cargo": 1,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": true,
+    "ball_age": 22,
+    "escort_min_manhattan": null
+  },
+  {
+    "round": 52,
+    "t": 274,
+    "id": "88cca80c-e876-4a2a-b64b-91306f260438",
+    "pos": [
+      328,
+      87
+    ],
+    "radius": 334,
+    "kind": "was crushed by a rolling ball",
+    "hp": 25,
+    "cargo": 1,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": true,
+    "ball_age": 5,
+    "escort_min_manhattan": 10
+  },
+  {
+    "round": 53,
+    "t": 309,
+    "id": "e8abf4cc-cbf2-4f2f-bd51-754725295803",
+    "pos": [
+      480,
+      175
+    ],
+    "radius": 246,
+    "kind": "fell into a hatch",
+    "hp": 20,
+    "cargo": 4,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": null,
+    "escort_min_manhattan": null
+  },
+  {
+    "round": 53,
+    "t": 606,
+    "id": "0c060478-6a98-426a-aea5-83fe034467da",
+    "pos": [
+      235,
+      523
+    ],
+    "radius": 209,
+    "kind": "was crushed by a rolling ball",
+    "hp": 75,
+    "cargo": 5,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": true,
+    "ball_age": 9,
+    "escort_min_manhattan": null
+  },
+  {
+    "round": 53,
+    "t": 758,
+    "id": "0c060478-6a98-426a-aea5-83fe034467da",
+    "pos": [
+      299,
+      595
+    ],
+    "radius": 215,
+    "kind": "was crushed by a rolling ball",
+    "hp": 50,
+    "cargo": 3,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": true,
+    "ball_age": 14,
+    "escort_min_manhattan": null
+  },
+  {
+    "round": 54,
+    "t": 67,
+    "id": "d036d0ec-4435-400e-9ee0-601bfa99e3e4",
+    "pos": [
+      124,
+      228
+    ],
+    "radius": 340,
+    "kind": "was crushed by a rolling ball",
+    "hp": 75,
+    "cargo": 2,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": true,
+    "ball_age": 1,
+    "escort_min_manhattan": 6
+  },
+  {
+    "round": 54,
+    "t": 90,
+    "id": "056501b9-1482-4b11-adbd-8f0b0e6dbce8",
+    "pos": [
+      139,
+      224
+    ],
+    "radius": 330,
+    "kind": "was crushed by a rolling ball",
+    "hp": 25,
+    "cargo": 2,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": true,
+    "ball_age": 25,
+    "escort_min_manhattan": 43
+  },
+  {
+    "round": 54,
+    "t": 209,
+    "id": "d036d0ec-4435-400e-9ee0-601bfa99e3e4",
+    "pos": [
+      119,
+      333
+    ],
+    "radius": 302,
+    "kind": "was crushed by a rolling ball",
+    "hp": 50,
+    "cargo": 1,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": 0,
+    "escort_min_manhattan": null
+  },
+  {
+    "round": 54,
+    "t": 303,
+    "id": "056501b9-1482-4b11-adbd-8f0b0e6dbce8",
+    "pos": [
+      362,
+      119
+    ],
+    "radius": 296,
+    "kind": "fell into a hatch",
+    "hp": 50,
+    "cargo": 1,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": null,
+    "escort_min_manhattan": 89
+  },
+  {
+    "round": 54,
+    "t": 384,
+    "id": "164894e5-17bb-489c-87a8-c463d157e7dd",
+    "pos": [
+      112,
+      219
+    ],
+    "radius": 355,
+    "kind": "was crushed by a rolling ball",
+    "hp": 50,
+    "cargo": 2,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": true,
+    "ball_age": 36,
+    "escort_min_manhattan": 6
+  },
+  {
+    "round": 54,
+    "t": 557,
+    "id": "b292e9a2-89d2-4950-8c30-19466a1fb33a",
+    "pos": [
+      248,
+      628
+    ],
+    "radius": 271,
+    "kind": "was crushed by a rolling ball",
+    "hp": 50,
+    "cargo": 1,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": 1,
+    "escort_min_manhattan": null
+  },
+  {
+    "round": 54,
+    "t": 648,
+    "id": "f08137c5-f79e-4ea2-8a86-68f28804b3df",
+    "pos": [
+      224,
+      257
+    ],
+    "radius": 242,
+    "kind": "was crushed by a rolling ball",
+    "hp": 50,
+    "cargo": 1,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": null,
+    "escort_min_manhattan": null
+  },
+  {
+    "round": 54,
+    "t": 769,
+    "id": "d521fde1-2c2b-49f6-ac43-662e64f0df1a",
+    "pos": [
+      387,
+      199
+    ],
+    "radius": 213,
+    "kind": "was crushed by a rolling ball",
+    "hp": 75,
+    "cargo": 1,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": null,
+    "escort_min_manhattan": 96
+  },
+  {
+    "round": 54,
+    "t": 841,
+    "id": "b292e9a2-89d2-4950-8c30-19466a1fb33a",
+    "pos": [
+      346,
+      302
+    ],
+    "radius": 127,
+    "kind": "fell into a hatch",
+    "hp": 25,
+    "cargo": 2,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": null,
+    "escort_min_manhattan": 39
+  },
+  {
+    "round": 55,
+    "t": 377,
+    "id": "15be060a-5b65-487e-89b9-decfa2be48d4",
+    "pos": [
+      115,
+      612
+    ],
+    "radius": 358,
+    "kind": "fell into a hatch",
+    "hp": 25,
+    "cargo": 1,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": null,
+    "escort_min_manhattan": 21
+  },
+  {
+    "round": 56,
+    "t": 150,
+    "id": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+    "pos": [
+      385,
+      176
+    ],
+    "radius": 236,
+    "kind": "fell into a hatch",
+    "hp": 50,
+    "cargo": 5,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": null,
+    "escort_min_manhattan": 76
+  },
+  {
+    "round": 56,
+    "t": 310,
+    "id": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+    "pos": [
+      608,
+      219
+    ],
+    "radius": 275,
+    "kind": "was crushed by a rolling ball",
+    "hp": 25,
+    "cargo": 1,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": 21,
+    "escort_min_manhattan": 8
+  },
+  {
+    "round": 56,
+    "t": 491,
+    "id": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+    "pos": [
+      248,
+      579
+    ],
+    "radius": 234,
+    "kind": "fell into a hatch",
+    "hp": 25,
+    "cargo": 7,
+    "visible_floor": true,
+    "prior_trap": false,
+    "crossed": false,
+    "ball_age": null,
+    "escort_min_manhattan": null
+  }
+]

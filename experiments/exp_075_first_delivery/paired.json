@@ -1,0 +1,126 @@
+{
+  "delivery_recovery": {
+    "picked_coins": 283,
+    "delivered_coins": 222,
+    "evacuated_mice": 54,
+    "losses": 63,
+    "score": 3126,
+    "collisions": 106,
+    "first_delivery_turn": [
+      108,
+      130,
+      157
+    ],
+    "recall_turns_by_seed": {
+      "97201": [
+        148,
+        670
+      ],
+      "97202": [
+        163,
+        292
+      ],
+      "97203": [
+        164
+      ]
+    },
+    "ranks": [
+      1,
+      1,
+      1
+    ]
+  },
+  "first_delivery_retry": {
+    "picked_coins": 283,
+    "delivered_coins": 222,
+    "evacuated_mice": 54,
+    "losses": 63,
+    "score": 3126,
+    "collisions": 106,
+    "first_delivery_turn": [
+      108,
+      130,
+      157
+    ],
+    "recall_turns_by_seed": {
+      "97201": [
+        148,
+        670
+      ],
+      "97202": [
+        163,
+        292
+      ],
+      "97203": [
+        164
+      ]
+    },
+    "ranks": [
+      1,
+      1,
+      1
+    ]
+  },
+  "supplied_retry": {
+    "picked_coins": 283,
+    "delivered_coins": 222,
+    "evacuated_mice": 54,
+    "losses": 63,
+    "score": 3126,
+    "collisions": 106,
+    "first_delivery_turn": [
+      108,
+      130,
+      157
+    ],
+    "recall_turns_by_seed": {
+      "97201": [
+        148,
+        670
+      ],
+      "97202": [
+        163,
+        292
+      ],
+      "97203": [
+        164
+      ]
+    },
+    "ranks": [
+      1,
+      1,
+      1
+    ]
+  },
+  "patient_retry": {
+    "picked_coins": 283,
+    "delivered_coins": 222,
+    "evacuated_mice": 54,
+    "losses": 63,
+    "score": 3126,
+    "collisions": 106,
+    "first_delivery_turn": [
+      108,
+      130,
+      157
+    ],
+    "recall_turns_by_seed": {
+      "97201": [
+        148,
+        670
+      ],
+      "97202": [
+        163,
+        292
+      ],
+      "97203": [
+        164
+      ]
+    },
+    "ranks": [
+      1,
+      1,
+      1
+    ]
+  }
+}

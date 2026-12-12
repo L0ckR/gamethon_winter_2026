@@ -1,0 +1,17 @@
+{
+  "turn": 61,
+  "live_groups": {
+    "4ac0b0bd-b449-46d8-981f-4884fbd2d89d": -1,
+    "601e8e45-b13f-4a05-a000-82acb98fe1ef": 1,
+    "7b594b9d-81db-4a83-a798-bc6c65c7a449": -1
+  },
+  "guides": {
+    "-1": "7b594b9d-81db-4a83-a798-bc6c65c7a449",
+    "1": "601e8e45-b13f-4a05-a000-82acb98fe1ef"
+  },
+  "exited": [
+    "4ac0b0bd-b449-46d8-981f-4884fbd2d89d",
+    "601e8e45-b13f-4a05-a000-82acb98fe1ef",
+    "7b594b9d-81db-4a83-a798-bc6c65c7a449"
+  ]
+}

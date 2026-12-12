@@ -1,0 +1,25 @@
+{
+  "matched_attack_decision": 538,
+  "active": 538,
+  "contact": 304,
+  "seen_vulnerable": 294,
+  "cooldown_ready": 261,
+  "masked_attack": 179,
+  "submitted": 46,
+  "replayed_funnel": {
+    "active": 538,
+    "contact": 304,
+    "masked_attack": 179,
+    "decoded_attack": 143,
+    "proposed_attack": 123,
+    "selected_attack": 46
+  },
+  "candidate_003_same_states": {
+    "active": 538,
+    "contact": 304,
+    "masked_attack": 179,
+    "decoded_attack": 143,
+    "proposed_attack": 143,
+    "selected_attack": 58
+  }
+}

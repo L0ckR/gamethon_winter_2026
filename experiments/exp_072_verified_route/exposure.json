@@ -1,0 +1,142 @@
+{
+  "36": {
+    "unverified_steps": 4150,
+    "own_steps": 4323,
+    "enemy_steps": 98,
+    "unverified_trigger": 74,
+    "known_trap_steps": 23,
+    "known_trap_trigger": 8,
+    "own_trigger": 1
+  },
+  "37": {
+    "unverified_steps": 4056,
+    "own_steps": 3515,
+    "enemy_steps": 100,
+    "unverified_trigger": 82,
+    "known_trap_steps": 22,
+    "known_trap_trigger": 7,
+    "own_trigger": 3
+  },
+  "38": {
+    "unverified_steps": 4555,
+    "own_steps": 6319,
+    "enemy_steps": 199,
+    "unverified_trigger": 92,
+    "known_trap_steps": 33,
+    "known_trap_trigger": 12,
+    "own_trigger": 2
+  },
+  "39": {
+    "unverified_steps": 3762,
+    "own_steps": 4466,
+    "enemy_steps": 62,
+    "unverified_trigger": 72,
+    "known_trap_steps": 30,
+    "known_trap_trigger": 7,
+    "own_trigger": 1
+  },
+  "40": {
+    "unverified_steps": 3675,
+    "own_steps": 4430,
+    "enemy_steps": 265,
+    "unverified_trigger": 55,
+    "known_trap_steps": 13,
+    "known_trap_trigger": 3,
+    "own_trigger": 1
+  },
+  "41": {
+    "unverified_steps": 3271,
+    "own_steps": 5356,
+    "enemy_steps": 190,
+    "unverified_trigger": 51,
+    "known_trap_steps": 29,
+    "known_trap_trigger": 10,
+    "own_trigger": 5
+  },
+  "42": {
+    "unverified_steps": 4207,
+    "own_steps": 5623,
+    "enemy_steps": 261,
+    "unverified_trigger": 64,
+    "known_trap_steps": 45,
+    "enemy_trigger": 1,
+    "own_trigger": 3,
+    "known_trap_trigger": 11
+  },
+  "43": {
+    "unverified_steps": 2108,
+    "own_steps": 3029,
+    "enemy_steps": 75,
+    "unverified_trigger": 45,
+    "known_trap_steps": 16,
+    "known_trap_trigger": 9
+  },
+  "44": {
+    "unverified_steps": 6659,
+    "own_steps": 7187,
+    "enemy_steps": 312,
+    "unverified_trigger": 105,
+    "known_trap_steps": 77,
+    "enemy_trigger": 1,
+    "known_trap_trigger": 25,
+    "own_trigger": 2
+  },
+  "45": {
+    "unverified_steps": 7480,
+    "own_steps": 5195,
+    "enemy_steps": 578,
+    "enemy_trigger": 1,
+    "known_trap_steps": 55,
+    "unverified_trigger": 121,
+    "own_trigger": 3,
+    "known_trap_trigger": 15
+  },
+  "46": {
+    "own_steps": 4541,
+    "unverified_steps": 5999,
+    "unverified_trigger": 108,
+    "enemy_steps": 220,
+    "known_trap_steps": 21,
+    "own_trigger": 1
+  },
+  "47": {
+    "own_steps": 6325,
+    "unverified_steps": 4920,
+    "enemy_steps": 197,
+    "unverified_trigger": 81,
+    "known_trap_steps": 37,
+    "known_trap_trigger": 4
+  },
+  "48": {
+    "own_steps": 4386,
+    "unverified_steps": 2158,
+    "enemy_steps": 39,
+    "unverified_trigger": 38,
+    "known_trap_steps": 11,
+    "own_trigger": 2
+  },
+  "49": {
+    "own_steps": 5382,
+    "unverified_steps": 6443,
+    "enemy_steps": 183,
+    "unverified_trigger": 98,
+    "known_trap_steps": 46,
+    "own_trigger": 4
+  },
+  "50": {
+    "own_steps": 8456,
+    "unverified_steps": 7504,
+    "enemy_steps": 218,
+    "unverified_trigger": 126,
+    "known_trap_steps": 57,
+    "own_trigger": 10,
+    "known_trap_trigger": 3
+  },
+  "51": {
+    "own_steps": 650,
+    "unverified_steps": 551,
+    "enemy_steps": 18,
+    "unverified_trigger": 6,
+    "known_trap_steps": 1
+  }
+}

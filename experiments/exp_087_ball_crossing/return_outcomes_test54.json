@@ -1,0 +1,23 @@
+{
+  "54": {
+    "last": 899,
+    "counts": {
+      "hit_paths_observed": 15,
+      "max_carrier_idle": 12,
+      "loaded_trap_deaths": 8,
+      "loaded_repeated_hit_path_deaths": 1
+    },
+    "cases": [
+      {
+        "turn": 68,
+        "prior_hit_observed": 66,
+        "mouse": "d036d0ec-4435-400e-9ee0-601bfa99e3e4",
+        "position": [
+          124,
+          228
+        ],
+        "coins": 2
+      }
+    ]
+  }
+}

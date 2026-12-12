@@ -1,0 +1,194 @@
+{
+  "exp_083_wall_evidence": {
+    "first": 2,
+    "last": 3,
+    "accepted_turns": 2,
+    "move_errors": 0,
+    "recalls": [],
+    "mice": {
+      "moves": 12,
+      "requested": 43,
+      "steps": 36,
+      "walls": 1,
+      "predicted_wall_hits": 0,
+      "collisions": 2
+    },
+    "loaded": {},
+    "nearest_loaded": null,
+    "first_accepted": 2,
+    "p50_ms": 4.97,
+    "p95_ms": 5.18
+  },
+  "exp_084_hit_return": {
+    "first": 4,
+    "last": 146,
+    "accepted_turns": 138,
+    "move_errors": 0,
+    "recalls": [
+      {
+        "turn": 133,
+        "coins": 0
+      }
+    ],
+    "mice": {
+      "moves": 543,
+      "requested": 3341,
+      "steps": 3117,
+      "walls": 105,
+      "predicted_wall_hits": 38,
+      "collisions": 1
+    },
+    "loaded": {
+      "moves": 183,
+      "requested": 1248,
+      "steps": 1117,
+      "walls": 53,
+      "predicted_wall_hits": 21,
+      "collisions": 0
+    },
+    "nearest_loaded": {
+      "turn": 63,
+      "distance": 327.3,
+      "coins": 1,
+      "hp": 100,
+      "position": [
+        137,
+        232
+      ]
+    },
+    "first_accepted": 4,
+    "p50_ms": 4.4,
+    "p95_ms": 7.6
+  },
+  "exp_085_ring_passage": {
+    "first": 147,
+    "last": 312,
+    "accepted_turns": 128,
+    "move_errors": 28,
+    "recalls": [
+      {
+        "turn": 221,
+        "coins": 0
+      },
+      {
+        "turn": 304,
+        "coins": 0
+      }
+    ],
+    "mice": {
+      "moves": 618,
+      "requested": 3546,
+      "steps": 3324,
+      "walls": 70,
+      "predicted_wall_hits": 15,
+      "collisions": 29
+    },
+    "loaded": {
+      "moves": 47,
+      "requested": 261,
+      "steps": 232,
+      "walls": 14,
+      "predicted_wall_hits": 1,
+      "collisions": 0
+    },
+    "nearest_loaded": {
+      "turn": 203,
+      "distance": 290.8,
+      "coins": 1,
+      "hp": 50,
+      "position": [
+        128,
+        344
+      ]
+    },
+    "first_accepted": 147,
+    "p50_ms": 4.58,
+    "p95_ms": 7.74
+  },
+  "exp_086_wounded_bags": {
+    "first": 313,
+    "last": 438,
+    "accepted_turns": 104,
+    "move_errors": 18,
+    "recalls": [
+      {
+        "turn": 436,
+        "coins": 2
+      }
+    ],
+    "mice": {
+      "moves": 390,
+      "requested": 2715,
+      "steps": 2638,
+      "walls": 20,
+      "predicted_wall_hits": 20,
+      "collisions": 8
+    },
+    "loaded": {
+      "moves": 59,
+      "requested": 415,
+      "steps": 407,
+      "walls": 0,
+      "predicted_wall_hits": 0,
+      "collisions": 0
+    },
+    "nearest_loaded": {
+      "turn": 360,
+      "distance": 329.3,
+      "coins": 2,
+      "hp": 50,
+      "position": [
+        140,
+        224
+      ]
+    },
+    "first_accepted": 314,
+    "p50_ms": 5.425,
+    "p95_ms": 9.5
+  },
+  "exp_087_ball_crossing": {
+    "first": 439,
+    "last": 899,
+    "accepted_turns": 436,
+    "move_errors": 6,
+    "recalls": [
+      {
+        "turn": 503,
+        "coins": 0
+      },
+      {
+        "turn": 562,
+        "coins": 0
+      }
+    ],
+    "mice": {
+      "moves": 1606,
+      "requested": 10129,
+      "steps": 9607,
+      "walls": 165,
+      "predicted_wall_hits": 61,
+      "collisions": 39
+    },
+    "loaded": {
+      "moves": 162,
+      "requested": 1042,
+      "steps": 966,
+      "walls": 37,
+      "predicted_wall_hits": 13,
+      "collisions": 1
+    },
+    "nearest_loaded": {
+      "turn": 841,
+      "distance": 108.8,
+      "coins": 1,
+      "hp": 100,
+      "position": [
+        376,
+        308
+      ]
+    },
+    "first_accepted": 442,
+    "p50_ms": 5.55,
+    "p95_ms": 13.31
+  }
+}

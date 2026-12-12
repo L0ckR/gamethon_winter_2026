@@ -1,0 +1,154 @@
+{
+  "setup": {
+    "train": 147,
+    "validation": 40,
+    "test": 40,
+    "plans_per_group": 12,
+    "horizon": 8,
+    "mean_active_mice": 5.0,
+    "mean_max_changed_mice": 4.925170068027211,
+    "groups_with_kill": 60,
+    "groups_with_delivery": 13,
+    "device": "NVIDIA GeForce RTX 4080 SUPER",
+    "simulation_seconds": 99.95821043499927
+  },
+  "prior_test": {
+    "groups": 40,
+    "regret": 15.380408725142479,
+    "best": 2,
+    "kill_reward": 33.0,
+    "delivered_coin_reward": 240.0,
+    "collision_penalty": -6.119999999999999
+  },
+  "cmpo_test": {
+    "groups": 40,
+    "regret": 16.349268627166747,
+    "best": 2,
+    "kill_reward": 30.0,
+    "delivered_coin_reward": 150.0,
+    "collision_penalty": -6.36
+  },
+  "fit_seconds": 1.8993371270007628,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.7244482721601213,
+      "groups": 40,
+      "regret": 9.143234542012214,
+      "best": 6,
+      "kill_reward": 24.0,
+      "delivered_coin_reward": 0.0,
+      "collision_penalty": -2.64
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.962474925177438,
+      "groups": 40,
+      "regret": 9.294055479764939,
+      "best": 6,
+      "kill_reward": 24.0,
+      "delivered_coin_reward": 0.0,
+      "collision_penalty": -2.64
+    },
+    {
+      "epoch": 3,
+      "train_loss": 2.7093211242130826,
+      "groups": 40,
+      "regret": 9.425771634280682,
+      "best": 5,
+      "kill_reward": 24.0,
+      "delivered_coin_reward": 0.0,
+      "collision_penalty": -2.88
+    },
+    {
+      "epoch": 4,
+      "train_loss": 2.6402669974735806,
+      "groups": 40,
+      "regret": 9.589802002906799,
+      "best": 5,
+      "kill_reward": 24.0,
+      "delivered_coin_reward": 0.0,
+      "collision_penalty": -2.88
+    },
+    {
+      "epoch": 5,
+      "train_loss": 2.6302527018955777,
+      "groups": 40,
+      "regret": 9.589802002906799,
+      "best": 5,
+      "kill_reward": 24.0,
+      "delivered_coin_reward": 0.0,
+      "collision_penalty": -2.88
+    },
+    {
+      "epoch": 6,
+      "train_loss": 2.5081632477896556,
+      "groups": 40,
+      "regret": 9.809000265598296,
+      "best": 5,
+      "kill_reward": 24.0,
+      "delivered_coin_reward": 0.0,
+      "collision_penalty": -2.88
+    },
+    {
+      "epoch": 7,
+      "train_loss": 2.4601125376565114,
+      "groups": 40,
+      "regret": 9.782755279541016,
+      "best": 5,
+      "kill_reward": 24.0,
+      "delivered_coin_reward": 0.0,
+      "collision_penalty": -3.0
+    },
+    {
+      "epoch": 8,
+      "train_loss": 2.4254253591809953,
+      "groups": 40,
+      "regret": 8.984548163414,
+      "best": 5,
+      "kill_reward": 27.0,
+      "delivered_coin_reward": 0.0,
+      "collision_penalty": -3.0
+    },
+    {
+      "epoch": 9,
+      "train_loss": 2.4210945538112094,
+      "groups": 40,
+      "regret": 10.508759146928787,
+      "best": 4,
+      "kill_reward": 24.0,
+      "delivered_coin_reward": 0.0,
+      "collision_penalty": -2.8800000000000003
+    },
+    {
+      "epoch": 10,
+      "train_loss": 2.4176056385040283,
+      "groups": 40,
+      "regret": 8.960727828741074,
+      "best": 5,
+      "kill_reward": 27.0,
+      "delivered_coin_reward": 0.0,
+      "collision_penalty": -2.88
+    },
+    {
+      "epoch": 11,
+      "train_loss": 2.4599423749106273,
+      "groups": 40,
+      "regret": 10.501942221820354,
+      "best": 5,
+      "kill_reward": 24.0,
+      "delivered_coin_reward": 0.0,
+      "collision_penalty": -2.88
+    },
+    {
+      "epoch": 12,
+      "train_loss": 2.376518760408674,
+      "groups": 40,
+      "regret": 8.978990282118321,
+      "best": 4,
+      "kill_reward": 27.0,
+      "delivered_coin_reward": 0.0,
+      "collision_penalty": -3.24
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "exp_id": "exp_071_spawn_exit",
+  "version_id": "exp_071_spawn_exit",
+  "archetype": "waypoint_scout",
+  "params": {
+    "boots_first": true,
+    "avoid_ball_impact_turns": 45,
+    "wounded_supply_search": true,
+    "caps_second": true,
+    "caps_lead": true,
+    "cap_frontiers_only": true,
+    "group_explore_turns": 180
+  },
+  "balance": {
+    "base_speed": 8,
+    "base_dash_range": 11,
+    "from_round": "dats-escape-test-49"
+  },
+  "description": "Группы 2–3–2. Иммунитет после выхода и ответ spawn исключают повторный вход в комнату. Состав и след проводников восстанавливаются при смене версии."
+}

@@ -1,0 +1,262 @@
+{
+  "seed": 54204,
+  "wall_hits": 214,
+  "collisions": 5,
+  "attacks": 6,
+  "winning_attacks": 1,
+  "trap_hits": 222,
+  "healthy_turns": 2796,
+  "healthy_stationary": 84,
+  "healthy_steps": 11401,
+  "healthy_step_budget": 14764,
+  "evacuated_mice": 7,
+  "delivered_coins": 42,
+  "picked_coins": 99,
+  "coins_from_bags": 36,
+  "dropped_coins": 47,
+  "recalled_coins": 0,
+  "held_end": 10,
+  "delivery_rate": 0.42424242424242425,
+  "equipment_picked": {
+    "boots": 6,
+    "cap": 10,
+    "belt": 6,
+    "armor": 4
+  },
+  "score": 597,
+  "rank": 6,
+  "won": 0,
+  "kills": 1,
+  "losses": 20,
+  "expeditions": 6,
+  "squad_wipes": 2,
+  "turn_ms_p95": 31.61961199657526,
+  "turn_ms": 15.339165459914106,
+  "standings": [
+    {
+      "team_id": "opp2_center_runner_pure",
+      "score": 1627,
+      "kills": 0,
+      "losses": 3,
+      "steps": 17619,
+      "expeditions": 5,
+      "rank": 1
+    },
+    {
+      "team_id": "opp4_center_runner_pure",
+      "score": 1233,
+      "kills": 0,
+      "losses": 9,
+      "steps": 12463,
+      "expeditions": 5,
+      "rank": 2
+    },
+    {
+      "team_id": "opp0_peek_convoy",
+      "score": 1196,
+      "kills": 0,
+      "losses": 8,
+      "steps": 12717,
+      "expeditions": 5,
+      "rank": 3
+    },
+    {
+      "team_id": "opp1_center_convoy",
+      "score": 1150,
+      "kills": 0,
+      "losses": 9,
+      "steps": 12673,
+      "expeditions": 5,
+      "rank": 4
+    },
+    {
+      "team_id": "opp3_center_runner_pure",
+      "score": 1125,
+      "kills": 0,
+      "losses": 13,
+      "steps": 11759,
+      "expeditions": 6,
+      "rank": 5
+    },
+    {
+      "team_id": "cand_giga_v3",
+      "score": 597,
+      "kills": 1,
+      "losses": 20,
+      "steps": 14620,
+      "expeditions": 6,
+      "rank": 6
+    },
+    {
+      "team_id": "opp23_assassin_pack",
+      "score": 74,
+      "kills": 3,
+      "losses": 11,
+      "steps": 16146,
+      "expeditions": 3,
+      "rank": 7
+    },
+    {
+      "team_id": "opp21_assassin_pack",
+      "score": 5,
+      "kills": 6,
+      "losses": 10,
+      "steps": 9374,
+      "expeditions": 3,
+      "rank": 8
+    },
+    {
+      "team_id": "opp15_centralized_squad",
+      "score": 4,
+      "kills": 8,
+      "losses": 23,
+      "steps": 8607,
+      "expeditions": 5,
+      "rank": 9
+    },
+    {
+      "team_id": "opp10_hydra_pack_pure",
+      "score": 4,
+      "kills": 4,
+      "losses": 0,
+      "steps": 15782,
+      "expeditions": 1,
+      "rank": 10
+    },
+    {
+      "team_id": "opp7_hydra_pack_pure",
+      "score": 2,
+      "kills": 3,
+      "losses": 1,
+      "steps": 1548,
+      "expeditions": 1,
+      "rank": 11
+    },
+    {
+      "team_id": "opp6_hydra_pack_pure",
+      "score": 2,
+      "kills": 3,
+      "losses": 2,
+      "steps": 11340,
+      "expeditions": 1,
+      "rank": 12
+    },
+    {
+      "team_id": "opp8_hydra_pack_pure",
+      "score": 2,
+      "kills": 3,
+      "losses": 3,
+      "steps": 2481,
+      "expeditions": 1,
+      "rank": 13
+    },
+    {
+      "team_id": "opp16_centralized_squad",
+      "score": 2,
+      "kills": 3,
+      "losses": 5,
+      "steps": 4303,
+      "expeditions": 2,
+      "rank": 14
+    },
+    {
+      "team_id": "opp9_hydra_pack_pure",
+      "score": 2,
+      "kills": 2,
+      "losses": 0,
+      "steps": 6017,
+      "expeditions": 1,
+      "rank": 15
+    },
+    {
+      "team_id": "opp11_solo_ring_hunter",
+      "score": 0,
+      "kills": 1,
+      "losses": 8,
+      "steps": 6517,
+      "expeditions": 2,
+      "rank": 16
+    },
+    {
+      "team_id": "opp5_hydra_pack_pure",
+      "score": 0,
+      "kills": 0,
+      "losses": 2,
+      "steps": 11846,
+      "expeditions": 1,
+      "rank": 17
+    },
+    {
+      "team_id": "opp14_solo_ring_hunter",
+      "score": 0,
+      "kills": 0,
+      "losses": 3,
+      "steps": 5709,
+      "expeditions": 1,
+      "rank": 18
+    },
+    {
+      "team_id": "opp12_solo_ring_hunter",
+      "score": 0,
+      "kills": 0,
+      "losses": 3,
+      "steps": 6433,
+      "expeditions": 1,
+      "rank": 19
+    },
+    {
+      "team_id": "opp22_assassin_pack",
+      "score": 0,
+      "kills": 0,
+      "losses": 4,
+      "steps": 6877,
+      "expeditions": 1,
+      "rank": 20
+    },
+    {
+      "team_id": "opp13_solo_ring_hunter",
+      "score": 0,
+      "kills": 0,
+      "losses": 4,
+      "steps": 7182,
+      "expeditions": 1,
+      "rank": 21
+    },
+    {
+      "team_id": "opp20_wave_sync_beam",
+      "score": 0,
+      "kills": 0,
+      "losses": 6,
+      "steps": 5854,
+      "expeditions": 2,
+      "rank": 22
+    },
+    {
+      "team_id": "opp19_wave_sync_beam",
+      "score": 0,
+      "kills": 0,
+      "losses": 9,
+      "steps": 7483,
+      "expeditions": 2,
+      "rank": 23
+    },
+    {
+      "team_id": "opp17_centralized_squad",
+      "score": 0,
+      "kills": 0,
+      "losses": 14,
+      "steps": 5333,
+      "expeditions": 3,
+      "rank": 24
+    },
+    {
+      "team_id": "opp18_wave_sync_beam",
+      "score": 0,
+      "kills": 0,
+      "losses": 19,
+      "steps": 8335,
+      "expeditions": 4,
+      "rank": 25
+    }
+  ]
+}

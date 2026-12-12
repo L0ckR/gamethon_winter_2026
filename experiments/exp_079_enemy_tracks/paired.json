@@ -1,0 +1,176 @@
+{
+  "portal_only": {
+    "totals": {
+      "score": 2623,
+      "picked_coins": 292,
+      "delivered_coins": 186,
+      "evacuated_mice": 55,
+      "losses": 65,
+      "kills": 1,
+      "collisions": 111,
+      "trap_hits": 556
+    },
+    "games": [
+      {
+        "seed": 97901,
+        "rank": 1,
+        "turn_ms_p95": 13.809886993840337,
+        "score": 914,
+        "picked_coins": 96,
+        "delivered_coins": 64,
+        "evacuated_mice": 18,
+        "losses": 16,
+        "kills": 0,
+        "collisions": 19,
+        "trap_hits": 190
+      },
+      {
+        "seed": 97902,
+        "rank": 1,
+        "turn_ms_p95": 15.396493996377103,
+        "score": 789,
+        "picked_coins": 99,
+        "delivered_coins": 56,
+        "evacuated_mice": 18,
+        "losses": 26,
+        "kills": 1,
+        "collisions": 43,
+        "trap_hits": 183
+      },
+      {
+        "seed": 97903,
+        "rank": 1,
+        "turn_ms_p95": 15.766898999572732,
+        "score": 920,
+        "picked_coins": 97,
+        "delivered_coins": 66,
+        "evacuated_mice": 19,
+        "losses": 23,
+        "kills": 0,
+        "collisions": 49,
+        "trap_hits": 183
+      }
+    ],
+    "first_delivery": [
+      95,
+      118,
+      152
+    ]
+  },
+  "enemy_track_floor": {
+    "totals": {
+      "score": 2802,
+      "picked_coins": 292,
+      "delivered_coins": 198,
+      "evacuated_mice": 58,
+      "losses": 65,
+      "kills": 0,
+      "collisions": 124,
+      "trap_hits": 548
+    },
+    "games": [
+      {
+        "seed": 97901,
+        "rank": 1,
+        "turn_ms_p95": 12.88291699893307,
+        "score": 914,
+        "picked_coins": 96,
+        "delivered_coins": 64,
+        "evacuated_mice": 18,
+        "losses": 16,
+        "kills": 0,
+        "collisions": 19,
+        "trap_hits": 190
+      },
+      {
+        "seed": 97902,
+        "rank": 1,
+        "turn_ms_p95": 14.983790999394841,
+        "score": 968,
+        "picked_coins": 99,
+        "delivered_coins": 68,
+        "evacuated_mice": 21,
+        "losses": 26,
+        "kills": 0,
+        "collisions": 56,
+        "trap_hits": 175
+      },
+      {
+        "seed": 97903,
+        "rank": 1,
+        "turn_ms_p95": 14.179869991494343,
+        "score": 920,
+        "picked_coins": 97,
+        "delivered_coins": 66,
+        "evacuated_mice": 19,
+        "losses": 23,
+        "kills": 0,
+        "collisions": 49,
+        "trap_hits": 183
+      }
+    ],
+    "first_delivery": [
+      95,
+      118,
+      152
+    ]
+  },
+  "maze_distance": {
+    "totals": {
+      "score": 1646,
+      "picked_coins": 247,
+      "delivered_coins": 121,
+      "evacuated_mice": 35,
+      "losses": 97,
+      "kills": 1,
+      "collisions": 58,
+      "trap_hits": 556
+    },
+    "games": [
+      {
+        "seed": 97901,
+        "rank": 3,
+        "turn_ms_p95": 11.975636007264256,
+        "score": 612,
+        "picked_coins": 74,
+        "delivered_coins": 44,
+        "evacuated_mice": 14,
+        "losses": 25,
+        "kills": 1,
+        "collisions": 12,
+        "trap_hits": 178
+      },
+      {
+        "seed": 97902,
+        "rank": 3,
+        "turn_ms_p95": 14.195288007613271,
+        "score": 461,
+        "picked_coins": 87,
+        "delivered_coins": 34,
+        "evacuated_mice": 10,
+        "losses": 39,
+        "kills": 0,
+        "collisions": 24,
+        "trap_hits": 188
+      },
+      {
+        "seed": 97903,
+        "rank": 1,
+        "turn_ms_p95": 12.540312003693543,
+        "score": 573,
+        "picked_coins": 86,
+        "delivered_coins": 43,
+        "evacuated_mice": 11,
+        "losses": 33,
+        "kills": 0,
+        "collisions": 22,
+        "trap_hits": 190
+      }
+    ],
+    "first_delivery": [
+      143,
+      147,
+      110
+    ]
+  }
+}

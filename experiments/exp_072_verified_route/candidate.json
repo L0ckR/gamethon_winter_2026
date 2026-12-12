@@ -1,0 +1,20 @@
+{
+  "exp_id": "exp_072_verified_route",
+  "version_id": "exp_072_verified_route",
+  "archetype": "verified_route",
+  "params": {
+    "boots_first": true,
+    "avoid_ball_impact_turns": 45,
+    "wounded_supply_search": true,
+    "caps_second": true,
+    "caps_lead": true,
+    "cap_frontiers_only": true,
+    "group_explore_turns": 180
+  },
+  "balance": {
+    "base_speed": 8,
+    "base_dash_range": 11,
+    "from_round": "dats-escape-test-49"
+  },
+  "description": "Сравнение маршрутов к следующей точке по фактическим следам союзников и противников."
+}

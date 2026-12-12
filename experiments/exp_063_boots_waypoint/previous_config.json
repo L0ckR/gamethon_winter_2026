@@ -1,0 +1,7 @@
+{
+  "exp_id": "exp_060_waypoint_scout",
+  "version_id": "exp_060_waypoint_scout",
+  "archetype": "waypoint_scout",
+  "params": {},
+  "description": "Сохраняет выбранный маршрут до промежуточной цели при повторении позиций. Сбрасывает маршрут при появлении опасности или стены."
+}

@@ -1,0 +1,70 @@
+{
+  "metrics": {
+    "deaths_observed_wave": 31,
+    "deaths_first_10": 2,
+    "deaths_within_5_of_spawn": 0,
+    "checked_turns": 653,
+    "live_death_cell": 23,
+    "live_hatch": 3
+  },
+  "examples": [
+    [
+      277,
+      [
+        "death_cell"
+      ],
+      "6a480cdd-86fb-41f8-a20a-ab3309fffe1f"
+    ],
+    [
+      279,
+      [
+        "death_cell"
+      ],
+      "4028c23a-9a28-42ed-857c-bf30c657783b"
+    ],
+    [
+      312,
+      [
+        "death_cell"
+      ],
+      "81b77b22-69b6-4964-898c-2b01c85db7d9"
+    ],
+    [
+      313,
+      [
+        "death_cell"
+      ],
+      "81b77b22-69b6-4964-898c-2b01c85db7d9"
+    ],
+    [
+      315,
+      [
+        "death_cell",
+        "hatch"
+      ],
+      "81b77b22-69b6-4964-898c-2b01c85db7d9"
+    ],
+    [
+      328,
+      [
+        "death_cell",
+        "hatch"
+      ],
+      "4028c23a-9a28-42ed-857c-bf30c657783b"
+    ],
+    [
+      382,
+      [
+        "death_cell"
+      ],
+      "8321ff9a-034b-462b-b08f-6930497976be"
+    ],
+    [
+      383,
+      [
+        "death_cell"
+      ],
+      "6a480cdd-86fb-41f8-a20a-ab3309fffe1f"
+    ]
+  ]
+}

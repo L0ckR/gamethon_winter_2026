@@ -1,0 +1,136 @@
+{
+  "leaderboard": {
+    "ok": true,
+    "realm": "dats-escape-test-24",
+    "startedAt": "2026-12-12T00:37:35Z",
+    "num_players": 240,
+    "top5": [
+      {
+        "rank": 1,
+        "website_rank": 1,
+        "player": "Bilig",
+        "points": 27,
+        "tourney_score": 0,
+        "counters": {
+          "distanceTraveled": 2723,
+          "deaths": 8,
+          "ballDeaths": 0,
+          "miceEvacuated": 0,
+          "kills": 29,
+          "bestRingLaps": 0,
+          "points": 27,
+          "trapHits": 0,
+          "deadlyBalls": 0,
+          "coinsEvacuated": 0
+        }
+      },
+      {
+        "rank": 2,
+        "website_rank": 2,
+        "player": "RapiraCloud",
+        "points": 26,
+        "tourney_score": 0,
+        "counters": {
+          "bestRingLaps": 0,
+          "coinsEvacuated": 0,
+          "deaths": 10,
+          "deadlyBalls": 0,
+          "miceEvacuated": 0,
+          "distanceTraveled": 2948,
+          "kills": 28,
+          "points": 26,
+          "trapHits": 0,
+          "ballDeaths": 0
+        }
+      },
+      {
+        "rank": 3,
+        "website_rank": 3,
+        "player": "Крутышки",
+        "points": 25,
+        "tourney_score": 0,
+        "counters": {
+          "points": 25,
+          "bestRingLaps": 0,
+          "miceEvacuated": 0,
+          "distanceTraveled": 2893,
+          "kills": 28,
+          "trapHits": 0,
+          "deadlyBalls": 0,
+          "coinsEvacuated": 0,
+          "deaths": 12,
+          "ballDeaths": 0
+        }
+      },
+      {
+        "rank": 4,
+        "website_rank": 4,
+        "player": "Code.ak",
+        "points": 25,
+        "tourney_score": 0,
+        "counters": {
+          "trapHits": 0,
+          "miceEvacuated": 0,
+          "coinsEvacuated": 0,
+          "distanceTraveled": 3152,
+          "bestRingLaps": 0,
+          "points": 25,
+          "ballDeaths": 0,
+          "deaths": 12,
+          "deadlyBalls": 0,
+          "kills": 28
+        }
+      },
+      {
+        "rank": 5,
+        "website_rank": 5,
+        "player": "Ёжики",
+        "points": 25,
+        "tourney_score": 0,
+        "counters": {
+          "miceEvacuated": 0,
+          "distanceTraveled": 3193,
+          "points": 25,
+          "deadlyBalls": 0,
+          "deaths": 9,
+          "trapHits": 0,
+          "ballDeaths": 0,
+          "kills": 27,
+          "coinsEvacuated": 0,
+          "bestRingLaps": 0
+        }
+      }
+    ],
+    "our_result": {
+      "rank": 145,
+      "website_rank": 140,
+      "player": "Муравьиная ферма",
+      "points": 0,
+      "tourney_score": 0,
+      "counters": {
+        "distanceTraveled": 2682,
+        "trapHits": 34,
+        "miceEvacuated": 0,
+        "ballDeaths": 1,
+        "bestRingLaps": 0,
+        "deadlyBalls": 1,
+        "coinsEvacuated": 0,
+        "kills": 1,
+        "deaths": 6,
+        "points": 0
+      },
+      "score": 0,
+      "kills": 1,
+      "losses": 6,
+      "mice_evacuated": 0,
+      "coins_evacuated": 0
+    },
+    "fetched_at": "2026-12-12T00:43:14.276208+00:00",
+    "final": false
+  },
+  "model": "exp_054_pack_u280",
+  "last_turn": 256,
+  "ppo_update": 317,
+  "gpu_percent_snapshot": 10,
+  "gpu_mib": 9969
+}

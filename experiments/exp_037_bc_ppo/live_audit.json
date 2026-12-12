@@ -1,0 +1,1151 @@
+{
+  "dats-escape-test-4_exp_020_hydra_v3_20261211_200733.jsonl": {
+    "counts": {
+      "adjacent_turns": 147,
+      "mouse_turns": 545,
+      "engaged_mouse_turns": 220,
+      "dash_ordered": 63,
+      "dash_completed": 53,
+      "disappeared_with_visible_enemy_in_range": 2,
+      "disappeared_with_cargo": 1,
+      "trap": 1,
+      "disappeared": 3,
+      "disappeared_after_dash_order": 0,
+      "reported_dead": 2
+    },
+    "squad_loss_turns": []
+  },
+  "dats-escape-test-4_exp_024_bc_solo_20261211_201117.jsonl": {
+    "counts": {
+      "adjacent_turns": 82,
+      "mouse_turns": 241,
+      "engaged_mouse_turns": 36,
+      "dash_ordered": 3,
+      "dash_completed": 2,
+      "disappeared_with_visible_enemy_in_range": 11,
+      "disappeared_with_cargo": 1,
+      "unknown": 12,
+      "disappeared": 12,
+      "disappeared_after_dash_order": 0,
+      "squad_empty_after_turn": 3,
+      "turns_with_multiple_disappearances": 2
+    },
+    "squad_loss_turns": [
+      {
+        "turn": 157,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 157,
+            "mouse": "8e43a098-f88a-4f3b-861e-63f4f336ba1b",
+            "hp": 30,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": true,
+            "nearby_enemies": 1
+          }
+        ]
+      },
+      {
+        "turn": 182,
+        "before": 5,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 182,
+            "mouse": "03b99a82-8834-4d43-b1ed-14dcb853db3b",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 1
+          },
+          {
+            "turn": 182,
+            "mouse": "2e5458c7-5568-4814-a377-b59651d937e6",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 1
+          },
+          {
+            "turn": 182,
+            "mouse": "8e43a098-f88a-4f3b-861e-63f4f336ba1b",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 1
+          },
+          {
+            "turn": 182,
+            "mouse": "97031693-14c0-4bec-9581-5decbb11930b",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 1
+          },
+          {
+            "turn": 182,
+            "mouse": "ec1700b6-eccf-49a2-a25f-f604aa6205bb",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 1
+          }
+        ]
+      },
+      {
+        "turn": 207,
+        "before": 5,
+        "after": 3,
+        "losses": [
+          {
+            "turn": 207,
+            "mouse": "03b99a82-8834-4d43-b1ed-14dcb853db3b",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 1
+          },
+          {
+            "turn": 207,
+            "mouse": "ec1700b6-eccf-49a2-a25f-f604aa6205bb",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 1
+          }
+        ]
+      },
+      {
+        "turn": 227,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 227,
+            "mouse": "2e5458c7-5568-4814-a377-b59651d937e6",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          }
+        ]
+      }
+    ]
+  },
+  "dats-escape-test-4_exp_025_ppo_mobile_solo_20261211_201321.jsonl": {
+    "counts": {
+      "adjacent_turns": 302,
+      "mouse_turns": 855,
+      "engaged_mouse_turns": 244,
+      "dash_ordered": 33,
+      "dash_completed": 25,
+      "turns_with_multiple_disappearances": 1,
+      "disappeared_with_visible_enemy_in_range": 8,
+      "disappeared_with_cargo": 2,
+      "unknown": 5,
+      "disappeared": 14,
+      "disappeared_after_dash_order": 0,
+      "squad_empty_after_turn": 2,
+      "reported_dead": 6,
+      "trap": 3
+    },
+    "squad_loss_turns": [
+      {
+        "turn": 252,
+        "before": 5,
+        "after": 1,
+        "losses": [
+          {
+            "turn": 252,
+            "mouse": "03b99a82-8834-4d43-b1ed-14dcb853db3b",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          },
+          {
+            "turn": 252,
+            "mouse": "2e5458c7-5568-4814-a377-b59651d937e6",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 1
+          },
+          {
+            "turn": 252,
+            "mouse": "8e43a098-f88a-4f3b-861e-63f4f336ba1b",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 1
+          },
+          {
+            "turn": 252,
+            "mouse": "ec1700b6-eccf-49a2-a25f-f604aa6205bb",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 1
+          }
+        ]
+      },
+      {
+        "turn": 254,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 254,
+            "mouse": "97031693-14c0-4bec-9581-5decbb11930b",
+            "hp": 30,
+            "action": "move",
+            "reason": "dead",
+            "outcome": "reported_dead",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          }
+        ]
+      },
+      {
+        "turn": 444,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 444,
+            "mouse": "97031693-14c0-4bec-9581-5decbb11930b",
+            "hp": 20,
+            "action": "move",
+            "reason": "spawn",
+            "outcome": "reported_dead",
+            "dash_ordered": false,
+            "had_cargo": true,
+            "nearby_enemies": 2
+          }
+        ]
+      }
+    ]
+  },
+  "dats-escape-test-4_exp_028_genetic_moves_20261211_202056.jsonl": {
+    "counts": {
+      "adjacent_turns": 101,
+      "mouse_turns": 266,
+      "engaged_mouse_turns": 81,
+      "dash_ordered": 11,
+      "dash_completed": 11,
+      "squad_empty_after_turn": 1,
+      "disappeared_with_visible_enemy_in_range": 4,
+      "disappeared_with_cargo": 0,
+      "reported_dead": 4,
+      "disappeared": 4,
+      "disappeared_after_dash_order": 0
+    },
+    "squad_loss_turns": [
+      {
+        "turn": 557,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 557,
+            "mouse": "97031693-14c0-4bec-9581-5decbb11930b",
+            "hp": 10,
+            "action": "move",
+            "reason": "dead",
+            "outcome": "reported_dead",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 2
+          }
+        ]
+      }
+    ]
+  },
+  "dats-escape-test-5_exp_030_solo_ring_20261211_204517.jsonl": {
+    "counts": {
+      "adjacent_turns": 287,
+      "mouse_turns": 860,
+      "engaged_mouse_turns": 494,
+      "dash_ordered": 83,
+      "dash_completed": 62,
+      "disappeared_with_visible_enemy_in_range": 10,
+      "disappeared_with_cargo": 5,
+      "reported_dead": 11,
+      "disappeared": 15,
+      "disappeared_after_dash_order": 0,
+      "trap": 2,
+      "squad_empty_after_turn": 3,
+      "unknown": 2
+    },
+    "squad_loss_turns": [
+      {
+        "turn": 620,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 620,
+            "mouse": "0892f7cf-2eb3-4158-adfd-51fa7f18c636",
+            "hp": 50,
+            "action": "move",
+            "reason": "dead",
+            "outcome": "reported_dead",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 3
+          }
+        ]
+      },
+      {
+        "turn": 748,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 748,
+            "mouse": "0892f7cf-2eb3-4158-adfd-51fa7f18c636",
+            "hp": 30,
+            "action": "move",
+            "reason": "dead",
+            "outcome": "reported_dead",
+            "dash_ordered": false,
+            "had_cargo": true,
+            "nearby_enemies": 0
+          }
+        ]
+      },
+      {
+        "turn": 827,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 827,
+            "mouse": "0892f7cf-2eb3-4158-adfd-51fa7f18c636",
+            "hp": 30,
+            "action": "move",
+            "reason": "dead",
+            "outcome": "reported_dead",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          }
+        ]
+      }
+    ]
+  },
+  "dats-escape-test-6_exp_028_genetic_moves_20261211_205234.jsonl": {
+    "counts": {
+      "adjacent_turns": 354,
+      "mouse_turns": 1158,
+      "engaged_mouse_turns": 349,
+      "dash_ordered": 60,
+      "dash_completed": 47,
+      "turns_with_multiple_disappearances": 1,
+      "disappeared_with_visible_enemy_in_range": 7,
+      "disappeared_with_cargo": 2,
+      "reported_dead": 9,
+      "disappeared": 13,
+      "disappeared_after_dash_order": 0,
+      "squad_empty_after_turn": 2,
+      "trap": 4
+    },
+    "squad_loss_turns": [
+      {
+        "turn": 10,
+        "before": 5,
+        "after": 3,
+        "losses": [
+          {
+            "turn": 10,
+            "mouse": "ab19f5c7-1b6c-4614-8969-6f01ac81807d",
+            "hp": 50,
+            "action": "move",
+            "reason": "dead",
+            "outcome": "reported_dead",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 3
+          },
+          {
+            "turn": 10,
+            "mouse": "b72340df-6cbf-451d-aacf-8b36a435d3a6",
+            "hp": 50,
+            "action": "move",
+            "reason": "dead",
+            "outcome": "reported_dead",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          }
+        ]
+      },
+      {
+        "turn": 67,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 67,
+            "mouse": "2af1cfc9-a38f-47ab-b3d0-7ed215d5118d",
+            "hp": 50,
+            "action": "move",
+            "reason": "dead",
+            "outcome": "reported_dead",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          }
+        ]
+      },
+      {
+        "turn": 244,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 244,
+            "mouse": "ab19f5c7-1b6c-4614-8969-6f01ac81807d",
+            "hp": 70,
+            "action": "move",
+            "reason": "trap",
+            "outcome": "trap",
+            "dash_ordered": false,
+            "had_cargo": true,
+            "nearby_enemies": 0
+          }
+        ]
+      }
+    ]
+  },
+  "dats-escape-test-6_exp_033_ppo_delivery_control_20261211_210126.jsonl": {
+    "counts": {
+      "adjacent_turns": 538,
+      "mouse_turns": 1186,
+      "engaged_mouse_turns": 250,
+      "dash_ordered": 30,
+      "dash_completed": 26,
+      "squad_empty_after_turn": 3,
+      "disappeared_with_visible_enemy_in_range": 6,
+      "disappeared_with_cargo": 7,
+      "trap": 11,
+      "disappeared": 15,
+      "disappeared_after_dash_order": 1,
+      "turns_with_multiple_disappearances": 1,
+      "unknown": 4
+    },
+    "squad_loss_turns": [
+      {
+        "turn": 419,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 419,
+            "mouse": "ab19f5c7-1b6c-4614-8969-6f01ac81807d",
+            "hp": 50,
+            "action": "move",
+            "reason": "trap",
+            "outcome": "trap",
+            "dash_ordered": false,
+            "had_cargo": true,
+            "nearby_enemies": 0
+          }
+        ]
+      },
+      {
+        "turn": 553,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 553,
+            "mouse": "ab19f5c7-1b6c-4614-8969-6f01ac81807d",
+            "hp": 50,
+            "action": "move",
+            "reason": "trap",
+            "outcome": "trap",
+            "dash_ordered": false,
+            "had_cargo": true,
+            "nearby_enemies": 0
+          }
+        ]
+      },
+      {
+        "turn": 578,
+        "before": 5,
+        "after": 1,
+        "losses": [
+          {
+            "turn": 578,
+            "mouse": "2af1cfc9-a38f-47ab-b3d0-7ed215d5118d",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 2
+          },
+          {
+            "turn": 578,
+            "mouse": "ab19f5c7-1b6c-4614-8969-6f01ac81807d",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 2
+          },
+          {
+            "turn": 578,
+            "mouse": "b72340df-6cbf-451d-aacf-8b36a435d3a6",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 2
+          },
+          {
+            "turn": 578,
+            "mouse": "e4d29d75-d112-4a7e-9e72-fa2829c214ca",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 2
+          }
+        ]
+      },
+      {
+        "turn": 582,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 582,
+            "mouse": "3ce9baed-64c6-4233-89e6-4b5d757289ec",
+            "hp": 50,
+            "action": "move",
+            "reason": "trap",
+            "outcome": "trap",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          }
+        ]
+      }
+    ]
+  },
+  "dats-escape-test-7_exp_028_genetic_moves_20261211_211503.jsonl": {
+    "counts": {
+      "adjacent_turns": 450,
+      "mouse_turns": 1435,
+      "engaged_mouse_turns": 399,
+      "dash_ordered": 57,
+      "dash_completed": 47,
+      "disappeared_with_visible_enemy_in_range": 12,
+      "disappeared_with_cargo": 1,
+      "reported_dead": 17,
+      "disappeared": 30,
+      "disappeared_after_dash_order": 0,
+      "squad_empty_after_turn": 6,
+      "trap": 9,
+      "turns_with_multiple_disappearances": 2,
+      "unknown": 4
+    },
+    "squad_loss_turns": [
+      {
+        "turn": 99,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 99,
+            "mouse": "e66ff0cb-a24c-490a-9ecf-952aa68e680e",
+            "hp": 20,
+            "action": "move",
+            "reason": "wall",
+            "outcome": "reported_dead",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          }
+        ]
+      },
+      {
+        "turn": 168,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 168,
+            "mouse": "e66ff0cb-a24c-490a-9ecf-952aa68e680e",
+            "hp": 25,
+            "action": "move",
+            "reason": "trap",
+            "outcome": "trap",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          }
+        ]
+      },
+      {
+        "turn": 214,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 214,
+            "mouse": "aaa15e48-f48c-4d02-b2ea-59a050316906",
+            "hp": 50,
+            "action": "move",
+            "reason": "spawn",
+            "outcome": "reported_dead",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 1
+          }
+        ]
+      },
+      {
+        "turn": 239,
+        "before": 5,
+        "after": 1,
+        "losses": [
+          {
+            "turn": 239,
+            "mouse": "251ebe38-d612-499b-9620-14798af7b5ad",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          },
+          {
+            "turn": 239,
+            "mouse": "a50d2e0e-6fda-42f2-a70b-ff81bb32ba23",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          },
+          {
+            "turn": 239,
+            "mouse": "aaa15e48-f48c-4d02-b2ea-59a050316906",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          },
+          {
+            "turn": 239,
+            "mouse": "e66ff0cb-a24c-490a-9ecf-952aa68e680e",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          }
+        ]
+      },
+      {
+        "turn": 289,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 289,
+            "mouse": "a969b7a4-b77d-41e3-8e1a-446627572b38",
+            "hp": 50,
+            "action": "move",
+            "reason": "trap",
+            "outcome": "trap",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          }
+        ]
+      },
+      {
+        "turn": 389,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 389,
+            "mouse": "aaa15e48-f48c-4d02-b2ea-59a050316906",
+            "hp": 40,
+            "action": "move",
+            "reason": "spawn",
+            "outcome": "reported_dead",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 1
+          }
+        ]
+      },
+      {
+        "turn": 428,
+        "before": 4,
+        "after": 2,
+        "losses": [
+          {
+            "turn": 428,
+            "mouse": "a50d2e0e-6fda-42f2-a70b-ff81bb32ba23",
+            "hp": 25,
+            "action": "move",
+            "reason": "trap",
+            "outcome": "trap",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          },
+          {
+            "turn": 428,
+            "mouse": "aaa15e48-f48c-4d02-b2ea-59a050316906",
+            "hp": 50,
+            "action": "move",
+            "reason": "trap",
+            "outcome": "trap",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          }
+        ]
+      },
+      {
+        "turn": 448,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 448,
+            "mouse": "a969b7a4-b77d-41e3-8e1a-446627572b38",
+            "hp": 20,
+            "action": "move",
+            "reason": "dead",
+            "outcome": "reported_dead",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          }
+        ]
+      }
+    ]
+  },
+  "dats-escape-test-7_exp_034_bc_live_loot_20261211_213641.jsonl": {
+    "counts": {
+      "adjacent_turns": 30,
+      "mouse_turns": 120,
+      "engaged_mouse_turns": 4,
+      "dash_ordered": 2,
+      "dash_completed": 2,
+      "squad_empty_after_turn": 1,
+      "turns_with_multiple_disappearances": 1,
+      "disappeared_with_visible_enemy_in_range": 0,
+      "disappeared_with_cargo": 0,
+      "unknown": 5,
+      "disappeared": 5,
+      "disappeared_after_dash_order": 0
+    },
+    "squad_loss_turns": [
+      {
+        "turn": 889,
+        "before": 5,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 889,
+            "mouse": "251ebe38-d612-499b-9620-14798af7b5ad",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          },
+          {
+            "turn": 889,
+            "mouse": "a50d2e0e-6fda-42f2-a70b-ff81bb32ba23",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          },
+          {
+            "turn": 889,
+            "mouse": "a969b7a4-b77d-41e3-8e1a-446627572b38",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          },
+          {
+            "turn": 889,
+            "mouse": "aaa15e48-f48c-4d02-b2ea-59a050316906",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          },
+          {
+            "turn": 889,
+            "mouse": "e66ff0cb-a24c-490a-9ecf-952aa68e680e",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          }
+        ]
+      }
+    ]
+  },
+  "dats-escape-test-7_exp_035_bc_combat_20261211_212619.jsonl": {
+    "counts": {
+      "adjacent_turns": 414,
+      "mouse_turns": 1185,
+      "engaged_mouse_turns": 412,
+      "dash_ordered": 69,
+      "dash_completed": 51,
+      "turns_with_multiple_disappearances": 3,
+      "disappeared_with_visible_enemy_in_range": 18,
+      "disappeared_with_cargo": 0,
+      "unknown": 10,
+      "disappeared": 35,
+      "disappeared_after_dash_order": 0,
+      "squad_empty_after_turn": 7,
+      "reported_dead": 22,
+      "trap": 3
+    },
+    "squad_loss_turns": [
+      {
+        "turn": 473,
+        "before": 5,
+        "after": 1,
+        "losses": [
+          {
+            "turn": 473,
+            "mouse": "251ebe38-d612-499b-9620-14798af7b5ad",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          },
+          {
+            "turn": 473,
+            "mouse": "a969b7a4-b77d-41e3-8e1a-446627572b38",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          },
+          {
+            "turn": 473,
+            "mouse": "aaa15e48-f48c-4d02-b2ea-59a050316906",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          },
+          {
+            "turn": 473,
+            "mouse": "e66ff0cb-a24c-490a-9ecf-952aa68e680e",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          }
+        ]
+      },
+      {
+        "turn": 504,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 504,
+            "mouse": "a50d2e0e-6fda-42f2-a70b-ff81bb32ba23",
+            "hp": 20,
+            "action": "move",
+            "reason": "dead",
+            "outcome": "reported_dead",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 1
+          }
+        ]
+      },
+      {
+        "turn": 529,
+        "before": 5,
+        "after": 1,
+        "losses": [
+          {
+            "turn": 529,
+            "mouse": "251ebe38-d612-499b-9620-14798af7b5ad",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          },
+          {
+            "turn": 529,
+            "mouse": "a50d2e0e-6fda-42f2-a70b-ff81bb32ba23",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          },
+          {
+            "turn": 529,
+            "mouse": "aaa15e48-f48c-4d02-b2ea-59a050316906",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          },
+          {
+            "turn": 529,
+            "mouse": "e66ff0cb-a24c-490a-9ecf-952aa68e680e",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          }
+        ]
+      },
+      {
+        "turn": 589,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 589,
+            "mouse": "a969b7a4-b77d-41e3-8e1a-446627572b38",
+            "hp": 50,
+            "action": "move",
+            "reason": "trap",
+            "outcome": "trap",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          }
+        ]
+      },
+      {
+        "turn": 632,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 632,
+            "mouse": "251ebe38-d612-499b-9620-14798af7b5ad",
+            "hp": 20,
+            "action": "move",
+            "reason": "dead",
+            "outcome": "reported_dead",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          }
+        ]
+      },
+      {
+        "turn": 657,
+        "before": 5,
+        "after": 3,
+        "losses": [
+          {
+            "turn": 657,
+            "mouse": "251ebe38-d612-499b-9620-14798af7b5ad",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          },
+          {
+            "turn": 657,
+            "mouse": "a969b7a4-b77d-41e3-8e1a-446627572b38",
+            "hp": 10,
+            "action": null,
+            "reason": "",
+            "outcome": "unknown",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          }
+        ]
+      },
+      {
+        "turn": 696,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 696,
+            "mouse": "aaa15e48-f48c-4d02-b2ea-59a050316906",
+            "hp": 50,
+            "action": "move",
+            "reason": "trap",
+            "outcome": "trap",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 0
+          }
+        ]
+      },
+      {
+        "turn": 748,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 748,
+            "mouse": "a969b7a4-b77d-41e3-8e1a-446627572b38",
+            "hp": 50,
+            "action": "move",
+            "reason": "dead",
+            "outcome": "reported_dead",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 1
+          }
+        ]
+      },
+      {
+        "turn": 819,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 819,
+            "mouse": "aaa15e48-f48c-4d02-b2ea-59a050316906",
+            "hp": 10,
+            "action": "move",
+            "reason": "dead",
+            "outcome": "reported_dead",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 1
+          }
+        ]
+      },
+      {
+        "turn": 864,
+        "before": 1,
+        "after": 0,
+        "losses": [
+          {
+            "turn": 864,
+            "mouse": "e66ff0cb-a24c-490a-9ecf-952aa68e680e",
+            "hp": 50,
+            "action": "move",
+            "reason": "wall",
+            "outcome": "reported_dead",
+            "dash_ordered": false,
+            "had_cargo": false,
+            "nearby_enemies": 1
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "realm": "dats-escape-test-51",
+  "version": "exp_073_center_route",
+  "first_accepted": 399,
+  "move_http": 200,
+  "move_response": {
+    "code": 0,
+    "errors": []
+  },
+  "mice": 7,
+  "log": "experiments/live_logs/dats-escape-test-51_exp_073_center_route_20261212_135500.jsonl"
+}

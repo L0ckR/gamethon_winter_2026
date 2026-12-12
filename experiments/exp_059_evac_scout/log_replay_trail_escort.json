@@ -1,0 +1,41 @@
+[
+  {
+    "log": "dats-escape-test-45_exp_057_red_city_20261212_113005.jsonl",
+    "frames": 225,
+    "counters": {
+      "invalid_moves": 0,
+      "moves": 830,
+      "observed_wall_routes": 89,
+      "observed_wall_first_step": 0,
+      "duplicate_ends": 1
+    },
+    "p95_ms": 86.91,
+    "p99_ms": 109.87
+  },
+  {
+    "log": "dats-escape-test-46_exp_058_apex_red_city_20261212_120106.jsonl",
+    "frames": 225,
+    "counters": {
+      "invalid_moves": 0,
+      "moves": 966,
+      "observed_wall_routes": 66,
+      "observed_wall_first_step": 0,
+      "duplicate_ends": 1
+    },
+    "p95_ms": 87.53,
+    "p99_ms": 106.45
+  },
+  {
+    "log": "dats-escape-test-47_exp_058_apex_red_city_20261212_121553.jsonl",
+    "frames": 225,
+    "counters": {
+      "invalid_moves": 0,
+      "moves": 638,
+      "observed_wall_routes": 107,
+      "observed_wall_first_step": 0,
+      "duplicate_ends": 3
+    },
+    "p95_ms": 60.03,
+    "p99_ms": 79.13
+  }
+]

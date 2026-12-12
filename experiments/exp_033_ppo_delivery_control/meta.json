@@ -1,0 +1,9 @@
+{
+  "exp_id": "exp_033_ppo_delivery_control",
+  "archetype": "ppo_mobile_solo",
+  "params": {
+    "ckpt": "/home/ivan/projects/gt/experiments/exp_032_event_reward/route.pt"
+  },
+  "parent_id": "exp_031_ppo_route_reward",
+  "source": "experiments/exp_032_event_reward/long_route.json"
+}

@@ -1,0 +1,873 @@
+[
+  {
+    "seed": 420004,
+    "turn": 7,
+    "profitable_attack_survives_by_depth": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "independent_pre_guard_profitable": false,
+    "raw_search_index": 5,
+    "guard_changed": false,
+    "old_bc": -2.1770145893096924,
+    "best": 3.2058730125427246,
+    "choices": {
+      "043": {
+        "index": 5,
+        "attack": false,
+        "utility": -2.1770145893096924
+      },
+      "044": {
+        "index": 5,
+        "attack": false,
+        "utility": -2.1770145893096924,
+        "p": [
+          0.36293351650238037,
+          0.020838020369410515,
+          0.03441467508673668
+        ]
+      },
+      "heads_only": {
+        "index": 5,
+        "attack": false,
+        "utility": -2.1770145893096924,
+        "p": [
+          0.36293351650238037,
+          0.020838020369410515,
+          0.03441467508673668
+        ]
+      },
+      "responses_only": {
+        "index": 5,
+        "attack": false,
+        "utility": -2.1770145893096924,
+        "p": [
+          0.36293351650238037,
+          0.020838020369410515,
+          0.03441467508673668
+        ]
+      },
+      "historical043": {
+        "index": 5,
+        "attack": false,
+        "utility": -2.1770145893096924
+      },
+      "historical044": {
+        "index": 5,
+        "attack": false,
+        "utility": -2.1770145893096924,
+        "p": [
+          0.36293351650238037,
+          0.020838020369410515,
+          0.03441467508673668
+        ]
+      }
+    }
+  },
+  {
+    "seed": 420004,
+    "turn": 10,
+    "profitable_attack_survives_by_depth": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "independent_pre_guard_profitable": true,
+    "raw_search_index": 1,
+    "guard_changed": false,
+    "old_bc": -1.1931737661361694,
+    "best": 13.599554061889648,
+    "choices": {
+      "043": {
+        "index": 1,
+        "attack": true,
+        "utility": 13.599554061889648
+      },
+      "044": {
+        "index": 1,
+        "attack": true,
+        "utility": 13.599554061889648,
+        "p": [
+          0.14097125828266144,
+          0.0019099542405456305,
+          0.2429879754781723
+        ]
+      },
+      "heads_only": {
+        "index": 1,
+        "attack": true,
+        "utility": 13.599554061889648,
+        "p": [
+          0.14097125828266144,
+          0.0019099542405456305,
+          0.2429879754781723
+        ]
+      },
+      "responses_only": {
+        "index": 1,
+        "attack": true,
+        "utility": 13.599554061889648,
+        "p": [
+          0.14097125828266144,
+          0.0019099542405456305,
+          0.2429879754781723
+        ]
+      },
+      "historical043": {
+        "index": 1,
+        "attack": true,
+        "utility": 13.599554061889648
+      },
+      "historical044": {
+        "index": 1,
+        "attack": true,
+        "utility": 13.599554061889648,
+        "p": [
+          0.14097125828266144,
+          0.0019099542405456305,
+          0.2429879754781723
+        ]
+      }
+    }
+  },
+  {
+    "seed": 420008,
+    "turn": 14,
+    "profitable_attack_survives_by_depth": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "independent_pre_guard_profitable": false,
+    "raw_search_index": 1,
+    "guard_changed": false,
+    "old_bc": 4.008594036102295,
+    "best": 10.495882034301758,
+    "choices": {
+      "043": {
+        "index": 1,
+        "attack": false,
+        "utility": 4.008594036102295
+      },
+      "044": {
+        "index": 1,
+        "attack": false,
+        "utility": 4.008594036102295,
+        "p": [
+          0.24490873515605927,
+          0.012805881910026073,
+          0.11872433871030807
+        ]
+      },
+      "heads_only": {
+        "index": 1,
+        "attack": false,
+        "utility": 4.008594036102295,
+        "p": [
+          0.24490873515605927,
+          0.012805881910026073,
+          0.11872433871030807
+        ]
+      },
+      "responses_only": {
+        "index": 1,
+        "attack": false,
+        "utility": 4.008594036102295,
+        "p": [
+          0.24490873515605927,
+          0.012805881910026073,
+          0.11872433871030807
+        ]
+      },
+      "historical043": {
+        "index": 1,
+        "attack": false,
+        "utility": 4.008594036102295
+      },
+      "historical044": {
+        "index": 1,
+        "attack": false,
+        "utility": 4.008594036102295,
+        "p": [
+          0.24490873515605927,
+          0.012805881910026073,
+          0.11872433871030807
+        ]
+      }
+    }
+  },
+  {
+    "seed": 420009,
+    "turn": 6,
+    "profitable_attack_survives_by_depth": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "independent_pre_guard_profitable": false,
+    "raw_search_index": 0,
+    "guard_changed": false,
+    "old_bc": 16.009902954101562,
+    "best": 25.866605758666992,
+    "choices": {
+      "043": {
+        "index": 0,
+        "attack": false,
+        "utility": 16.009902954101562
+      },
+      "044": {
+        "index": 0,
+        "attack": false,
+        "utility": 16.009902954101562,
+        "p": [
+          0.5948623418807983,
+          0.0013265147572383285,
+          0.028364770114421844
+        ]
+      },
+      "heads_only": {
+        "index": 0,
+        "attack": false,
+        "utility": 16.009902954101562,
+        "p": [
+          0.5948623418807983,
+          0.0013265147572383285,
+          0.028364770114421844
+        ]
+      },
+      "responses_only": {
+        "index": 0,
+        "attack": false,
+        "utility": 16.009902954101562,
+        "p": [
+          0.5948623418807983,
+          0.0013265147572383285,
+          0.028364770114421844
+        ]
+      },
+      "historical043": {
+        "index": 0,
+        "attack": false,
+        "utility": 16.009902954101562
+      },
+      "historical044": {
+        "index": 0,
+        "attack": false,
+        "utility": 16.009902954101562,
+        "p": [
+          0.5948623418807983,
+          0.0013265147572383285,
+          0.028364770114421844
+        ]
+      }
+    }
+  },
+  {
+    "seed": 420009,
+    "turn": 15,
+    "profitable_attack_survives_by_depth": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "independent_pre_guard_profitable": false,
+    "raw_search_index": 10,
+    "guard_changed": false,
+    "old_bc": -13.054033279418945,
+    "best": -3.37156343460083,
+    "choices": {
+      "043": {
+        "index": 10,
+        "attack": false,
+        "utility": -13.054033279418945
+      },
+      "044": {
+        "index": 10,
+        "attack": false,
+        "utility": -13.054033279418945,
+        "p": [
+          0.5043547749519348,
+          0.0011838841019198298,
+          0.298601895570755
+        ]
+      },
+      "heads_only": {
+        "index": 10,
+        "attack": false,
+        "utility": -13.054033279418945,
+        "p": [
+          0.5043547749519348,
+          0.0011838841019198298,
+          0.298601895570755
+        ]
+      },
+      "responses_only": {
+        "index": 10,
+        "attack": false,
+        "utility": -13.054033279418945,
+        "p": [
+          0.5043547749519348,
+          0.0011838841019198298,
+          0.298601895570755
+        ]
+      },
+      "historical043": {
+        "index": 10,
+        "attack": false,
+        "utility": -13.054033279418945
+      },
+      "historical044": {
+        "index": 10,
+        "attack": false,
+        "utility": -13.054033279418945,
+        "p": [
+          0.5043547749519348,
+          0.0011838841019198298,
+          0.298601895570755
+        ]
+      }
+    }
+  },
+  {
+    "seed": 420011,
+    "turn": 11,
+    "profitable_attack_survives_by_depth": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "independent_pre_guard_profitable": false,
+    "raw_search_index": 10,
+    "guard_changed": false,
+    "old_bc": -12.583651542663574,
+    "best": -2.9018354415893555,
+    "choices": {
+      "043": {
+        "index": 10,
+        "attack": false,
+        "utility": -12.583651542663574
+      },
+      "044": {
+        "index": 10,
+        "attack": false,
+        "utility": -12.583651542663574,
+        "p": [
+          0.21251843869686127,
+          0.05339910835027695,
+          0.07086959481239319
+        ]
+      },
+      "heads_only": {
+        "index": 10,
+        "attack": false,
+        "utility": -12.583651542663574,
+        "p": [
+          0.21251843869686127,
+          0.05339910835027695,
+          0.07086959481239319
+        ]
+      },
+      "responses_only": {
+        "index": 10,
+        "attack": false,
+        "utility": -12.583651542663574,
+        "p": [
+          0.21251843869686127,
+          0.05339910835027695,
+          0.07086959481239319
+        ]
+      },
+      "historical043": {
+        "index": 10,
+        "attack": false,
+        "utility": -12.583651542663574
+      },
+      "historical044": {
+        "index": 10,
+        "attack": false,
+        "utility": -12.583651542663574,
+        "p": [
+          0.21251843869686127,
+          0.05339910835027695,
+          0.07086959481239319
+        ]
+      }
+    }
+  },
+  {
+    "seed": 420012,
+    "turn": 6,
+    "profitable_attack_survives_by_depth": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "independent_pre_guard_profitable": false,
+    "raw_search_index": 10,
+    "guard_changed": false,
+    "old_bc": -3.8168442249298096,
+    "best": 13.77890396118164,
+    "choices": {
+      "043": {
+        "index": 10,
+        "attack": false,
+        "utility": -3.8168442249298096
+      },
+      "044": {
+        "index": 10,
+        "attack": false,
+        "utility": -3.8168442249298096,
+        "p": [
+          0.7219348549842834,
+          0.0011747232638299465,
+          0.03002430684864521
+        ]
+      },
+      "heads_only": {
+        "index": 10,
+        "attack": false,
+        "utility": -3.8168442249298096,
+        "p": [
+          0.7219348549842834,
+          0.0011747232638299465,
+          0.03002430684864521
+        ]
+      },
+      "responses_only": {
+        "index": 10,
+        "attack": false,
+        "utility": -3.8168442249298096,
+        "p": [
+          0.7219348549842834,
+          0.0011747232638299465,
+          0.03002430684864521
+        ]
+      },
+      "historical043": {
+        "index": 10,
+        "attack": false,
+        "utility": -3.8168442249298096
+      },
+      "historical044": {
+        "index": 10,
+        "attack": false,
+        "utility": -3.8168442249298096,
+        "p": [
+          0.7219348549842834,
+          0.0011747232638299465,
+          0.03002430684864521
+        ]
+      }
+    }
+  },
+  {
+    "seed": 420015,
+    "turn": 12,
+    "profitable_attack_survives_by_depth": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "independent_pre_guard_profitable": false,
+    "raw_search_index": 6,
+    "guard_changed": false,
+    "old_bc": -2.08685302734375,
+    "best": 12.594340324401855,
+    "choices": {
+      "043": {
+        "index": 6,
+        "attack": false,
+        "utility": -2.08685302734375
+      },
+      "044": {
+        "index": 6,
+        "attack": false,
+        "utility": -2.08685302734375,
+        "p": [
+          0.3448401093482971,
+          0.01033162884414196,
+          0.1445097178220749
+        ]
+      },
+      "heads_only": {
+        "index": 6,
+        "attack": false,
+        "utility": -2.08685302734375,
+        "p": [
+          0.3448401093482971,
+          0.01033162884414196,
+          0.1445097178220749
+        ]
+      },
+      "responses_only": {
+        "index": 6,
+        "attack": false,
+        "utility": -2.08685302734375,
+        "p": [
+          0.3448401093482971,
+          0.01033162884414196,
+          0.1445097178220749
+        ]
+      },
+      "historical043": {
+        "index": 7,
+        "attack": true,
+        "utility": -7.5207085609436035
+      },
+      "historical044": {
+        "index": 6,
+        "attack": false,
+        "utility": -2.08685302734375,
+        "p": [
+          0.3448401093482971,
+          0.01033162884414196,
+          0.1445097178220749
+        ]
+      }
+    }
+  },
+  {
+    "seed": 420020,
+    "turn": 17,
+    "profitable_attack_survives_by_depth": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "independent_pre_guard_profitable": false,
+    "raw_search_index": 8,
+    "guard_changed": false,
+    "old_bc": -13.397971153259277,
+    "best": 6.766536712646484,
+    "choices": {
+      "043": {
+        "index": 8,
+        "attack": false,
+        "utility": -13.397971153259277
+      },
+      "044": {
+        "index": 8,
+        "attack": false,
+        "utility": -13.397971153259277,
+        "p": [
+          0.4732739329338074,
+          0.07254239171743393,
+          0.03327493742108345
+        ]
+      },
+      "heads_only": {
+        "index": 8,
+        "attack": false,
+        "utility": -13.397971153259277,
+        "p": [
+          0.4732739329338074,
+          0.07254239171743393,
+          0.03327493742108345
+        ]
+      },
+      "responses_only": {
+        "index": 8,
+        "attack": false,
+        "utility": -13.397971153259277,
+        "p": [
+          0.4732739329338074,
+          0.07254239171743393,
+          0.03327493742108345
+        ]
+      },
+      "historical043": {
+        "index": 8,
+        "attack": false,
+        "utility": -13.397971153259277
+      },
+      "historical044": {
+        "index": 8,
+        "attack": false,
+        "utility": -13.397971153259277,
+        "p": [
+          0.4732739329338074,
+          0.07254239171743393,
+          0.03327493742108345
+        ]
+      }
+    }
+  },
+  {
+    "seed": 420022,
+    "turn": 19,
+    "profitable_attack_survives_by_depth": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "independent_pre_guard_profitable": false,
+    "raw_search_index": 2,
+    "guard_changed": true,
+    "old_bc": -6.758602142333984,
+    "best": 12.137849807739258,
+    "choices": {
+      "043": {
+        "index": 0,
+        "attack": false,
+        "utility": -6.758602142333984
+      },
+      "044": {
+        "index": 0,
+        "attack": false,
+        "utility": -6.758602142333984,
+        "p": [
+          0.7808900475502014,
+          0.009164533577859402,
+          0.017649786546826363
+        ]
+      },
+      "heads_only": {
+        "index": 0,
+        "attack": false,
+        "utility": -6.758602142333984,
+        "p": [
+          0.7808900475502014,
+          0.009164533577859402,
+          0.017649786546826363
+        ]
+      },
+      "responses_only": {
+        "index": 0,
+        "attack": false,
+        "utility": -6.758602142333984,
+        "p": [
+          0.7808900475502014,
+          0.009164533577859402,
+          0.017649786546826363
+        ]
+      },
+      "historical043": {
+        "index": 0,
+        "attack": false,
+        "utility": -6.758602142333984
+      },
+      "historical044": {
+        "index": 0,
+        "attack": false,
+        "utility": -6.758602142333984,
+        "p": [
+          0.7808900475502014,
+          0.009164533577859402,
+          0.017649786546826363
+        ]
+      }
+    }
+  },
+  {
+    "seed": 420024,
+    "turn": 18,
+    "profitable_attack_survives_by_depth": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "independent_pre_guard_profitable": false,
+    "raw_search_index": 2,
+    "guard_changed": true,
+    "old_bc": 6.945863723754883,
+    "best": 11.534881591796875,
+    "choices": {
+      "043": {
+        "index": 0,
+        "attack": false,
+        "utility": 6.945863723754883
+      },
+      "044": {
+        "index": 0,
+        "attack": false,
+        "utility": 6.945863723754883,
+        "p": [
+          0.3505811393260956,
+          0.005827250890433788,
+          0.18452297151088715
+        ]
+      },
+      "heads_only": {
+        "index": 0,
+        "attack": false,
+        "utility": 6.945863723754883,
+        "p": [
+          0.3505811393260956,
+          0.005827250890433788,
+          0.18452297151088715
+        ]
+      },
+      "responses_only": {
+        "index": 0,
+        "attack": false,
+        "utility": 6.945863723754883,
+        "p": [
+          0.3505811393260956,
+          0.005827250890433788,
+          0.18452297151088715
+        ]
+      },
+      "historical043": {
+        "index": 0,
+        "attack": false,
+        "utility": 6.945863723754883
+      },
+      "historical044": {
+        "index": 0,
+        "attack": false,
+        "utility": 6.945863723754883,
+        "p": [
+          0.3505811393260956,
+          0.005827250890433788,
+          0.18452297151088715
+        ]
+      }
+    }
+  },
+  {
+    "seed": 420025,
+    "turn": 10,
+    "profitable_attack_survives_by_depth": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "independent_pre_guard_profitable": false,
+    "raw_search_index": 2,
+    "guard_changed": true,
+    "old_bc": -1.11345636844635,
+    "best": 10.082839965820312,
+    "choices": {
+      "043": {
+        "index": 0,
+        "attack": false,
+        "utility": 2.3047773838043213
+      },
+      "044": {
+        "index": 0,
+        "attack": false,
+        "utility": 2.3047773838043213,
+        "p": [
+          0.4037877321243286,
+          0.004847564734518528,
+          0.142903134226799
+        ]
+      },
+      "heads_only": {
+        "index": 0,
+        "attack": false,
+        "utility": 2.3047773838043213,
+        "p": [
+          0.4037877321243286,
+          0.004847564734518528,
+          0.142903134226799
+        ]
+      },
+      "responses_only": {
+        "index": 0,
+        "attack": false,
+        "utility": 2.3047773838043213,
+        "p": [
+          0.4037877321243286,
+          0.004847564734518528,
+          0.142903134226799
+        ]
+      },
+      "historical043": {
+        "index": 2,
+        "attack": false,
+        "utility": -1.11345636844635
+      },
+      "historical044": {
+        "index": 2,
+        "attack": false,
+        "utility": -1.11345636844635,
+        "p": [
+          0.41308191418647766,
+          0.004730800166726112,
+          0.14643585681915283
+        ]
+      }
+    }
+  },
+  {
+    "seed": 420027,
+    "turn": 12,
+    "profitable_attack_survives_by_depth": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "independent_pre_guard_profitable": false,
+    "raw_search_index": 6,
+    "guard_changed": false,
+    "old_bc": -0.9721090197563171,
+    "best": 19.153627395629883,
+    "choices": {
+      "043": {
+        "index": 6,
+        "attack": false,
+        "utility": -0.9721090197563171
+      },
+      "044": {
+        "index": 6,
+        "attack": false,
+        "utility": -0.9721090197563171,
+        "p": [
+          0.5310205221176147,
+          0.006972888950258493,
+          0.043306175619363785
+        ]
+      },
+      "heads_only": {
+        "index": 6,
+        "attack": false,
+        "utility": -0.9721090197563171,
+        "p": [
+          0.5310205221176147,
+          0.006972888950258493,
+          0.043306175619363785
+        ]
+      },
+      "responses_only": {
+        "index": 6,
+        "attack": false,
+        "utility": -0.9721090197563171,
+        "p": [
+          0.5310205221176147,
+          0.006972888950258493,
+          0.043306175619363785
+        ]
+      },
+      "historical043": {
+        "index": 6,
+        "attack": false,
+        "utility": -0.9721090197563171
+      },
+      "historical044": {
+        "index": 6,
+        "attack": false,
+        "utility": -0.9721090197563171,
+        "p": [
+          0.5310205221176147,
+          0.006972888950258493,
+          0.043306175619363785
+        ]
+      }
+    }
+  }
+]

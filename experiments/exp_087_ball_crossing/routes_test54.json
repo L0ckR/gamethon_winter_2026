@@ -1,0 +1,90 @@
+{
+  "all.toward_exit": {
+    "decisions": 481,
+    "moves": 481,
+    "steps": 2982,
+    "trap": 21,
+    "inward_distance": 1128.7,
+    "wall": 90,
+    "collision": 6
+  },
+  "all.follow": {
+    "decisions": 578,
+    "moves": 373,
+    "steps": 2251,
+    "collision": 8,
+    "inward_distance": 901.6,
+    "no_path_sent": 205,
+    "trap": 2
+  },
+  "all.reconnect": {
+    "decisions": 40,
+    "moves": 40,
+    "steps": 243,
+    "inward_distance": -113.2,
+    "collision": 1,
+    "trap": 1
+  },
+  "all.loot": {
+    "decisions": 84,
+    "moves": 84,
+    "steps": 375,
+    "wall": 41,
+    "inward_distance": 55.2,
+    "trap": 5
+  },
+  "carriers.follow": {
+    "decisions": 41,
+    "moves": 9,
+    "steps": 55,
+    "inward_distance": 27.4,
+    "no_path_sent": 32
+  },
+  "carriers.toward_exit": {
+    "decisions": 110,
+    "moves": 110,
+    "steps": 638,
+    "inward_distance": 146.8,
+    "wall": 31,
+    "trap": 5
+  },
+  "carriers.loot": {
+    "decisions": 2,
+    "moves": 2,
+    "steps": 7,
+    "wall": 1,
+    "inward_distance": 5.6
+  },
+  "carriers.reconnect": {
+    "decisions": 2,
+    "moves": 2,
+    "steps": 16,
+    "inward_distance": -11.6
+  },
+  "all.delivery_recovery": {
+    "decisions": 32,
+    "moves": 32,
+    "steps": 233,
+    "inward_distance": -21.7,
+    "wall": 5
+  },
+  "carriers.delivery_recovery": {
+    "decisions": 32,
+    "moves": 32,
+    "steps": 233,
+    "inward_distance": -21.7,
+    "wall": 5
+  },
+  "all.supply": {
+    "decisions": 1,
+    "moves": 1,
+    "steps": 4,
+    "inward_distance": 3.2
+  },
+  "carriers.supply": {
+    "decisions": 1,
+    "moves": 1,
+    "steps": 4,
+    "inward_distance": 3.2
+  }
+}

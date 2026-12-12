@@ -1,0 +1,56 @@
+{
+  "adamw": {
+    "scores": [
+      1435,
+      1328,
+      672,
+      1117
+    ],
+    "ranks": [
+      6,
+      5,
+      6,
+      6
+    ],
+    "mean_score": 1138,
+    "median_score": 1222.5,
+    "mean_rank": 5.75,
+    "win_rate": 0,
+    "kills": 3,
+    "losses": 29,
+    "expeditions": 19,
+    "delivered_coins": 306,
+    "picked_coins": 478,
+    "turn_ms": 19.19764819663518,
+    "mean_ppo_kl": 0.01786,
+    "gpu_phase_seconds": 8.8,
+    "fresh_frames": 2465
+  },
+  "muon": {
+    "scores": [
+      1376,
+      1150,
+      753,
+      1411
+    ],
+    "ranks": [
+      6,
+      4,
+      6,
+      3
+    ],
+    "mean_score": 1172.5,
+    "median_score": 1263.0,
+    "mean_rank": 4.75,
+    "win_rate": 0,
+    "kills": 2,
+    "losses": 33,
+    "expeditions": 20,
+    "delivered_coins": 317,
+    "picked_coins": 480,
+    "turn_ms": 20.061860440529117,
+    "mean_ppo_kl": 0.01912,
+    "gpu_phase_seconds": 7.39,
+    "fresh_frames": 2466
+  }
+}

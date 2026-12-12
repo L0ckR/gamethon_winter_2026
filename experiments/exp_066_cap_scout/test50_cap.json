@@ -1,0 +1,117 @@
+{
+  "round": "dats-escape-test-50",
+  "leader": "9a657b6b-2e33-4013-b733-c638a256044e",
+  "equipment_and_health": [
+    {
+      "turn": 5,
+      "position": [
+        665,
+        110
+      ],
+      "speed": 8,
+      "hp": 100,
+      "equipment": {
+        "boots": 0,
+        "belt": 0,
+        "armor": 0,
+        "cap": 1
+      },
+      "move_result": {
+        "mouseId": "9a657b6b-2e33-4013-b733-c638a256044e",
+        "action": "move",
+        "requested": 6,
+        "steps": 6,
+        "completed": true,
+        "alive": true,
+        "position": [
+          665,
+          110
+        ],
+        "facing": "down"
+      }
+    },
+    {
+      "turn": 11,
+      "position": [
+        656,
+        119
+      ],
+      "speed": 10,
+      "hp": 100,
+      "equipment": {
+        "boots": 1,
+        "belt": 0,
+        "armor": 0,
+        "cap": 1
+      },
+      "move_result": {
+        "mouseId": "9a657b6b-2e33-4013-b733-c638a256044e",
+        "action": "move",
+        "requested": 5,
+        "steps": 5,
+        "completed": true,
+        "alive": true,
+        "position": [
+          656,
+          119
+        ],
+        "facing": "left"
+      }
+    },
+    {
+      "turn": 13,
+      "position": [
+        655,
+        127
+      ],
+      "speed": 10,
+      "hp": 100,
+      "equipment": {
+        "boots": 1,
+        "belt": 0,
+        "armor": 0,
+        "cap": 0
+      },
+      "move_result": {
+        "mouseId": "9a657b6b-2e33-4013-b733-c638a256044e",
+        "action": "move",
+        "requested": 10,
+        "steps": 8,
+        "completed": false,
+        "reason": "trap",
+        "alive": true,
+        "position": [
+          655,
+          127
+        ],
+        "facing": "down"
+      }
+    }
+  ],
+  "turn_5_reply": {
+    "code": 0,
+    "errors": []
+  },
+  "leader_requested_steps": 8,
+  "followers_at_turn_5": [
+    {
+      "id": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+      "requested_steps": 1,
+      "same_observation_without_formation": 8
+    },
+    {
+      "id": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+      "requested_steps": 3,
+      "same_observation_without_formation": 8
+    },
+    {
+      "id": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+      "requested_steps": 0,
+      "same_observation_without_formation": 8
+    }
+  ],
+  "server_log_trap": {
+    "message": "mouse 9a657b6b-2e33-4013-b733-c638a256044e — cap shattered absorbing hatch trap at [655 127]",
+    "time": "2026-12-12T10:22:50.145744749Z"
+  }
+}

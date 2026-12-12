@@ -1,0 +1,51 @@
+{
+  "control": [
+    [
+      61,
+      60
+    ],
+    null
+  ],
+  "closed_bag": [
+    [
+      65,
+      60
+    ],
+    null
+  ],
+  "confirmed_boots": [
+    [
+      65,
+      60
+    ],
+    1
+  ],
+  "opened_empty": [
+    [
+      61,
+      60
+    ],
+    0
+  ],
+  "wearing_boots": [
+    [
+      61,
+      60
+    ],
+    null
+  ],
+  "wearing_control": [
+    [
+      61,
+      60
+    ],
+    null
+  ],
+  "urgent_cheese": [
+    [
+      60,
+      61
+    ],
+    null
+  ]
+}

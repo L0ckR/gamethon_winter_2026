@@ -1,0 +1,64 @@
+{
+  "duplicate_row_hashes": 0,
+  "feature_duplicate_removals": {
+    "test": 0,
+    "train": 0,
+    "val": 0
+  },
+  "requested_seeds": 100,
+  "seed_start": 66000,
+  "splits": {
+    "test": {
+      "action_max": 42,
+      "action_min": 0,
+      "labels": {
+        "bad_attack": 10,
+        "dangerous_attack": 10,
+        "guarded_loot_detour": 7,
+        "pickup": 7,
+        "pickup_bag": 10,
+        "pickup_cheese": 10,
+        "pickup_coins": 10,
+        "pickup_to_evac": 10,
+        "safe_attack": 10
+      },
+      "rows": 84,
+      "seeds": 37
+    },
+    "train": {
+      "action_max": 42,
+      "action_min": 0,
+      "labels": {
+        "bad_attack": 80,
+        "dangerous_attack": 80,
+        "guarded_loot_detour": 54,
+        "pickup": 57,
+        "pickup_bag": 72,
+        "pickup_cheese": 72,
+        "pickup_coins": 72,
+        "pickup_to_evac": 80,
+        "safe_attack": 80
+      },
+      "rows": 647,
+      "seeds": 286
+    },
+    "val": {
+      "action_max": 42,
+      "action_min": 0,
+      "labels": {
+        "bad_attack": 10,
+        "dangerous_attack": 10,
+        "guarded_loot_detour": 7,
+        "pickup": 7,
+        "pickup_bag": 8,
+        "pickup_cheese": 8,
+        "pickup_coins": 8,
+        "pickup_to_evac": 10,
+        "safe_attack": 10
+      },
+      "rows": 78,
+      "seeds": 35
+    }
+  },
+  "unique_seeds": 358
+}

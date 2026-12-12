@@ -1,0 +1,282 @@
+[
+  {
+    "round": 49,
+    "through": 898,
+    "by_kind": {
+      "corner_no_evidence": {
+        "blocked": 84,
+        "entered": 12
+      },
+      "floor_sibling": {
+        "blocked": 18,
+        "entered": 195
+      },
+      "known_floor": {
+        "blocked": 6,
+        "entered": 11758
+      },
+      "other_unknown": {
+        "blocked": 120,
+        "entered": 68
+      },
+      "wall_sibling": {
+        "blocked": 392,
+        "entered": 21
+      }
+    },
+    "examples": []
+  },
+  {
+    "round": 50,
+    "through": 899,
+    "by_kind": {
+      "corner_no_evidence": {
+        "blocked": 100,
+        "entered": 6
+      },
+      "floor_sibling": {
+        "blocked": 23,
+        "entered": 191
+      },
+      "known_floor": {
+        "blocked": 3,
+        "entered": 15924
+      },
+      "other_unknown": {
+        "blocked": 131,
+        "entered": 90
+      },
+      "wall_sibling": {
+        "blocked": 321,
+        "entered": 24
+      }
+    },
+    "examples": []
+  },
+  {
+    "round": 51,
+    "through": 897,
+    "by_kind": {
+      "corner_no_evidence": {
+        "blocked": 46,
+        "entered": 4
+      },
+      "floor_sibling": {
+        "blocked": 13,
+        "entered": 117
+      },
+      "known_floor": {
+        "blocked": 1,
+        "entered": 11653
+      },
+      "other_unknown": {
+        "blocked": 61,
+        "entered": 45
+      },
+      "wall_sibling": {
+        "blocked": 257,
+        "entered": 15
+      }
+    },
+    "examples": []
+  },
+  {
+    "round": 52,
+    "through": 899,
+    "by_kind": {
+      "corner_no_evidence": {
+        "blocked": 58,
+        "entered": 10
+      },
+      "floor_sibling": {
+        "blocked": 25,
+        "entered": 144
+      },
+      "known_floor": {
+        "blocked": 0,
+        "entered": 12979
+      },
+      "other_unknown": {
+        "blocked": 89,
+        "entered": 74
+      },
+      "wall_sibling": {
+        "blocked": 249,
+        "entered": 10
+      }
+    },
+    "examples": []
+  },
+  {
+    "round": 53,
+    "through": 536,
+    "by_kind": {
+      "corner_no_evidence": {
+        "blocked": 59,
+        "entered": 6
+      },
+      "floor_sibling": {
+        "blocked": 6,
+        "entered": 122
+      },
+      "known_floor": {
+        "blocked": 0,
+        "entered": 9045
+      },
+      "other_unknown": {
+        "blocked": 71,
+        "entered": 59
+      },
+      "wall_sibling": {
+        "blocked": 246,
+        "entered": 14
+      }
+    },
+    "examples": [
+      {
+        "t": 438,
+        "mid": "5d963b61-693f-440b-aa5c-3c77ae11e4bb",
+        "pos": [
+          342,
+          663
+        ],
+        "coins": 4,
+        "steps": 4,
+        "requested": 6,
+        "rejected_cell": [
+          345,
+          661
+        ],
+        "kind": "corner_no_evidence"
+      },
+      {
+        "t": 439,
+        "mid": "5d963b61-693f-440b-aa5c-3c77ae11e4bb",
+        "pos": [
+          345,
+          662
+        ],
+        "coins": 4,
+        "steps": 3,
+        "requested": 5,
+        "rejected_cell": [
+          347,
+          662
+        ],
+        "kind": "other_unknown"
+      },
+      {
+        "t": 440,
+        "mid": "5d963b61-693f-440b-aa5c-3c77ae11e4bb",
+        "pos": [
+          347,
+          663
+        ],
+        "coins": 4,
+        "steps": 2,
+        "requested": 4,
+        "rejected_cell": [
+          349,
+          662
+        ],
+        "kind": "corner_no_evidence"
+      },
+      {
+        "t": 441,
+        "mid": "5d963b61-693f-440b-aa5c-3c77ae11e4bb",
+        "pos": [
+          349,
+          663
+        ],
+        "coins": 4,
+        "steps": 2,
+        "requested": 4,
+        "rejected_cell": [
+          351,
+          662
+        ],
+        "kind": "other_unknown"
+      },
+      {
+        "t": 442,
+        "mid": "5d963b61-693f-440b-aa5c-3c77ae11e4bb",
+        "pos": [
+          351,
+          663
+        ],
+        "coins": 4,
+        "steps": 6,
+        "requested": 8,
+        "rejected_cell": [
+          349,
+          666
+        ],
+        "kind": "wall_sibling"
+      },
+      {
+        "t": 443,
+        "mid": "5d963b61-693f-440b-aa5c-3c77ae11e4bb",
+        "pos": [
+          348,
+          666
+        ],
+        "coins": 4,
+        "steps": 2,
+        "requested": 4,
+        "rejected_cell": [
+          349,
+          668
+        ],
+        "kind": "wall_sibling"
+      },
+      {
+        "t": 444,
+        "mid": "5d963b61-693f-440b-aa5c-3c77ae11e4bb",
+        "pos": [
+          348,
+          668
+        ],
+        "coins": 4,
+        "steps": 2,
+        "requested": 4,
+        "rejected_cell": [
+          349,
+          670
+        ],
+        "kind": "wall_sibling"
+      },
+      {
+        "t": 445,
+        "mid": "5d963b61-693f-440b-aa5c-3c77ae11e4bb",
+        "pos": [
+          348,
+          670
+        ],
+        "coins": 4,
+        "steps": 2,
+        "requested": 4,
+        "rejected_cell": [
+          349,
+          672
+        ],
+        "kind": "wall_sibling"
+      },
+      {
+        "t": 446,
+        "mid": "5d963b61-693f-440b-aa5c-3c77ae11e4bb",
+        "pos": [
+          348,
+          672
+        ],
+        "coins": 4,
+        "steps": 2,
+        "requested": 4,
+        "rejected_cell": [
+          349,
+          674
+        ],
+        "kind": "wall_sibling"
+      }
+    ]
+  }
+]

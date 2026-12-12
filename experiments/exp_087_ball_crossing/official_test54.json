@@ -1,0 +1,130 @@
+{
+  "ok": true,
+  "realm": "dats-escape-test-54",
+  "startedAt": "2026-12-12T11:52:38Z",
+  "num_players": 318,
+  "top5": [
+    {
+      "rank": 1,
+      "website_rank": 1,
+      "player": "#1 private chiwawa club",
+      "points": 326,
+      "tourney_score": 150,
+      "counters": {
+        "deaths": 29,
+        "coinsEvacuated": 24,
+        "points": 326,
+        "deadlyBalls": 5,
+        "distanceTraveled": 25103,
+        "kills": 34,
+        "trapHits": 136,
+        "ballDeaths": 6,
+        "bestRingLaps": 0,
+        "miceEvacuated": 4
+      }
+    },
+    {
+      "rank": 2,
+      "website_rank": 2,
+      "player": "Работай мой родненький Чат ДЖБТ",
+      "points": 277,
+      "tourney_score": 114,
+      "counters": {
+        "miceEvacuated": 3,
+        "kills": 3,
+        "trapHits": 81,
+        "coinsEvacuated": 19,
+        "ballDeaths": 3,
+        "bestRingLaps": 0,
+        "distanceTraveled": 13865,
+        "deaths": 7,
+        "points": 277,
+        "deadlyBalls": 3
+      }
+    },
+    {
+      "rank": 3,
+      "website_rank": 3,
+      "player": "Shrimp Storm",
+      "points": 194,
+      "tourney_score": 89,
+      "counters": {
+        "bestRingLaps": 0,
+        "coinsEvacuated": 14,
+        "distanceTraveled": 17174,
+        "deaths": 32,
+        "miceEvacuated": 2,
+        "kills": 23,
+        "deadlyBalls": 8,
+        "trapHits": 112,
+        "ballDeaths": 8,
+        "points": 194
+      }
+    },
+    {
+      "rank": 4,
+      "website_rank": 4,
+      "player": "Magurin",
+      "points": 168,
+      "tourney_score": 69,
+      "counters": {
+        "miceEvacuated": 2,
+        "distanceTraveled": 17447,
+        "ballDeaths": 2,
+        "points": 168,
+        "kills": 4,
+        "deaths": 14,
+        "deadlyBalls": 2,
+        "bestRingLaps": 0,
+        "coinsEvacuated": 12,
+        "trapHits": 115
+      }
+    },
+    {
+      "rank": 5,
+      "website_rank": 5,
+      "player": "вертолет",
+      "points": 143,
+      "tourney_score": 58,
+      "counters": {
+        "coinsEvacuated": 0,
+        "points": 143,
+        "ballDeaths": 0,
+        "bestRingLaps": 0,
+        "kills": 197,
+        "distanceTraveled": 27395,
+        "deaths": 78,
+        "trapHits": 0,
+        "miceEvacuated": 0,
+        "deadlyBalls": 0
+      }
+    }
+  ],
+  "our_result": {
+    "rank": 226,
+    "website_rank": 225,
+    "player": "Муравьиная ферма",
+    "points": 0,
+    "tourney_score": 0,
+    "counters": {
+      "kills": 3,
+      "points": 0,
+      "deadlyBalls": 16,
+      "bestRingLaps": 0,
+      "miceEvacuated": 0,
+      "coinsEvacuated": 0,
+      "deaths": 49,
+      "trapHits": 163,
+      "ballDeaths": 23,
+      "distanceTraveled": 19501
+    },
+    "score": 0,
+    "kills": 3,
+    "losses": 49,
+    "mice_evacuated": 0,
+    "coins_evacuated": 0
+  },
+  "fetched_at": "2026-12-12T12:24:12.187960+00:00",
+  "final": true,
+  "unattributed_turns": 3
+}

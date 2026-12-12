@@ -1,0 +1,232 @@
+{
+  "segments": {
+    "exp_055_pack_fight": {
+      "first": 159,
+      "last": 435,
+      "counts": {
+        "turns": 277,
+        "mouse_turns": 856,
+        "contact": 77,
+        "recall": 2,
+        "rejected": 0,
+        "eligible": 4,
+        "healed": 3,
+        "attacks": 9,
+        "known_hatch_steps": 0,
+        "collision": 6,
+        "trap": 16
+      },
+      "deaths": [
+        [
+          163,
+          "trap",
+          [
+            475,
+            35
+          ],
+          0
+        ],
+        [
+          221,
+          "dead",
+          [
+            780,
+            364
+          ],
+          0
+        ],
+        [
+          249,
+          "dead",
+          [
+            772,
+            402
+          ],
+          0
+        ],
+        [
+          254,
+          "trap",
+          [
+            760,
+            411
+          ],
+          0
+        ],
+        [
+          300,
+          "trap",
+          [
+            696,
+            399
+          ],
+          0
+        ],
+        [
+          346,
+          "trap",
+          [
+            703,
+            383
+          ],
+          2
+        ],
+        [
+          385,
+          "trap",
+          [
+            328,
+            46
+          ],
+          0
+        ],
+        [
+          389,
+          "trap",
+          [
+            329,
+            64
+          ],
+          0
+        ],
+        [
+          389,
+          "trap",
+          [
+            327,
+            60
+          ],
+          0
+        ],
+        [
+          424,
+          "wall",
+          [
+            154,
+            114
+          ],
+          0
+        ],
+        [
+          430,
+          "dead",
+          [
+            130,
+            134
+          ],
+          0
+        ],
+        [
+          434,
+          "dead",
+          [
+            125,
+            143
+          ],
+          0
+        ]
+      ],
+      "missed_heals": [
+        203
+      ]
+    },
+    "exp_055_pack_fight_u345": {
+      "first": 437,
+      "last": 558,
+      "counts": {
+        "turns": 122,
+        "mouse_turns": 366,
+        "contact": 26,
+        "recall": 2,
+        "rejected": 1,
+        "eligible": 4,
+        "healed": 3,
+        "attacks": 5,
+        "known_hatch_steps": 0,
+        "collision": 2,
+        "trap": 13
+      },
+      "deaths": [
+        [
+          443,
+          "dead",
+          [
+            155,
+            112
+          ],
+          0
+        ],
+        [
+          470,
+          "dead",
+          [
+            169,
+            102
+          ],
+          0
+        ],
+        [
+          511,
+          "trap",
+          [
+            231,
+            121
+          ],
+          0
+        ],
+        [
+          524,
+          "trap",
+          [
+            244,
+            140
+          ],
+          0
+        ],
+        [
+          537,
+          "trap",
+          [
+            240,
+            140
+          ],
+          0
+        ]
+      ],
+      "missed_heals": [
+        554
+      ]
+    }
+  },
+  "round_id": "18534-7191d5",
+  "leaderboard": {
+    "rank": 61,
+    "website_rank": 58,
+    "player": "Муравьиная ферма",
+    "points": 4,
+    "tourney_score": 0,
+    "counters": {
+      "trapHits": 25,
+      "kills": 6,
+      "bestRingLaps": 0,
+      "points": 4,
+      "ballDeaths": 2,
+      "deadlyBalls": 2,
+      "miceEvacuated": 0,
+      "coinsEvacuated": 0,
+      "distanceTraveled": 2561,
+      "deaths": 7
+    },
+    "score": 4,
+    "kills": 6,
+    "losses": 7,
+    "mice_evacuated": 0,
+    "coins_evacuated": 0
+  },
+  "realm": "dats-escape-test-25",
+  "source": "vis/state/latest_leaderboard.json",
+  "ppo_update": 351,
+  "ppo_previous": 340,
+  "gpu_pct": 13,
+  "gpu_mib": 9786
+}

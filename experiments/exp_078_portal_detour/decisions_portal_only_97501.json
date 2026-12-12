@@ -1,0 +1,50 @@
+[
+  {
+    "turn": 273,
+    "mouse_id": "cand_waypoint_scout-m9",
+    "entrance": [
+      429,
+      563
+    ],
+    "approach": 4,
+    "walk_cost": 80,
+    "expected_after": 15.13,
+    "gain": 54.87
+  },
+  {
+    "turn": 368,
+    "mouse_id": "cand_waypoint_scout-m15",
+    "entrance": [
+      511,
+      604
+    ],
+    "approach": 4,
+    "walk_cost": 80,
+    "expected_after": 13.22,
+    "gain": 58.78
+  },
+  {
+    "turn": 392,
+    "mouse_id": "cand_waypoint_scout-m18",
+    "entrance": [
+      513,
+      620
+    ],
+    "approach": 12,
+    "walk_cost": 80,
+    "expected_after": 24.67,
+    "gain": 39.33
+  },
+  {
+    "turn": 534,
+    "mouse_id": "cand_waypoint_scout-m28",
+    "entrance": [
+      97,
+      463
+    ],
+    "approach": 1,
+    "walk_cost": 36,
+    "expected_after": 16.68,
+    "gain": 11.32
+  }
+]

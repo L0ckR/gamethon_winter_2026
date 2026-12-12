@@ -1,0 +1,38 @@
+{
+  "round": 51,
+  "variant": "supplied_retry",
+  "through": 528,
+  "additional_first_recalls": [
+    {
+      "wave": 3,
+      "turn": 194,
+      "alive": 2,
+      "remaining": 706,
+      "radius": 227.0,
+      "coins": 3,
+      "health": [
+        100,
+        100
+      ],
+      "actual_recall": false
+    }
+  ],
+  "observed_waves": [
+    {
+      "first_seen": 3,
+      "closest": 203.0,
+      "last_seen": 378,
+      "retry": 194
+    },
+    {
+      "first_seen": 384,
+      "closest": 278.5,
+      "last_seen": 498
+    },
+    {
+      "first_seen": 504,
+      "closest": 333.3,
+      "last_seen": 528
+    }
+  ]
+}

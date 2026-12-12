@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>DatsEscape — Local Training (Left) &amp; Live Server Stream (Right)</title>
+<style>
+  :root {
+    --bg: #0b0f17; --panel: #121826; --panel2: #182134; --border: #26334d;
+    --text: #e2e8f0; --muted: #8b9bb4; --accent: #38bdf8;
+    --green: #22c55e; --gold: #facc15; --red: #ef4444; --purple: #a855f7; --orange: #fb923c;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: 'Inter', 'Segoe UI', system-ui, monospace; height: 100vh; overflow: hidden; display: flex; flex-direction: column; }
+  header { height: 44px; background: var(--panel); border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; padding: 0 14px; font-size: 13px; flex-shrink: 0; }
+  .brand { font-weight: 700; color: var(--accent); display: flex; gap: 10px; align-items: center; }
+  .pill { background: var(--panel2); border: 1px solid var(--border); border-radius: 6px; padding: 3px 8px; font-size: 12px; }
+  .pill.live { border-color: var(--green); color: var(--green); }
+  .pill.wait { border-color: var(--orange); color: var(--orange); }
+  .pill.gpu { border-color: var(--purple); color: #d8b4fe; }
+  .main-split { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 8px; min-height: 0; }
+  .col { display: flex; flex-direction: column; gap: 8px; min-height: 0; }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; display: flex; flex-direction: column; overflow: hidden; min-height: 0; }
+  .card-head { background: var(--panel2); border-bottom: 1px solid var(--border); padding: 6px 10px; font-size: 12px; font-weight: 600; display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-shrink: 0; }
+  .canvas-wrap { flex: 1; position: relative; background: #070a10; min-height: 0; overflow: hidden; }
+  canvas { display: block; width: 100%; height: 100%; }
+  .map-controls { position:absolute; top:6px; right:6px; z-index:4; display:flex; align-items:center; gap:5px; padding:4px 7px; background:rgba(11,15,23,.9); border:1px solid var(--border); border-radius:6px; font-size:11px; }
+  .map-controls input { width:95px; accent-color:var(--accent); cursor:pointer; }
+  .ml-chart-head { padding:5px 8px 0; background:#090d16; }
+  .ml-tabs { display:flex; gap:5px; }
+  .ml-tabs button.active { background:#2563eb; border-color:#3b82f6; }
+  .ml-current { font:11px ui-monospace,monospace; color:#cbd5e1; padding:6px 0 3px; white-space:nowrap; overflow:hidden; }
+  #mlChart { flex: 1 1 0; min-height: 32px; height: 0; background: #090d16; }
+  .ml-legend { flex: 0 0 auto; display: flex; flex-wrap: wrap; gap: 4px 10px; padding: 5px 8px; border-top: 1px solid var(--border); font: 11px ui-monospace, monospace; }
+  .legend { position: absolute; bottom: 6px; left: 6px; background: rgba(11,15,23,0.88); border: 1px solid var(--border); border-radius: 6px; padding: 4px 8px; font-size: 11px; display: flex; gap: 10px; pointer-events: none; flex-wrap: wrap; }
+  .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 4px; vertical-align: middle; }
+  .waiting-overlay {
+    position: absolute; inset: 0; background: rgba(11,15,23,0.94);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 12px; text-align: center; padding: 24px; z-index: 5;
+  }
+  .waiting-overlay.snapshot { inset: 6px 6px auto auto; padding: 5px 9px; border-radius: 5px; pointer-events: none; }
+  .waiting-overlay.snapshot .waiting-badge { font-size: 12px; }
+  .waiting-overlay.snapshot .waiting-sub { display: none; }
+  .waiting-badge { font-size: 18px; font-weight: 700; color: var(--orange); letter-spacing: 0.6px; }
+  .waiting-sub { font-size: 13px; color: var(--muted); max-width: 420px; line-height: 1.5; }
+  .ml-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 6px; padding: 6px; height: 100%; min-height: 0; }
+  .subpanel { background: #0d1320; border: 1px solid var(--border); border-radius: 6px; display: flex; flex-direction: column; overflow: hidden; min-height: 0; }
+  .subhead { font-size: 11px; color: var(--muted); padding: 4px 8px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; }
+  .log-box { flex: 1; overflow-y: auto; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; padding: 6px; line-height: 1.4; color: #cbd5e1; white-space: pre-wrap; word-break: break-word; }
+  table { width: 100%; border-collapse: collapse; font-size: 11px; }
+  th, td { padding: 4px 6px; border-bottom: 1px solid #1e293b; text-align: left; white-space: nowrap; }
+  th { color: var(--muted); position: sticky; top: 0; background: #0d1320; }
+  tr.active-row { background: rgba(34,197,94,0.12); }
+  .tbl-wrap { flex: 1; overflow: auto; }
+  .controls { display: flex; align-items: center; gap: 6px; padding: 5px 10px; background: #0f1624; border-bottom: 1px solid var(--border); font-size: 12px; }
+  button, select { background: var(--panel2); color: var(--text); border: 1px solid var(--border); border-radius: 5px; padding: 3px 8px; font-size: 11px; cursor: pointer; }
+  button:hover { border-color: var(--accent); }
+  .right-bottom { display: grid; grid-template-columns: 1.4fr 1fr; gap: 6px; padding: 6px; height: 100%; min-height: 0; }
+  .hp-bar { width: 38px; height: 7px; background: #1e293b; border-radius: 3px; overflow: hidden; display: inline-block; vertical-align: middle; }
+  .hp-fill { height: 100%; background: var(--green); }
+  .main-split { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .col, .card, .subpanel { min-width: 0; }
+  @media (max-width: 760px) {
+    .live-zoom-controls { top: 34px; }
+    header { height: auto; min-height: 34px; padding: 3px 6px; flex-wrap: wrap; }
+    header .brand { gap: 4px; flex-wrap: wrap; }
+    header .brand > span:first-child, header > div:last-child { display: none !important; }
+    .main-split { gap: 4px; padding: 4px; }
+    .card-head { flex-wrap: wrap; gap: 2px; padding: 4px; font-size: 10px; }
+    .ml-grid, .right-bottom { grid-template-columns: minmax(0,1fr); grid-template-rows: 1fr 1fr; }
+    .legend { padding: 2px 4px; gap: 3px; font-size: 9px; }
+    .waiting-overlay.snapshot { padding: 3px; }
+    .waiting-overlay.snapshot .waiting-badge { font-size: 10px; }
+    #round-result, #bc-actions { font-size: 10px !important; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <span>DatsEscape TOP-1 ENGINE</span>
+    <span class="pill live" id="hdr-active">Active: -</span>
+    <span class="pill wait" id="hdr-round">Server: checking...</span>
+  </div>
+  <div style="display:flex; gap:8px; align-items:center;">
+    <span class="pill gpu" id="hdr-gpu">RTX 4080: --% | --/-- MB</span>
+    <span class="pill" id="hdr-ml">ML: idle</span>
+  </div>
+</header>
+
+<div class="main-split">
+  <!-- LEFT: FAST LOCAL SIMULATION + BC/PPO TRAINING & EXPERIMENTS.CSV -->
+  <div class="col">
+    <div class="card" style="flex: 1.3;">
+      <div class="card-head">
+        <span id="bc-source">BC · локальная игра</span>
+        <span id="bc-match">Подключение…</span>
+      </div>
+      <div class="canvas-wrap">
+        <canvas id="simCanvas"></canvas>
+        <label class="map-controls">Масштаб <input id="simZoom" type="range" min="0.35" max="5" step="0.05" value="1.2"><span id="simZoomVal">1.2×</span></label>
+        <div class="legend">
+          <span id="sim-turn" style="color:var(--accent); font-weight:600">SIM T 0</span>
+          <span style="color:#38bdf8">● Мыши BC</span>
+          <span style="color:#ff365e">◆ Противники</span>
+          <span style="color:#22c55e">Маршрут</span>
+        </div>
+      </div>
+      <div id="bc-actions" style="padding:6px 12px;font:12px monospace;overflow:auto;max-height:70px"></div>
+    </div>
+
+    <div class="card" style="flex: 1.05;">
+      <div class="card-head">
+        <span>Обучение и эксперименты BC</span>
+        <span style="color:var(--gold)" id="exp-count">0 версий</span>
+      </div>
+      <div class="ml-grid">
+        <div class="subpanel">
+          <div class="subhead">
+            <span>Метрики обучения</span>
+            <span id="ml-stage" style="color:var(--accent)">idle</span>
+          </div>
+          <div class="ml-chart-head">
+            <div class="ml-tabs"><button id="lossTab" class="active">Loss &amp; KL</button><button id="scoreTab">Score &amp; Losses</button></div>
+            <div id="ml-current" class="ml-current">ожидание метрик</div>
+          </div>
+          <canvas id="mlChart"></canvas>
+          <div id="ml-legend" class="ml-legend"></div>
+        </div>
+        <div class="subpanel">
+          <div class="subhead">
+            <span>Участники</span>
+            <select id="exp-view" aria-label="Источник статистики"></select>
+          </div>
+          <div class="tbl-wrap">
+            <table>
+              <thead id="exp-head"></thead>
+              <tbody id="exp-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT: STRICT LIVE SERVER GAME STREAM (OR WAITING BANNER) -->
+  <div class="col">
+    <div class="card" style="flex: 1.4;">
+      <div class="card-head">
+        <span id="live-title" style="color:var(--green)">RIGHT 1 — LIVE СЕРВЕР (реальный стейт по мышам)</span>
+        <span id="live-meta" style="color:var(--muted)">waiting...</span>
+      </div>
+      <div class="canvas-wrap">
+        <canvas id="liveCanvas"></canvas>
+        <label class="map-controls live-zoom-controls">Масштаб <input id="liveZoom" type="range" min="1" max="5" step="0.05" value="1"><span id="liveZoomVal">1×</span></label>
+        <div id="live-distance" class="map-controls" style="left:6px;right:auto;color:var(--orange)">До центра: —</div>
+        <div class="waiting-overlay" id="waitingOverlay">
+          <div class="waiting-badge">Подключение к серверу</div>
+          <div class="waiting-sub" id="waitingText">Запрашиваем состояние арены…</div>
+        </div>
+        <div class="legend" id="live-hud" style="display:none;">
+          <span>Turn: <b id="lh-turn" style="color:var(--accent)">0</b></span>
+          <span>EstScore: <b id="lh-score" style="color:var(--gold)">0</b></span>
+          <span>Mice: <b id="lh-mice" style="color:var(--green)">0</b></span>
+          <span>◆ Враги в поле зрения: <b id="lh-enemies" style="color:var(--red)">0</b></span>
+          <span>Explored: <b id="lh-exp">0</b></span>
+          <span>Think: <b id="lh-ms">0ms</b></span>
+          <span>HTTP: <b id="lh-http">200</b></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="flex: 0.95;">
+      <div class="card-head">
+        <span>Сервер · мыши и ходы</span>
+        <span id="live-center-info" style="color:var(--accent)">center est: -</span>
+      </div>
+      <div id="round-result" style="padding:5px 10px;font-size:12px;color:var(--gold)">Загрузка результата команды…</div>
+      <div class="right-bottom">
+        <div class="subpanel">
+          <div class="subhead"><span id="mouse-source">Мыши отряда</span><span>Pos | HP | 💰 | 🧀 | Шмот | Move</span></div>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>ID</th><th>Pos</th><th>HP</th><th>💰</th><th>🧀</th><th>Шмот</th><th>Move</th></tr></thead>
+              <tbody id="live-mice-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="subpanel">
+          <div class="subhead"><span>Поток стейта сервера (Raw Summary)</span><span style="color:var(--gold)">1:1 API</span></div>
+          <div class="log-box" id="server-state-box">Ожидание стейта от сервера...</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const DIR_DX = [0, 1, 0, -1];
+const DIR_DY = [-1, 0, 1, 0];
+
+let bcMatch = '';
+let bcMap = null;
+let bcFocus = null;
+let bcBackground = null;
+let runnerStatus = {};
+let streamError = false;
+// RIGHT: Strict Server Live state
+let liveData = null;
+let liveMapKey = '';
+let liveBackground = null;
+
+const simCanvas = document.getElementById('simCanvas');
+const liveCanvas = document.getElementById('liveCanvas');
+const mlChart = document.getElementById('mlChart');
+let mlChartMode = 'loss';
+document.getElementById('lossTab').onclick = () => { mlChartMode = 'loss'; document.getElementById('lossTab').classList.add('active'); document.getElementById('scoreTab').classList.remove('active'); };
+document.getElementById('scoreTab').onclick = () => { mlChartMode = 'score'; document.getElementById('scoreTab').classList.add('active'); document.getElementById('lossTab').classList.remove('active'); };
+const mapViews = new Map([
+  [simCanvas, {zoom: 1.2, panX: 0, panY: 0}],
+  [liveCanvas, {zoom: 1, panX: 0, panY: 0}],
+]);
+
+function bindMapControls(canvas, sliderId, valueId) {
+  const view = mapViews.get(canvas), slider = document.getElementById(sliderId), value = document.getElementById(valueId);
+  const updateZoom = () => { view.zoom = Number(slider.value); value.textContent = view.zoom.toFixed(2).replace(/\.00$/, '') + '×'; };
+  slider.addEventListener('input', updateZoom);
+  let drag = null;
+  canvas.addEventListener('pointerdown', e => { drag = {x:e.clientX, y:e.clientY}; canvas.setPointerCapture(e.pointerId); canvas.style.cursor='grabbing'; });
+  canvas.addEventListener('pointermove', e => {
+    if (!drag) return;
+    const scale = Number(slider.value) * 1.2;
+    view.panX -= (e.clientX - drag.x) / scale; view.panY -= (e.clientY - drag.y) / scale;
+    drag = {x:e.clientX, y:e.clientY};
+    if (!canvas._panFrame) canvas._panFrame = requestAnimationFrame(() => {
+      canvas._panFrame = 0;
+      const a = canvas._arena;
+      if (a) drawArenaFrame(canvas, a.map, a.frame, a.cachedOff, a.apiCenter);
+    });
+  });
+  const end = () => { drag = null; canvas.style.cursor='grab'; };
+  canvas.addEventListener('pointerup', end); canvas.addEventListener('pointercancel', end);
+  canvas.addEventListener('wheel', e => { e.preventDefault(); slider.value = Math.max(.35, Math.min(5, Number(slider.value) * (e.deltaY < 0 ? 1.1 : .9))).toFixed(2); updateZoom(); }, {passive:false});
+  canvas.style.cursor='grab';
+  updateZoom();
+}
+bindMapControls(simCanvas, 'simZoom', 'simZoomVal');
+document.getElementById('liveZoom').addEventListener('input', ({target}) => {
+  const zoom = Number(target.value);
+  mapViews.get(liveCanvas).zoom = zoom;
+  document.getElementById('liveZoomVal').textContent = zoom + '×';
+  const arena = liveCanvas._arena;
+  if (arena) drawArenaFrame(liveCanvas, arena.map, arena.frame, arena.cachedOff, arena.apiCenter);
+});
+
+function resizeCanvas(c) {
+  const r = c.parentElement.getBoundingClientRect();
+  if (c.width !== Math.floor(r.width) || c.height !== Math.floor(r.height)) {
+    c.width = Math.max(100, Math.floor(r.width));
+    c.height = Math.max(80, Math.floor(r.height));
+  }
+}
+
+function makeGridOffscreen(map, live = false) {
+  const off = document.createElement('canvas');
+  off.width = map.width;
+  off.height = map.height;
+  const ctx = off.getContext('2d');
+  const img = ctx.createImageData(map.width, map.height);
+  const d = img.data;
+  for (let y = 0; y < map.height; y++) {
+    const row = map.grid[y];
+    for (let x = 0; x < map.width; x++) {
+      const c = row[x];
+      const idx = (y * map.width + x) * 4;
+      if (live && c === 0) continue;
+      // CELL_VOID is unknown/fog, not empty black canvas: keep it visible as a
+      // subdued slate field so the explored corridors read as one map.
+      if (c === 0) { d[idx]=31; d[idx+1]=41; d[idx+2]=55; d[idx+3]=255; }
+      else if (c === 1) { d[idx]=46; d[idx+1]=60; d[idx+2]=84; d[idx+3]=255; }
+      else if (c === 2) { d[idx]=20; d[idx+1]=29; d[idx+2]=48; d[idx+3]=255; }
+      else if (c === 3) { d[idx]=34; d[idx+1]=64; d[idx+2]=104; d[idx+3]=255; }
+      else if (c === 4) { d[idx]=20; d[idx+1]=184; d[idx+2]=166; d[idx+3]=255; }
+    }
+  }
+  ctx.putImageData(img, 0, 0);
+  return off;
+}
+
+function drawArenaFrame(canvas, map, frame, cachedOff, apiCenter = null) {
+  canvas._arena = {map, frame, cachedOff, apiCenter};
+  resizeCanvas(canvas);
+  const ctx = canvas.getContext('2d');
+  ctx.imageSmoothingEnabled = false;
+  ctx.fillStyle = '#111827';
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  if (!map || !frame) return;
+
+  const off = cachedOff || makeGridOffscreen(map);
+  const vw = map.width, vh = map.height;
+  const hud = canvas.parentElement.querySelector('.legend');
+  const height = Math.max(1, canvas.height - (hud ? hud.offsetHeight + 10 : 0));
+  // Keep a wide-area view so movement/progress is visible instead of only the
+  // currently occupied part of the arena.
+  const view = mapViews.get(canvas) || {zoom: 1.2, panX: 0, panY: 0};
+  const globalLive = canvas === liveCanvas;
+  const center = apiCenter?.map((coordinate, axis) =>
+    coordinate - (axis === 0 ? (map.off_x ?? 0) : (map.off_y ?? 0)));
+  const radius = globalLive && center ? map.radius || 0 : 0;
+  const left = radius ? Math.min(0, center[0] - radius) : 0;
+  const top = radius ? Math.min(0, center[1] - radius) : 0;
+  const right = radius ? Math.max(vw, center[0] + radius + 1) : vw;
+  const bottom = radius ? Math.max(vh, center[1] + radius + 1) : vh;
+  const focusTeam = frame.focusTeam || (frame.teams && frame.teams[0] && frame.teams[0].id);
+  const focusMice = (frame.mice || []).filter(m => !focusTeam || m.team === focusTeam);
+  const avg = (key, fallback) => focusMice.length
+    ? focusMice.reduce((sum, m) => sum + Number(m[key] || 0), 0) / focusMice.length
+    : fallback;
+  const xs = focusMice.map(m => Number(m.x)), ys = focusMice.map(m => Number(m.y));
+  // Fit the whole accumulated explored contour as well as the current mice;
+  // otherwise camera-follow leaves previously seen corridors outside the view.
+  let minSeenX = vw, maxSeenX = 0, minSeenY = vh, maxSeenY = 0;
+  for (let y = 0; !globalLive && y < vh; y++) for (let x = 0; x < vw; x++) {
+    if (map.grid[y][x] > 0) { minSeenX = Math.min(minSeenX, x); maxSeenX = Math.max(maxSeenX, x); minSeenY = Math.min(minSeenY, y); maxSeenY = Math.max(maxSeenY, y); }
+  }
+  const allX = xs.concat(minSeenX < vw ? [minSeenX, maxSeenX] : []);
+  const allY = ys.concat(minSeenY < vh ? [minSeenY, maxSeenY] : []);
+  const spanX = allX.length ? Math.max(...allX) - Math.min(...allX) : 0;
+  const spanY = allY.length ? Math.max(...allY) - Math.min(...allY) : 0;
+  const fitScale = globalLive
+    ? Math.min(14, canvas.width / (right - left + 24), height / (bottom - top + 24))
+    : Math.min(14, canvas.width / (spanX + 24), height / (spanY + 24));
+  const scale = fitScale * (globalLive ? view.zoom : Math.min(1.0, view.zoom / 1.2));
+  const viewW = canvas.width / scale, viewH = height / scale;
+  const clampCamera = (value, size, view) => view >= size ? size / 2 : Math.max(view / 2, Math.min(size - view / 2, value));
+  const camX = globalLive ? (left + right) / 2 : clampCamera(avg('x', vw / 2) + view.panX, vw, viewW);
+  const camY = globalLive ? (top + bottom) / 2 : clampCamera(avg('y', vh / 2) + view.panY, vh, viewH);
+  const ox = canvas.width / 2 - camX * scale;
+  const oy = height / 2 - camY * scale;
+
+  // Draw the full arena into the camera's world coordinate system; the canvas
+  // clips the parts outside the current mouse-centered viewport.
+  ctx.drawImage(off, 0, 0, vw, vh, ox, oy, vw * scale, vh * scale);
+
+  const tx = x => ox + (x + 0.5) * scale;
+  const ty = y => oy + (y + 0.5) * scale;
+  if (radius) {
+    ctx.strokeStyle = '#64748b';
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    ctx.arc(tx(center[0]), ty(center[1]), radius * scale, 0, Math.PI * 2);
+    ctx.stroke();
+  }
+
+  // Organizer API center estimate (server stream). Draw it above the arena
+  // entities so the target remains visible while the squad advances.
+  if (Array.isArray(apiCenter) && apiCenter.length >= 2) {
+    const cx = tx(center[0]), cy = ty(center[1]);
+    const r = Math.max(7, scale * 0.9);
+    ctx.save();
+    ctx.strokeStyle = '#f97316';
+    ctx.fillStyle = 'rgba(249,115,22,0.16)';
+    ctx.lineWidth = Math.max(2, scale * 0.18);
+    ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(cx - r - 3, cy); ctx.lineTo(cx + r + 3, cy);
+    ctx.moveTo(cx, cy - r - 3); ctx.lineTo(cx, cy + r + 3); ctx.stroke();
+    ctx.font = 'bold 12px sans-serif';
+    ctx.fillStyle = '#fb923c';
+    ctx.fillText('CENTER', cx + r + 5, cy - r - 3);
+    ctx.restore();
+  }
+
+  // Highlight current FOV cells if provided (live server stream!)
+  if (frame.fov_cells) {
+    ctx.fillStyle = 'rgba(56,189,248,0.09)';
+    for (const c of frame.fov_cells) {
+      ctx.fillRect(ox + c[0] * scale, oy + c[1] * scale, scale, scale);
+    }
+  }
+
+  // Traps
+  for (const tr of (frame.traps || [])) {
+    const [x, y, kind, cd] = tr;
+    ctx.fillStyle = cd > 0 ? 'rgba(168,85,247,0.2)' : (kind === 0 ? 'rgba(168,85,247,0.8)' : 'rgba(56,189,248,0.65)');
+    ctx.fillRect(ox + (x + 0.15) * scale, oy + (y + 0.15) * scale, scale * 0.7, scale * 0.7);
+  }
+
+  // Coins
+  ctx.fillStyle = '#facc15';
+  for (const c of (frame.coins || [])) {
+    ctx.beginPath();
+    ctx.arc(tx(c[0]), ty(c[1]), Math.max(1.8, scale * 0.34), 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  // Cheese & Bags & Equip
+  ctx.fillStyle = '#fde047';
+  for (const c of (frame.cheese || [])) {
+    const s = Math.max(2, scale * 0.45);
+    ctx.fillRect(tx(c[0]) - s/2, ty(c[1]) - s/2, s, s);
+  }
+  const drawEq = (arr, col) => {
+    ctx.fillStyle = col;
+    for (const p of (arr || [])) {
+      const s = Math.max(2.5, scale * 0.55);
+      ctx.fillRect(tx(p[0]) - s/2, ty(p[1]) - s/2, s, s);
+    }
+  };
+  drawEq(frame.boots, '#22c55e');
+  drawEq(frame.belts, '#4ade80');
+  drawEq(frame.armors, '#60a5fa');
+  drawEq(frame.caps, '#c084fc');
+  for (const b of (frame.bags || [])) {
+    ctx.fillStyle = '#f59e0b';
+    ctx.beginPath(); ctx.arc(tx(b[0]), ty(b[1]), Math.max(2.5, scale * 0.44), 0, Math.PI * 2); ctx.fill();
+  }
+
+  // Planned paths (live stream)
+  if (frame.cmd_paths) {
+    ctx.strokeStyle = 'rgba(34,197,94,0.85)';
+    ctx.lineWidth = Math.max(1.5, scale * 0.2);
+    for (const pts of frame.cmd_paths) {
+      if (pts.length < 2) continue;
+      ctx.beginPath();
+      ctx.moveTo(tx(pts[0][0]), ty(pts[0][1]));
+      for (let i = 1; i < pts.length; i++) ctx.lineTo(tx(pts[i][0]), ty(pts[i][1]));
+      ctx.stroke();
+    }
+  }
+
+  // Rolling balls
+  for (const b of (frame.balls || [])) {
+    const [bx, by, bf, act] = b;
+    const x1 = tx(bx), y1 = ty(by);
+    const x2 = tx(bx + DIR_DX[bf] * 4), y2 = ty(by + DIR_DY[bf] * 4);
+    ctx.strokeStyle = act ? 'rgba(251,146,60,0.9)' : 'rgba(148,163,184,0.35)';
+    ctx.lineWidth = Math.max(1.5, scale * 0.25);
+    ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
+    ctx.fillStyle = act ? '#fb923c' : '#64748b';
+    ctx.beginPath(); ctx.arc(x1, y1, Math.max(2.5, scale * 0.42), 0, Math.PI * 2); ctx.fill();
+  }
+
+  for (const m of (frame.mice || [])) {
+    const isFocus = m.team === focusTeam;
+    const col = isFocus ? '#38bdf8' : '#ff365e';
+    const cx = tx(m.x), cy = ty(m.y);
+    const rad = Math.max(3, scale * (isFocus ? 0.56 : 0.45));
+    if (!isFocus) {
+      const r = Math.max(6, rad + 1);
+      ctx.beginPath();
+      ctx.moveTo(cx, cy - r);
+      ctx.lineTo(cx + r, cy);
+      ctx.lineTo(cx, cy + r);
+      ctx.lineTo(cx - r, cy);
+      ctx.closePath();
+      ctx.fillStyle = col;
+      ctx.fill();
+      ctx.strokeStyle = '#fff';
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+      continue;
+    }
+    ctx.fillStyle = col;
+    ctx.beginPath(); ctx.arc(cx, cy, rad, 0, Math.PI * 2); ctx.fill();
+    if (isFocus) {
+      ctx.strokeStyle = m.coins > 0 ? '#facc15' : '#ffffff';
+      ctx.lineWidth = Math.max(1.2, scale * 0.16);
+      ctx.stroke();
+    }
+    ctx.strokeStyle = '#ffffff';
+    ctx.lineWidth = Math.max(1.2, scale * 0.18);
+    ctx.beginPath();
+    ctx.moveTo(cx, cy);
+    ctx.lineTo(cx + DIR_DX[m.f] * rad * 1.2, cy + DIR_DY[m.f] * rad * 1.2);
+    ctx.stroke();
+  }
+}
+
+function drawMLChart(ml) {
+  const c = mlChart;
+  const legend = document.getElementById('ml-legend');
+  legend.replaceChildren();
+  const r = c.getBoundingClientRect();
+  if (c.width !== Math.floor(r.width)) c.width = Math.max(120, Math.floor(r.width));
+  c.height = Math.max(32, Math.floor(r.height));
+  const ctx = c.getContext('2d');
+  ctx.fillStyle = '#090d16';
+  ctx.fillRect(0, 0, c.width, c.height);
+
+  const bc = ml.bc_history || [];
+  const ppo = ml.ppo_history || [];
+  const parsed = (ml.logs || []).map(line => {
+    const n = key => { const m = line.match(new RegExp(key + '=\\s*([-+]?\\d*\\.?\\d+)')); return m ? Number(m[1]) : null; };
+    return {vloss:n('vloss'), ppo_kl:n('ppo_kl'), aux_kl:n('aux_kl')};
+  }).filter(x => x.vloss != null);
+
+  if (!bc.length && !ppo.length) {
+    ctx.fillStyle = '#64748b';
+    ctx.font = '11px monospace';
+    ctx.fillText('Ожидание метрик BC', 10, 46);
+    return;
+  }
+  const plot = (arr, key, color, label) => {
+    if (arr.length < 2) return;
+    const vals = arr.map(x => Number(x[key] ?? 0));
+    const mn = Math.min(...vals), mx = Math.max(...vals);
+    const span = Math.max(1e-6, mx - mn);
+    ctx.strokeStyle = color; ctx.lineWidth = 1.8;
+    ctx.beginPath();
+    vals.forEach((v, i) => {
+      const px = 6 + (i / (vals.length - 1)) * (c.width - 12);
+      const py = c.height - 10 - ((v - mn) / span) * (c.height - 24);
+      if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+    });
+    ctx.stroke();
+    const item = document.createElement('span');
+    item.style.color = color;
+    item.textContent = `━ ${label}: ${vals.at(-1).toFixed(3)}`;
+    legend.append(item);
+  };
+  if (mlChartMode === 'loss' && parsed.length) {
+    plot(parsed, 'vloss', '#60a5fa', 'Value loss', 12);
+    plot(parsed, 'ppo_kl', '#fbbf24', 'PPO KL', 26);
+    plot(parsed, 'aux_kl', '#34d399', 'Aux KL', 40);
+    plot(ppo, 'mean_score', '#f59e0b', 'Score', 54);
+    const q = parsed[parsed.length - 1];
+    document.getElementById('ml-current').textContent = `vloss: ${q.vloss.toFixed(3)}   ppo_kl: ${(q.ppo_kl ?? 0).toFixed(4)}   aux_kl: ${(q.aux_kl ?? 0).toFixed(4)}`;
+  } else if (ppo.length) {
+    plot(ppo, 'mean_score', '#f59e0b', 'PPO score', 12);
+    plot(ppo, 'winrate', '#22c55e', 'PPO win%', 26);
+    plot(ppo, 'self_copy', '#60a5fa', 'Self-copy', 40);
+    const q = ppo[ppo.length - 1];
+    document.getElementById('ml-current').textContent = `score: ${Number(q.mean_score).toFixed(1)}   win: ${Number(q.winrate).toFixed(1)}%   update: ${q.upd}`;
+  } else {
+    plot(bc, 'val_loss', '#38bdf8', 'BC val_loss', 12);
+    plot(bc, 'acc', '#22c55e', 'BC acc', 24);
+  }
+
+}
+
+async function pollBC() {
+  const title = document.getElementById('bc-match');
+  const source = document.getElementById('bc-source');
+  const status = document.getElementById('sim-turn');
+  const actions = document.getElementById('bc-actions');
+  try {
+    const read = async url => {
+      const r = await fetch(url, {cache:'no-store', signal: AbortSignal.timeout(3500)});
+      if (!r.ok) throw Error();
+      return r.json();
+    };
+    const state = await read('/api/bc_live');
+    if (!state.frame || Date.now()/1000 - state.time > 20) throw Error();
+    if (bcMatch !== state.match || bcFocus !== state.focus) {
+      bcMatch = state.match;
+      bcFocus = state.focus;
+      bcMap = null;
+    }
+    if (state.map && (bcMap?.turn !== state.turn || bcMap?.off_x !== state.map.off_x || bcMap?.off_y !== state.map.off_y)) {
+      bcMap = {...state.map, turn: state.turn};
+      bcBackground = makeGridOffscreen(bcMap);
+    }
+    if (!bcMap) {
+      const incoming = await read('/api/replay?file=' + encodeURIComponent(state.map_file));
+      if (incoming.match !== state.match) return;
+      bcMap = incoming.map;
+      bcBackground = makeGridOffscreen(bcMap);
+    }
+    source.textContent = state.source === 'league' ? 'BC · локальная лига' : 'BC · текущий тест';
+    title.textContent = state.variant + ' · seed ' + state.seed + ' · ' + bcMap.width + '×' + bcMap.height + (bcMap.explored_cells != null ? ' · Разведано клеток: ' + bcMap.explored_cells : '');
+    status.textContent = 'Ход ' + state.turn + '/' + state.maxTurns + ' · Очки ' + state.score
+      + (state.focus ? ' · ' + state.focus : '')
+      + ' · Врагов в поле зрения: ' + state.frame.mice.filter(m => m.team !== state.frame.focusTeam).length;
+    const kinds = {path:'движение', target:'рывок', heal:'лечение', facing:'поворот', wait:'ожидание'};
+    const events = (state.trap_events || []).map(e => e.type === 'teleport' ? 'телепорт' : e.type === 'hatch' ? 'люк' : 'шар');
+    actions.textContent = [...events, ...state.actions.map(a => a.id.split('-').pop() + ' ' + kinds[a.kind] +
+      (a.value == null ? '' : ' ' + a.value) + (a.fallback ? ' (подстраховка)' : ''))].join('   ·   ') || 'Ожидание респавна';
+    drawArenaFrame(simCanvas, bcMap, state.frame, bcBackground);
+  } catch {
+    source.textContent = 'BC · локальная игра';
+    title.textContent = 'Ждём свежий кадр';
+    status.textContent = '';
+    actions.textContent = '';
+    simCanvas.getContext('2d').clearRect(0,0,simCanvas.width,simCanvas.height);
+  } finally {
+    setTimeout(pollBC, 300);
+  }
+}
+
+function renderServerLive(d) {
+  const hasFrame = Boolean(d?.frame && d?.map);
+  const age = d?.ts ? Math.max(0, Date.now()/1000 - d.ts) : Infinity;
+  const runnerAge = (Date.now() - Date.parse(runnerStatus.updated_at)) / 1000;
+  const recentStatus = runnerAge < 90 ? runnerStatus.state : '';
+  const playing = recentStatus === 'playing' || recentStatus?.startsWith('LIVE ');
+  const fresh = hasFrame && d.active && age <= 20 && !streamError;
+  const idle = !streamError && !hasFrame && age <= 90 && (d?.finished_round || (d?.next_round && recentStatus === 'watching_schedule'));
+  const timeStr = hasFrame ? new Date(d.ts*1000).toLocaleTimeString('ru-RU', {timeZone:'Europe/Moscow'}) + ' МСК' : '';
+  const status = fresh ? 'LIVE · ' + d.round_name : idle ? (d.finished_round ? 'Раунд завершён' : 'Между раундами')
+    : streamError ? 'Нет связи с панелью' : recentStatus === 'server_unreachable' ? 'Нет связи с игровым API'
+    : hasFrame ? 'Нет новых кадров' : playing ? 'Раунд идёт · ждём кадр арены' : 'Проверяем арену';
+  const header = document.getElementById('hdr-round');
+  header.textContent = status;
+  header.className = 'pill ' + (fresh ? 'live' : 'wait');
+  const ov = document.getElementById('waitingOverlay');
+  const hud = document.getElementById('live-hud');
+  ov.classList.toggle('snapshot', hasFrame);
+  ov.style.display = fresh ? 'none' : 'flex';
+  ov.querySelector('.waiting-badge').textContent = hasFrame ? 'Последний кадр · ' + timeStr : status;
+  document.getElementById('waitingText').textContent = idle ? (d.finished_round || d.next_round)
+    : (recentStatus === 'server_unreachable' ? runnerStatus.next_round : 'Ждём данные от игрового API');
+  hud.style.display = hasFrame ? 'flex' : 'none';
+  document.getElementById('live-title').textContent = hasFrame
+    ? d.round_name + ' · ' + d.exp_id : 'Серверная арена';
+  document.getElementById('live-meta').textContent = hasFrame
+    ? (fresh ? 'LIVE' : 'Архив') + ' · T=' + d.turn + ' · ' + d.think_ms + ' мс' : status;
+  document.getElementById('mouse-source').textContent = fresh ? 'Мыши отряда · LIVE' : hasFrame ? 'Мыши на ' + timeStr : 'Мыши отряда';
+  if (!hasFrame) {
+    liveCanvas._arena = null;
+    liveCanvas.getContext('2d').clearRect(0, 0, liveCanvas.width, liveCanvas.height);
+    document.getElementById('live-mice-tbody').replaceChildren();
+    document.getElementById('live-center-info').textContent = '';
+    document.getElementById('server-state-box').textContent = status;
+    return;
+  }
+  const liveKey = `${d.round_id}:${d.turn}`;
+  if (liveKey !== liveMapKey || !liveBackground) {
+    liveMapKey = liveKey;
+    liveBackground = makeGridOffscreen(d.map, true);
+  }
+  drawArenaFrame(liveCanvas, d.map, d.frame, liveBackground, d.center_est);
+  const liveMice = (d.frame.mice || []).filter(m => !d.frame.focusTeam || m.team === d.frame.focusTeam);
+  const center = Array.isArray(d.center_est) ? d.center_est : null;
+  if (center && liveMice.length) {
+    const mx = liveMice.reduce((s, m) => s + Number(m.x || 0), 0) / liveMice.length;
+    const my = liveMice.reduce((s, m) => s + Number(m.y || 0), 0) / liveMice.length;
+    const dist = Math.hypot(mx + (d.map.off_x ?? 0) - center[0], my + (d.map.off_y ?? 0) - center[1]);
+    document.getElementById('live-distance').textContent = `До центра: ${dist.toFixed(1)} кл.`;
+  } else {
+    document.getElementById('live-distance').textContent = 'До центра: —';
+  }
+  document.getElementById('lh-turn').textContent = d.turn;
+  document.getElementById('lh-score').textContent = d.est_score ?? 0;
+  document.getElementById('lh-mice').textContent = (d.own_mice || []).length;
+  document.getElementById('lh-enemies').textContent = d.enemies_count ?? 0;
+  document.getElementById('lh-exp').textContent = (d.map.explored_cells ?? d.explored ?? 0) + ' · ' + d.map.width + '×' + d.map.height;
+  document.getElementById('lh-ms').textContent = `${d.think_ms}ms`;
+  document.getElementById('lh-http').textContent = d.move_http ?? '-';
+  document.getElementById('live-center-info').textContent = `center_est=${JSON.stringify(d.center_est)} | exits=${d.exits_known}`;
+
+  const moveById = {};
+  for (const mv of (d.moves || [])) moveById[mv.mouseId] = mv;
+
+  document.getElementById('live-mice-tbody').innerHTML = (d.own_mice || []).map(m => {
+    const eq = m.equipment || {};
+    const pk = m.pocket || {};
+    const eqStr = `${eq.boots?'B':''}${eq.belt?'P':''}${eq.armor?'A':''}${eq.cap?'C':''}` || '-';
+    const mv = moveById[m.id];
+    const mvStr = mv ? `${mv.steps}/${mv.requested}:${mv.reason||'ok'}` : '-';
+    const hpCol = m.hp > 60 ? '#22c55e' : (m.hp > 30 ? '#facc15' : '#ef4444');
+    return `<tr>
+      <td style="color:var(--accent)">${m.id.slice(0,6)}</td>
+      <td>${m.position[0]},${m.position[1]}</td>
+      <td><span class="hp-bar"><span class="hp-fill" style="width:${m.hp}%;background:${hpCol}"></span></span> ${m.hp}</td>
+      <td style="color:var(--gold)">${pk.coins||0}</td>
+      <td>${pk.cheese||0}</td>
+      <td style="color:var(--green)">${eqStr}</td>
+      <td style="color:${mv && mv.reason ? 'var(--orange)' : 'var(--green)'}">${mvStr}</td>
+    </tr>`;
+  }).join('') || '<tr><td colspan="7" style="color:var(--muted)">Ожидание респавна отряда (5 ходов)...</td></tr>';
+
+  document.getElementById('server-state-box').textContent = JSON.stringify({
+    round: d.round_name,
+    roundId: d.round_id,
+    turnNo: d.turn,
+    nextTurnIn: d.next_turn_in,
+    think_ms: d.think_ms,
+    move_http: d.move_http,
+    move_errors: d.move_errors,
+    visible_cells: d.vis_cells_count,
+    visible_walls: d.vis_walls_count,
+    coins_in_mem: d.coins_mem,
+    bags_in_mem: d.bags_mem,
+    forbidden_spawns: d.forbidden_count,
+    y_up_sign: d.y_up_sign,
+    enemies_visible: d.enemies_count,
+    trap_events: d.trap_events,
+  }, null, 2);
+}
+
+async function pollLiveServer() {
+  try {
+    const res = await fetch('/api/server_live');
+    if (!res.ok) throw Error();
+    liveData = await res.json();
+    streamError = false;
+  } catch {
+    streamError = true;
+  } finally {
+    renderServerLive(liveData);
+    setTimeout(pollLiveServer, 900);
+  }
+}
+
+const expView = document.getElementById('exp-view');
+let participantStatus;
+expView.addEventListener('change', () => renderParticipants(participantStatus));
+
+function renderParticipants(st) {
+  participantStatus = st;
+  const registry = st.experiments || [];
+  const matches = st.bc_training_matches || [];
+  const current = st.bc_test_participants || {};
+  const sources = new Map([
+    ['training', matches[0]], ['test', current], ['registry', registry],
+    ...matches.map(group => [group.test, group]),
+  ]);
+  const selected = expView.value || (st.ml_metrics?.stage === 'bc_v2_collecting' || matches.length ? 'training' : 'test');
+  const options = [['training', 'Последний сбор BC'], ['test', 'Текущий тест'],
+    ['registry', 'Реестр экспериментов'], ...matches.map(group => [group.test, group.test])];
+  if (expView.options.length !== options.length ||
+      options.some(([key], i) => expView.options[i].value !== key)) {
+    expView.replaceChildren(...options.map(([key, label]) => new Option(label, key)));
+  }
+  expView.value = sources.has(selected) ? selected : 'training';
+  const data = sources.get(expView.value) || {};
+  const showRegistry = expView.value === 'registry';
+  const rows = showRegistry ? [...registry].reverse().map(e => [
+    e.exp_id, e.algo_type, e.sim_mean_score || '—', e.sim_winrate ? e.sim_winrate + '%' : '—', e.status
+  ]) : (data.participants || []).map(team => [
+    team.rank, team.team_id.split('_')[0], team.policy, team.role, team.score, team.kills, team.losses
+  ]);
+  const headings = showRegistry ? ['Версия', 'Алгоритм', 'Очки', 'Победы', 'Статус']
+    : ['Место', 'Команда', 'Стратегия', 'Роль', 'Очки', 'Убийства', 'Потери'];
+  const buildRow = (values, tag) => {
+    const row = document.createElement('tr');
+    for (const value of values) {
+      const cell = document.createElement(tag);
+      cell.textContent = value;
+      row.append(cell);
+    }
+    return row;
+  };
+  document.getElementById('exp-head').replaceChildren(buildRow(headings, 'th'));
+  document.getElementById('exp-tbody').replaceChildren(...rows.map(row => buildRow(row, 'td')));
+  document.getElementById('exp-count').textContent = showRegistry
+    ? registry.length + ' экспериментов'
+    : data.test ? data.test + ' · ход ' + data.turn + ' · команд ' + rows.length : 'Ожидание матча';
+}
+
+async function pollStatus() {
+  try {
+    const res = await fetch('/api/status');
+    const st = await res.json();
+
+    const av = st.active_version || {};
+    document.getElementById('hdr-active').textContent = `Active: ${av.exp_id || 'none'} (${av.archetype || '-'})`;
+    const g = st.gpu || {};
+    document.getElementById('hdr-gpu').textContent = `RTX 4080: ${g.util}% | ${g.mem_used}/${g.mem_total} MB | ${g.temp}°C`;
+    runnerStatus = st.runner_status || {};
+
+    const result = st.round_result || {};
+    const stats = st.stats_status || {};
+    const isFinal = String(result.final).toLowerCase() === 'true';
+    const isMixed = String(result.mixed).toLowerCase() === 'true';
+    const resultParts = result.round ? [
+      result.round, 'Место по правилам ' + result.round_rank, 'Очки ' + result.round_points,
+      'Убийства ' + result.round_kills, isFinal ? 'итог' : 'промежуточный снимок',
+    ] : ['Нет результата команды'];
+    if (result.website_rank && result.website_rank !== result.round_rank) {
+      resultParts.push('место на сайте ' + result.website_rank);
+    }
+    if (isMixed) resultParts.push('общий для нескольких моделей');
+    if (Number(result.unattributed_turns) > 0) {
+      resultParts.push('Команды вне лога раннера минимум в ' + result.unattributed_turns + ' ходах');
+    }
+    if (stats.attempted_at && (Date.now() - Date.parse(stats.attempted_at)) / 1000 > 2 * stats.poll_seconds + 20) {
+      resultParts.push('сборщик давно не обновлялся');
+    }
+    if (stats.status === 'unavailable') resultParts.push('нет связи со статистикой');
+    const snapshotTime = result.fetched_at || (stats.realm === result.round ? stats.cached_file_at : null);
+    if (snapshotTime) {
+      const prefix = result.fetched_at ? 'снимок ' : 'архив записан ';
+      resultParts.push(prefix + new Date(snapshotTime).toLocaleTimeString('ru-RU', {timeZone:'Europe/Moscow'}) + ' МСК');
+    }
+    const resultEl = document.getElementById('round-result');
+    resultEl.textContent = resultParts.join(' · ');
+    resultEl.title = stats.reason || '';
+    const ml = st.ml_metrics || {};
+    const stages = {bc_v2_collecting:'сбор данных', bc_v2_training:'обучение',
+      bc_v2_ready:'завершено', bc_failed:'ошибка', rl_v3_async_running:'PPO Giga v3'};
+    const stage = [ml.run || 'BC', stages[ml.stage] || 'последний запуск'].join(' · ');
+    document.getElementById('hdr-ml').textContent = stage;
+    document.getElementById('ml-stage').textContent = stage;
+    document.getElementById('ml-stage').title = ml.updated_at
+      ? new Date(typeof ml.updated_at === 'number' ? 1000 * ml.updated_at : ml.updated_at)
+          .toLocaleString('ru-RU', {timeZone:'Europe/Moscow'}) + ' МСК' : '';
+    drawMLChart(ml);
+    renderParticipants(st);
+
+  } catch (e) {}
+}
+
+pollBC();
+pollStatus();
+pollLiveServer();
+setInterval(pollStatus, 2500);
+
+
+</script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "exp_id": "exp_065_boots_rescue",
+  "version_id": "exp_065_boots_rescue",
+  "archetype": "waypoint_scout",
+  "params": {
+    "boots_first": true,
+    "avoid_ball_impact_turns": 45,
+    "wounded_supply_search": true
+  },
+  "balance": {
+    "base_speed": 8,
+    "base_dash_range": 11,
+    "from_round": "dats-escape-test-49"
+  },
+  "description": "В первую очередь ищет ботинки. Раненый носитель без сыра и кепки идёт к обнаруженному сыру с учётом уже пройденных клеток и недавних попаданий шаров."
+}

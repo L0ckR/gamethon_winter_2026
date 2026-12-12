@@ -1,0 +1,26 @@
+{
+  "exp_id": "exp_045_beam_budget",
+  "parent_id": "exp_044_fight_value",
+  "archetype": "cuda_squad_beam",
+  "params": {
+    "ckpt": "experiments/exp_042_arena_return/current.pt",
+    "cuda_search_width": 1024,
+    "beam_roots": 12,
+    "beam_guard": 2,
+    "stall_recall": true,
+    "cover_attack": true,
+    "avoid_loops": true,
+    "fight_model": "experiments/exp_044_fight_value/model.json",
+    "cuda_search_depth": 6
+  },
+  "device": "NVIDIA GeForce RTX 4080 SUPER",
+  "seeds": [
+    451101,
+    451102,
+    451103,
+    451104
+  ],
+  "turns": 900,
+  "teams": 25,
+  "replay_seed": 451101
+}

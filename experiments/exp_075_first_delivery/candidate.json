@@ -1,0 +1,25 @@
+{
+  "exp_id": "exp_075_first_delivery",
+  "version_id": "exp_075_first_delivery",
+  "archetype": "waypoint_scout",
+  "params": {
+    "boots_first": true,
+    "avoid_ball_impact_turns": 45,
+    "wounded_supply_search": true,
+    "caps_second": true,
+    "caps_lead": true,
+    "cap_frontiers_only": true,
+    "group_explore_turns": 180,
+    "rejoin_safe_suffix": true,
+    "delivery_stall_turns": 14,
+    "first_delivery_retry_budget": 300,
+    "retry_protect_healthy": true,
+    "retry_pair_grace": 16
+  },
+  "balance": {
+    "base_speed": 8,
+    "base_dash_range": 11,
+    "from_round": "dats-escape-test-49"
+  },
+  "description": "До первой доставки можно отозвать одну или двух далёких мышей при затяжной остановке. На новую попытку оставляем 300 ходов; учитываем запас сыра, здоровье и недавнее движение."
+}

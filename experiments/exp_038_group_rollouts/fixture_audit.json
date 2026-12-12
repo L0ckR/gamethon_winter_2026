@@ -1,0 +1,62 @@
+{
+  "delivery_train": {
+    "groups": 256,
+    "maze_seeds": 256,
+    "scored_branches": 512,
+    "families": {
+      "visible_coin_to_delayed_exit": 256
+    },
+    "distinct_policy_inputs": 256,
+    "cross_split_duplicate_inputs": 0
+  },
+  "delivery_val": {
+    "groups": 64,
+    "maze_seeds": 64,
+    "scored_branches": 128,
+    "families": {
+      "visible_coin_to_delayed_exit": 64
+    },
+    "distinct_policy_inputs": 64,
+    "cross_split_duplicate_inputs": 0
+  },
+  "delivery_test": {
+    "groups": 64,
+    "maze_seeds": 64,
+    "scored_branches": 128,
+    "families": {
+      "visible_coin_to_delayed_exit": 64
+    },
+    "distinct_policy_inputs": 64,
+    "cross_split_duplicate_inputs": 0
+  },
+  "contest_train": {
+    "groups": 128,
+    "maze_seeds": 128,
+    "scored_branches": 512,
+    "families": {
+      "two_agents_same_boots": 128
+    },
+    "distinct_policy_inputs": 128,
+    "cross_split_duplicate_inputs": 0
+  },
+  "contest_val": {
+    "groups": 32,
+    "maze_seeds": 32,
+    "scored_branches": 128,
+    "families": {
+      "two_agents_same_boots": 32
+    },
+    "distinct_policy_inputs": 31,
+    "cross_split_duplicate_inputs": 0
+  },
+  "contest_test": {
+    "groups": 32,
+    "maze_seeds": 32,
+    "scored_branches": 128,
+    "families": {
+      "two_agents_same_boots": 32
+    },
+    "distinct_policy_inputs": 32,
+    "cross_split_duplicate_inputs": 0
+  }
+}

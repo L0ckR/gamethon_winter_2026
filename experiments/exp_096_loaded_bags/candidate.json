@@ -1,0 +1,12 @@
+{
+  "exp_id": "exp_096_loaded_bags",
+  "version_id": "exp_096_loaded_bags",
+  "archetype": "go_loaded_bags",
+  "params": {},
+  "balance": {
+    "base_speed": 8,
+    "base_dash_range": 11,
+    "from_round": "dats-escape-test-49"
+  },
+  "description": "Закрытый мешок не получает бонуса цели у полного носителя с HP ≤ 50 без кепки."
+}

@@ -1,0 +1,413 @@
+{
+  "exp_id": "exp_016_hydra_pure",
+  "archetype": "hydra_pack_pure",
+  "description": "HydraBreaker Pure: zero-trap outer-ring pack (cohesion=7) + 5-on-1 focus-fire + zero-death heal",
+  "params": {},
+  "metrics": {
+    "mean_score": 10.3,
+    "p50_score": 9,
+    "winrate": 0.0,
+    "avg_expeditions": 2.83,
+    "avg_losses": 13.5,
+    "avg_kills": 10.0,
+    "turn_ms": 0.49
+  },
+  "per_seed": [
+    {
+      "seed": 301,
+      "score": 4,
+      "rank": 6,
+      "won": 0,
+      "kills": 6,
+      "losses": 6,
+      "expeditions": 2,
+      "turn_ms": 0.4095840312373866,
+      "standings": [
+        {
+          "team_id": "opp4_wave_sync_beam",
+          "score": 801,
+          "kills": 6,
+          "losses": 25,
+          "steps": 4792,
+          "expeditions": 9,
+          "rank": 1
+        },
+        {
+          "team_id": "opp1_assassin_pack",
+          "score": 708,
+          "kills": 6,
+          "losses": 27,
+          "steps": 4694,
+          "expeditions": 9,
+          "rank": 2
+        },
+        {
+          "team_id": "opp0_centralized_squad",
+          "score": 404,
+          "kills": 0,
+          "losses": 25,
+          "steps": 3798,
+          "expeditions": 9,
+          "rank": 3
+        },
+        {
+          "team_id": "opp2_center_camper_ganker",
+          "score": 345,
+          "kills": 6,
+          "losses": 40,
+          "steps": 4096,
+          "expeditions": 11,
+          "rank": 4
+        },
+        {
+          "team_id": "opp3_tank_survivor",
+          "score": 254,
+          "kills": 1,
+          "losses": 30,
+          "steps": 3490,
+          "expeditions": 7,
+          "rank": 5
+        },
+        {
+          "team_id": "cand_hydra_pack_pure",
+          "score": 4,
+          "kills": 6,
+          "losses": 6,
+          "steps": 4610,
+          "expeditions": 2,
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "seed": 302,
+      "score": 13,
+      "rank": 6,
+      "won": 0,
+      "kills": 14,
+      "losses": 13,
+      "expeditions": 2,
+      "turn_ms": 0.6649624906259533,
+      "standings": [
+        {
+          "team_id": "opp0_centralized_squad",
+          "score": 628,
+          "kills": 16,
+          "losses": 51,
+          "steps": 8625,
+          "expeditions": 9,
+          "rank": 1
+        },
+        {
+          "team_id": "opp2_center_camper_ganker",
+          "score": 268,
+          "kills": 15,
+          "losses": 49,
+          "steps": 7211,
+          "expeditions": 7,
+          "rank": 2
+        },
+        {
+          "team_id": "opp4_wave_sync_beam",
+          "score": 208,
+          "kills": 12,
+          "losses": 49,
+          "steps": 6772,
+          "expeditions": 6,
+          "rank": 3
+        },
+        {
+          "team_id": "opp3_tank_survivor",
+          "score": 199,
+          "kills": 6,
+          "losses": 35,
+          "steps": 6328,
+          "expeditions": 5,
+          "rank": 4
+        },
+        {
+          "team_id": "opp1_assassin_pack",
+          "score": 183,
+          "kills": 3,
+          "losses": 39,
+          "steps": 6345,
+          "expeditions": 5,
+          "rank": 5
+        },
+        {
+          "team_id": "cand_hydra_pack_pure",
+          "score": 13,
+          "kills": 14,
+          "losses": 13,
+          "steps": 5279,
+          "expeditions": 2,
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "seed": 303,
+      "score": 5,
+      "rank": 6,
+      "won": 0,
+      "kills": 8,
+      "losses": 19,
+      "expeditions": 4,
+      "turn_ms": 0.41982742502852943,
+      "standings": [
+        {
+          "team_id": "opp0_centralized_squad",
+          "score": 477,
+          "kills": 5,
+          "losses": 28,
+          "steps": 3280,
+          "expeditions": 9,
+          "rank": 1
+        },
+        {
+          "team_id": "opp2_center_camper_ganker",
+          "score": 182,
+          "kills": 8,
+          "losses": 39,
+          "steps": 3894,
+          "expeditions": 11,
+          "rank": 2
+        },
+        {
+          "team_id": "opp1_assassin_pack",
+          "score": 145,
+          "kills": 8,
+          "losses": 41,
+          "steps": 3644,
+          "expeditions": 10,
+          "rank": 3
+        },
+        {
+          "team_id": "opp3_tank_survivor",
+          "score": 109,
+          "kills": 1,
+          "losses": 28,
+          "steps": 3134,
+          "expeditions": 7,
+          "rank": 4
+        },
+        {
+          "team_id": "opp4_wave_sync_beam",
+          "score": 100,
+          "kills": 5,
+          "losses": 40,
+          "steps": 3258,
+          "expeditions": 9,
+          "rank": 5
+        },
+        {
+          "team_id": "cand_hydra_pack_pure",
+          "score": 5,
+          "kills": 8,
+          "losses": 19,
+          "steps": 3878,
+          "expeditions": 4,
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "seed": 304,
+      "score": 9,
+      "rank": 6,
+      "won": 0,
+      "kills": 11,
+      "losses": 20,
+      "expeditions": 3,
+      "turn_ms": 0.5707217343740467,
+      "standings": [
+        {
+          "team_id": "opp0_centralized_squad",
+          "score": 364,
+          "kills": 19,
+          "losses": 37,
+          "steps": 5845,
+          "expeditions": 6,
+          "rank": 1
+        },
+        {
+          "team_id": "opp1_assassin_pack",
+          "score": 269,
+          "kills": 17,
+          "losses": 63,
+          "steps": 5837,
+          "expeditions": 8,
+          "rank": 2
+        },
+        {
+          "team_id": "opp4_wave_sync_beam",
+          "score": 160,
+          "kills": 19,
+          "losses": 68,
+          "steps": 5995,
+          "expeditions": 9,
+          "rank": 3
+        },
+        {
+          "team_id": "opp3_tank_survivor",
+          "score": 117,
+          "kills": 10,
+          "losses": 29,
+          "steps": 5158,
+          "expeditions": 4,
+          "rank": 4
+        },
+        {
+          "team_id": "opp2_center_camper_ganker",
+          "score": 84,
+          "kills": 11,
+          "losses": 66,
+          "steps": 5159,
+          "expeditions": 9,
+          "rank": 5
+        },
+        {
+          "team_id": "cand_hydra_pack_pure",
+          "score": 9,
+          "kills": 11,
+          "losses": 20,
+          "steps": 4972,
+          "expeditions": 3,
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "seed": 305,
+      "score": 24,
+      "rank": 6,
+      "won": 0,
+      "kills": 12,
+      "losses": 15,
+      "expeditions": 4,
+      "turn_ms": 0.45270425935370895,
+      "standings": [
+        {
+          "team_id": "opp3_tank_survivor",
+          "score": 542,
+          "kills": 8,
+          "losses": 19,
+          "steps": 3754,
+          "expeditions": 7,
+          "rank": 1
+        },
+        {
+          "team_id": "opp0_centralized_squad",
+          "score": 377,
+          "kills": 9,
+          "losses": 28,
+          "steps": 4235,
+          "expeditions": 11,
+          "rank": 2
+        },
+        {
+          "team_id": "opp1_assassin_pack",
+          "score": 333,
+          "kills": 8,
+          "losses": 33,
+          "steps": 3632,
+          "expeditions": 10,
+          "rank": 3
+        },
+        {
+          "team_id": "opp4_wave_sync_beam",
+          "score": 250,
+          "kills": 7,
+          "losses": 43,
+          "steps": 4359,
+          "expeditions": 10,
+          "rank": 4
+        },
+        {
+          "team_id": "opp2_center_camper_ganker",
+          "score": 171,
+          "kills": 6,
+          "losses": 35,
+          "steps": 3825,
+          "expeditions": 12,
+          "rank": 5
+        },
+        {
+          "team_id": "cand_hydra_pack_pure",
+          "score": 24,
+          "kills": 12,
+          "losses": 15,
+          "steps": 4186,
+          "expeditions": 4,
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "seed": 306,
+      "score": 7,
+      "rank": 6,
+      "won": 0,
+      "kills": 9,
+      "losses": 8,
+      "expeditions": 2,
+      "turn_ms": 0.440032799994583,
+      "standings": [
+        {
+          "team_id": "opp0_centralized_squad",
+          "score": 748,
+          "kills": 5,
+          "losses": 20,
+          "steps": 3734,
+          "expeditions": 9,
+          "rank": 1
+        },
+        {
+          "team_id": "opp4_wave_sync_beam",
+          "score": 594,
+          "kills": 7,
+          "losses": 28,
+          "steps": 4088,
+          "expeditions": 8,
+          "rank": 2
+        },
+        {
+          "team_id": "opp1_assassin_pack",
+          "score": 426,
+          "kills": 8,
+          "losses": 31,
+          "steps": 4526,
+          "expeditions": 8,
+          "rank": 3
+        },
+        {
+          "team_id": "opp2_center_camper_ganker",
+          "score": 320,
+          "kills": 6,
+          "losses": 33,
+          "steps": 4262,
+          "expeditions": 10,
+          "rank": 4
+        },
+        {
+          "team_id": "opp3_tank_survivor",
+          "score": 126,
+          "kills": 6,
+          "losses": 30,
+          "steps": 4052,
+          "expeditions": 7,
+          "rank": 5
+        },
+        {
+          "team_id": "cand_hydra_pack_pure",
+          "score": 7,
+          "kills": 9,
+          "losses": 8,
+          "steps": 4180,
+          "expeditions": 2,
+          "rank": 6
+        }
+      ]
+    }
+  ]
+}

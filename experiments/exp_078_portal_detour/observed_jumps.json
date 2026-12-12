@@ -1,0 +1,1938 @@
+[
+  {
+    "round": 49,
+    "turn": 15,
+    "entrance": [
+      253,
+      747
+    ],
+    "landing": [
+      257,
+      740
+    ],
+    "direct": 8.06,
+    "known_walk": 15,
+    "inward": 8.04,
+    "coins": 0
+  },
+  {
+    "round": 49,
+    "turn": 22,
+    "entrance": [
+      264,
+      735
+    ],
+    "landing": [
+      263,
+      726
+    ],
+    "direct": 9.06,
+    "known_walk": null,
+    "inward": 7.75,
+    "coins": 0
+  },
+  {
+    "round": 49,
+    "turn": 28,
+    "entrance": [
+      263,
+      742
+    ],
+    "landing": [
+      257,
+      736
+    ],
+    "direct": 8.49,
+    "known_walk": 12,
+    "inward": 2.94,
+    "coins": 0
+  },
+  {
+    "round": 49,
+    "turn": 119,
+    "entrance": [
+      292,
+      584
+    ],
+    "landing": [
+      287,
+      576
+    ],
+    "direct": 9.43,
+    "known_walk": 13,
+    "inward": 3.58,
+    "coins": 1
+  },
+  {
+    "round": 49,
+    "turn": 181,
+    "entrance": [
+      340,
+      539
+    ],
+    "landing": [
+      347,
+      532
+    ],
+    "direct": 9.9,
+    "known_walk": 270,
+    "inward": 9.49,
+    "coins": 3
+  },
+  {
+    "round": 49,
+    "turn": 342,
+    "entrance": [
+      447,
+      48
+    ],
+    "landing": [
+      456,
+      49
+    ],
+    "direct": 9.06,
+    "known_walk": 62,
+    "inward": -0.01,
+    "coins": 0
+  },
+  {
+    "round": 49,
+    "turn": 344,
+    "entrance": [
+      471,
+      48
+    ],
+    "landing": [
+      472,
+      47
+    ],
+    "direct": 1.41,
+    "known_walk": 2,
+    "inward": -1.15,
+    "coins": 0
+  },
+  {
+    "round": 49,
+    "turn": 371,
+    "entrance": [
+      436,
+      68
+    ],
+    "landing": [
+      436,
+      67
+    ],
+    "direct": 1.0,
+    "known_walk": 1,
+    "inward": -1.0,
+    "coins": 0
+  },
+  {
+    "round": 49,
+    "turn": 416,
+    "entrance": [
+      43,
+      407
+    ],
+    "landing": [
+      44,
+      412
+    ],
+    "direct": 5.1,
+    "known_walk": 6,
+    "inward": 1.02,
+    "coins": 0
+  },
+  {
+    "round": 49,
+    "turn": 420,
+    "entrance": [
+      68,
+      435
+    ],
+    "landing": [
+      68,
+      434
+    ],
+    "direct": 1.0,
+    "known_walk": 1,
+    "inward": 0.07,
+    "coins": 0
+  },
+  {
+    "round": 49,
+    "turn": 420,
+    "entrance": [
+      61,
+      399
+    ],
+    "landing": [
+      59,
+      399
+    ],
+    "direct": 2.0,
+    "known_walk": 2,
+    "inward": -2.0,
+    "coins": 0
+  },
+  {
+    "round": 49,
+    "turn": 422,
+    "entrance": [
+      71,
+      399
+    ],
+    "landing": [
+      64,
+      392
+    ],
+    "direct": 9.9,
+    "known_walk": null,
+    "inward": -7.31,
+    "coins": 0
+  },
+  {
+    "round": 49,
+    "turn": 424,
+    "entrance": [
+      68,
+      389
+    ],
+    "landing": [
+      69,
+      395
+    ],
+    "direct": 6.08,
+    "known_walk": null,
+    "inward": 1.33,
+    "coins": 0
+  },
+  {
+    "round": 49,
+    "turn": 437,
+    "entrance": [
+      89,
+      432
+    ],
+    "landing": [
+      83,
+      430
+    ],
+    "direct": 6.32,
+    "known_walk": 8,
+    "inward": -5.87,
+    "coins": 0
+  },
+  {
+    "round": 49,
+    "turn": 442,
+    "entrance": [
+      60,
+      426
+    ],
+    "landing": [
+      61,
+      419
+    ],
+    "direct": 7.07,
+    "known_walk": 12,
+    "inward": 1.23,
+    "coins": 0
+  },
+  {
+    "round": 49,
+    "turn": 456,
+    "entrance": [
+      115,
+      444
+    ],
+    "landing": [
+      110,
+      443
+    ],
+    "direct": 5.1,
+    "known_walk": 6,
+    "inward": -4.86,
+    "coins": 0
+  },
+  {
+    "round": 49,
+    "turn": 465,
+    "entrance": [
+      49,
+      444
+    ],
+    "landing": [
+      43,
+      440
+    ],
+    "direct": 7.21,
+    "known_walk": 30,
+    "inward": -5.64,
+    "coins": 0
+  },
+  {
+    "round": 49,
+    "turn": 469,
+    "entrance": [
+      48,
+      448
+    ],
+    "landing": [
+      47,
+      443
+    ],
+    "direct": 5.1,
+    "known_walk": 6,
+    "inward": -0.52,
+    "coins": 0
+  },
+  {
+    "round": 49,
+    "turn": 560,
+    "entrance": [
+      232,
+      409
+    ],
+    "landing": [
+      227,
+      403
+    ],
+    "direct": 7.81,
+    "known_walk": 11,
+    "inward": -5.16,
+    "coins": 5
+  },
+  {
+    "round": 49,
+    "turn": 571,
+    "entrance": [
+      236,
+      418
+    ],
+    "landing": [
+      234,
+      423
+    ],
+    "direct": 5.39,
+    "known_walk": null,
+    "inward": -2.27,
+    "coins": 5
+  },
+  {
+    "round": 49,
+    "turn": 596,
+    "entrance": [
+      263,
+      71
+    ],
+    "landing": [
+      256,
+      76
+    ],
+    "direct": 8.6,
+    "known_walk": null,
+    "inward": 1.69,
+    "coins": 0
+  },
+  {
+    "round": 49,
+    "turn": 597,
+    "entrance": [
+      265,
+      75
+    ],
+    "landing": [
+      271,
+      75
+    ],
+    "direct": 6.0,
+    "known_walk": 6,
+    "inward": 2.35,
+    "coins": 0
+  },
+  {
+    "round": 49,
+    "turn": 607,
+    "entrance": [
+      288,
+      99
+    ],
+    "landing": [
+      292,
+      91
+    ],
+    "direct": 8.94,
+    "known_walk": 34,
+    "inward": -6.04,
+    "coins": 0
+  },
+  {
+    "round": 49,
+    "turn": 691,
+    "entrance": [
+      784,
+      453
+    ],
+    "landing": [
+      778,
+      451
+    ],
+    "direct": 6.32,
+    "known_walk": null,
+    "inward": 6.18,
+    "coins": 0
+  },
+  {
+    "round": 49,
+    "turn": 699,
+    "entrance": [
+      777,
+      460
+    ],
+    "landing": [
+      771,
+      460
+    ],
+    "direct": 6.0,
+    "known_walk": 6,
+    "inward": 5.95,
+    "coins": 0
+  },
+  {
+    "round": 49,
+    "turn": 699,
+    "entrance": [
+      782,
+      459
+    ],
+    "landing": [
+      775,
+      454
+    ],
+    "direct": 8.6,
+    "known_walk": null,
+    "inward": 7.56,
+    "coins": 0
+  },
+  {
+    "round": 49,
+    "turn": 777,
+    "entrance": [
+      735,
+      424
+    ],
+    "landing": [
+      732,
+      423
+    ],
+    "direct": 3.16,
+    "known_walk": 4,
+    "inward": 3.04,
+    "coins": 0
+  },
+  {
+    "round": 49,
+    "turn": 827,
+    "entrance": [
+      205,
+      728
+    ],
+    "landing": [
+      207,
+      735
+    ],
+    "direct": 7.28,
+    "known_walk": 9,
+    "inward": -4.82,
+    "coins": 0
+  },
+  {
+    "round": 49,
+    "turn": 858,
+    "entrance": [
+      231,
+      673
+    ],
+    "landing": [
+      223,
+      672
+    ],
+    "direct": 8.06,
+    "known_walk": 21,
+    "inward": -3.79,
+    "coins": 0
+  },
+  {
+    "round": 49,
+    "turn": 880,
+    "entrance": [
+      254,
+      587
+    ],
+    "landing": [
+      252,
+      587
+    ],
+    "direct": 2.0,
+    "known_walk": 2,
+    "inward": -1.34,
+    "coins": 1
+  },
+  {
+    "round": 50,
+    "turn": 27,
+    "entrance": [
+      633,
+      128
+    ],
+    "landing": [
+      639,
+      123
+    ],
+    "direct": 7.81,
+    "known_walk": 11,
+    "inward": -7.64,
+    "coins": 1
+  },
+  {
+    "round": 50,
+    "turn": 28,
+    "entrance": [
+      635,
+      134
+    ],
+    "landing": [
+      637,
+      140
+    ],
+    "direct": 6.32,
+    "known_walk": null,
+    "inward": 3.37,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 40,
+    "entrance": [
+      612,
+      140
+    ],
+    "landing": [
+      608,
+      132
+    ],
+    "direct": 8.94,
+    "known_walk": 18,
+    "inward": -4.14,
+    "coins": 1
+  },
+  {
+    "round": 50,
+    "turn": 41,
+    "entrance": [
+      637,
+      144
+    ],
+    "landing": [
+      631,
+      149
+    ],
+    "direct": 7.81,
+    "known_walk": null,
+    "inward": 7.69,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 52,
+    "entrance": [
+      599,
+      190
+    ],
+    "landing": [
+      596,
+      183
+    ],
+    "direct": 7.62,
+    "known_walk": 10,
+    "inward": -3.47,
+    "coins": 1
+  },
+  {
+    "round": 50,
+    "turn": 71,
+    "entrance": [
+      604,
+      212
+    ],
+    "landing": [
+      605,
+      204
+    ],
+    "direct": 8.06,
+    "known_walk": null,
+    "inward": -6.48,
+    "coins": 2
+  },
+  {
+    "round": 50,
+    "turn": 101,
+    "entrance": [
+      708,
+      240
+    ],
+    "landing": [
+      702,
+      247
+    ],
+    "direct": 9.22,
+    "known_walk": 203,
+    "inward": 8.68,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 106,
+    "entrance": [
+      708,
+      240
+    ],
+    "landing": [
+      702,
+      247
+    ],
+    "direct": 9.22,
+    "known_walk": 203,
+    "inward": 8.68,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 107,
+    "entrance": [
+      690,
+      240
+    ],
+    "landing": [
+      682,
+      239
+    ],
+    "direct": 8.06,
+    "known_walk": null,
+    "inward": 6.26,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 115,
+    "entrance": [
+      671,
+      248
+    ],
+    "landing": [
+      674,
+      247
+    ],
+    "direct": 3.16,
+    "known_walk": 4,
+    "inward": -3.07,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 115,
+    "entrance": [
+      708,
+      256
+    ],
+    "landing": [
+      712,
+      260
+    ],
+    "direct": 5.66,
+    "known_walk": null,
+    "inward": -1.74,
+    "coins": 1
+  },
+  {
+    "round": 50,
+    "turn": 136,
+    "entrance": [
+      655,
+      257
+    ],
+    "landing": [
+      664,
+      256
+    ],
+    "direct": 9.06,
+    "known_walk": 10,
+    "inward": -8.17,
+    "coins": 1
+  },
+  {
+    "round": 50,
+    "turn": 144,
+    "entrance": [
+      643,
+      261
+    ],
+    "landing": [
+      634,
+      260
+    ],
+    "direct": 9.06,
+    "known_walk": 18,
+    "inward": 6.95,
+    "coins": 1
+  },
+  {
+    "round": 50,
+    "turn": 147,
+    "entrance": [
+      636,
+      255
+    ],
+    "landing": [
+      639,
+      246
+    ],
+    "direct": 9.49,
+    "known_walk": null,
+    "inward": -7.65,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 162,
+    "entrance": [
+      711,
+      276
+    ],
+    "landing": [
+      717,
+      271
+    ],
+    "direct": 7.81,
+    "known_walk": 11,
+    "inward": -7.53,
+    "coins": 1
+  },
+  {
+    "round": 50,
+    "turn": 180,
+    "entrance": [
+      693,
+      295
+    ],
+    "landing": [
+      690,
+      287
+    ],
+    "direct": 8.54,
+    "known_walk": null,
+    "inward": -0.39,
+    "coins": 1
+  },
+  {
+    "round": 50,
+    "turn": 233,
+    "entrance": [
+      636,
+      304
+    ],
+    "landing": [
+      628,
+      306
+    ],
+    "direct": 8.25,
+    "known_walk": null,
+    "inward": 8.08,
+    "coins": 1
+  },
+  {
+    "round": 50,
+    "turn": 253,
+    "entrance": [
+      613,
+      315
+    ],
+    "landing": [
+      615,
+      306
+    ],
+    "direct": 9.22,
+    "known_walk": 19,
+    "inward": -5.78,
+    "coins": 5
+  },
+  {
+    "round": 50,
+    "turn": 262,
+    "entrance": [
+      595,
+      319
+    ],
+    "landing": [
+      603,
+      319
+    ],
+    "direct": 8.0,
+    "known_walk": 8,
+    "inward": -7.19,
+    "coins": 5
+  },
+  {
+    "round": 50,
+    "turn": 264,
+    "entrance": [
+      595,
+      322
+    ],
+    "landing": [
+      591,
+      324
+    ],
+    "direct": 4.47,
+    "known_walk": null,
+    "inward": 4.47,
+    "coins": 5
+  },
+  {
+    "round": 50,
+    "turn": 326,
+    "entrance": [
+      695,
+      559
+    ],
+    "landing": [
+      699,
+      559
+    ],
+    "direct": 4.0,
+    "known_walk": null,
+    "inward": -3.55,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 353,
+    "entrance": [
+      649,
+      539
+    ],
+    "landing": [
+      640,
+      540
+    ],
+    "direct": 9.06,
+    "known_walk": null,
+    "inward": 7.4,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 363,
+    "entrance": [
+      642,
+      507
+    ],
+    "landing": [
+      652,
+      507
+    ],
+    "direct": 10.0,
+    "known_walk": null,
+    "inward": -9.26,
+    "coins": 2
+  },
+  {
+    "round": 50,
+    "turn": 365,
+    "entrance": [
+      649,
+      539
+    ],
+    "landing": [
+      650,
+      534
+    ],
+    "direct": 5.1,
+    "known_walk": 8,
+    "inward": 1.44,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 366,
+    "entrance": [
+      651,
+      534
+    ],
+    "landing": [
+      650,
+      537
+    ],
+    "direct": 3.16,
+    "known_walk": 4,
+    "inward": -0.5,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 378,
+    "entrance": [
+      642,
+      507
+    ],
+    "landing": [
+      647,
+      502
+    ],
+    "direct": 7.07,
+    "known_walk": null,
+    "inward": -2.78,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 383,
+    "entrance": [
+      613,
+      527
+    ],
+    "landing": [
+      617,
+      528
+    ],
+    "direct": 4.12,
+    "known_walk": 5,
+    "inward": -3.97,
+    "coins": 3
+  },
+  {
+    "round": 50,
+    "turn": 426,
+    "entrance": [
+      139,
+      616
+    ],
+    "landing": [
+      146,
+      618
+    ],
+    "direct": 7.28,
+    "known_walk": null,
+    "inward": 4.34,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 434,
+    "entrance": [
+      138,
+      599
+    ],
+    "landing": [
+      140,
+      592
+    ],
+    "direct": 7.28,
+    "known_walk": null,
+    "inward": 5.58,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 458,
+    "entrance": [
+      186,
+      583
+    ],
+    "landing": [
+      182,
+      592
+    ],
+    "direct": 9.85,
+    "known_walk": null,
+    "inward": -8.68,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 461,
+    "entrance": [
+      196,
+      588
+    ],
+    "landing": [
+      201,
+      591
+    ],
+    "direct": 5.83,
+    "known_walk": null,
+    "inward": 1.9,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 526,
+    "entrance": [
+      111,
+      596
+    ],
+    "landing": [
+      107,
+      601
+    ],
+    "direct": 6.4,
+    "known_walk": 9,
+    "inward": -6.04,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 534,
+    "entrance": [
+      128,
+      597
+    ],
+    "landing": [
+      136,
+      592
+    ],
+    "direct": 9.43,
+    "known_walk": 207,
+    "inward": 9.43,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 545,
+    "entrance": [
+      202,
+      619
+    ],
+    "landing": [
+      202,
+      628
+    ],
+    "direct": 9.0,
+    "known_walk": 13,
+    "inward": -6.42,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 547,
+    "entrance": [
+      204,
+      614
+    ],
+    "landing": [
+      200,
+      623
+    ],
+    "direct": 9.85,
+    "known_walk": 13,
+    "inward": -9.18,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 556,
+    "entrance": [
+      149,
+      559
+    ],
+    "landing": [
+      140,
+      558
+    ],
+    "direct": 9.06,
+    "known_walk": 10,
+    "inward": -7.39,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 612,
+    "entrance": [
+      87,
+      407
+    ],
+    "landing": [
+      89,
+      416
+    ],
+    "direct": 9.22,
+    "known_walk": null,
+    "inward": 1.99,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 671,
+    "entrance": [
+      508,
+      101
+    ],
+    "landing": [
+      500,
+      100
+    ],
+    "direct": 8.06,
+    "known_walk": null,
+    "inward": 1.34,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 673,
+    "entrance": [
+      497,
+      100
+    ],
+    "landing": [
+      496,
+      94
+    ],
+    "direct": 6.08,
+    "known_walk": null,
+    "inward": -5.53,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 690,
+    "entrance": [
+      470,
+      96
+    ],
+    "landing": [
+      468,
+      89
+    ],
+    "direct": 7.28,
+    "known_walk": null,
+    "inward": -6.53,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 707,
+    "entrance": [
+      416,
+      788
+    ],
+    "landing": [
+      423,
+      795
+    ],
+    "direct": 9.9,
+    "known_walk": 14,
+    "inward": -7.15,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 732,
+    "entrance": [
+      435,
+      727
+    ],
+    "landing": [
+      428,
+      731
+    ],
+    "direct": 8.06,
+    "known_walk": 11,
+    "inward": -3.54,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 747,
+    "entrance": [
+      396,
+      786
+    ],
+    "landing": [
+      388,
+      791
+    ],
+    "direct": 9.43,
+    "known_walk": null,
+    "inward": -5.4,
+    "coins": 2
+  },
+  {
+    "round": 50,
+    "turn": 797,
+    "entrance": [
+      407,
+      643
+    ],
+    "landing": [
+      404,
+      648
+    ],
+    "direct": 5.83,
+    "known_walk": 8,
+    "inward": -5.07,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 799,
+    "entrance": [
+      406,
+      639
+    ],
+    "landing": [
+      401,
+      631
+    ],
+    "direct": 9.43,
+    "known_walk": null,
+    "inward": 7.83,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 825,
+    "entrance": [
+      428,
+      593
+    ],
+    "landing": [
+      421,
+      587
+    ],
+    "direct": 9.22,
+    "known_walk": 17,
+    "inward": 6.51,
+    "coins": 0
+  },
+  {
+    "round": 50,
+    "turn": 893,
+    "entrance": [
+      763,
+      566
+    ],
+    "landing": [
+      771,
+      567
+    ],
+    "direct": 8.06,
+    "known_walk": 41,
+    "inward": -7.73,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 52,
+    "entrance": [
+      655,
+      145
+    ],
+    "landing": [
+      650,
+      147
+    ],
+    "direct": 5.39,
+    "known_walk": 9,
+    "inward": 4.85,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 184,
+    "entrance": [
+      575,
+      257
+    ],
+    "landing": [
+      572,
+      259
+    ],
+    "direct": 3.61,
+    "known_walk": 7,
+    "inward": 3.56,
+    "coins": 1
+  },
+  {
+    "round": 51,
+    "turn": 196,
+    "entrance": [
+      579,
+      249
+    ],
+    "landing": [
+      576,
+      255
+    ],
+    "direct": 6.71,
+    "known_walk": 27,
+    "inward": 6.31,
+    "coins": 2
+  },
+  {
+    "round": 51,
+    "turn": 215,
+    "entrance": [
+      579,
+      249
+    ],
+    "landing": [
+      576,
+      248
+    ],
+    "direct": 3.16,
+    "known_walk": 4,
+    "inward": 1.45,
+    "coins": 2
+  },
+  {
+    "round": 51,
+    "turn": 225,
+    "entrance": [
+      572,
+      250
+    ],
+    "landing": [
+      572,
+      252
+    ],
+    "direct": 2.0,
+    "known_walk": 2,
+    "inward": 1.41,
+    "coins": 2
+  },
+  {
+    "round": 51,
+    "turn": 288,
+    "entrance": [
+      566,
+      228
+    ],
+    "landing": [
+      560,
+      232
+    ],
+    "direct": 7.21,
+    "known_walk": null,
+    "inward": 6.92,
+    "coins": 2
+  },
+  {
+    "round": 51,
+    "turn": 341,
+    "entrance": [
+      575,
+      232
+    ],
+    "landing": [
+      576,
+      227
+    ],
+    "direct": 5.1,
+    "known_walk": 6,
+    "inward": -4.38,
+    "coins": 1
+  },
+  {
+    "round": 51,
+    "turn": 402,
+    "entrance": [
+      575,
+      735
+    ],
+    "landing": [
+      579,
+      728
+    ],
+    "direct": 8.06,
+    "known_walk": 153,
+    "inward": 4.38,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 429,
+    "entrance": [
+      566,
+      743
+    ],
+    "landing": [
+      563,
+      750
+    ],
+    "direct": 7.62,
+    "known_walk": 12,
+    "inward": -5.12,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 432,
+    "entrance": [
+      601,
+      723
+    ],
+    "landing": [
+      595,
+      715
+    ],
+    "direct": 10.0,
+    "known_walk": 34,
+    "inward": 9.95,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 439,
+    "entrance": [
+      599,
+      692
+    ],
+    "landing": [
+      607,
+      697
+    ],
+    "direct": 9.43,
+    "known_walk": null,
+    "inward": -8.63,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 454,
+    "entrance": [
+      571,
+      721
+    ],
+    "landing": [
+      567,
+      721
+    ],
+    "direct": 4.0,
+    "known_walk": 8,
+    "inward": 1.82,
+    "coins": 1
+  },
+  {
+    "round": 51,
+    "turn": 480,
+    "entrance": [
+      578,
+      676
+    ],
+    "landing": [
+      579,
+      667
+    ],
+    "direct": 9.06,
+    "known_walk": null,
+    "inward": 7.03,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 537,
+    "entrance": [
+      431,
+      739
+    ],
+    "landing": [
+      428,
+      742
+    ],
+    "direct": 4.24,
+    "known_walk": null,
+    "inward": -2.83,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 555,
+    "entrance": [
+      418,
+      747
+    ],
+    "landing": [
+      419,
+      738
+    ],
+    "direct": 9.06,
+    "known_walk": 10,
+    "inward": 8.98,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 597,
+    "entrance": [
+      464,
+      759
+    ],
+    "landing": [
+      467,
+      756
+    ],
+    "direct": 4.24,
+    "known_walk": null,
+    "inward": 2.5,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 614,
+    "entrance": [
+      316,
+      766
+    ],
+    "landing": [
+      324,
+      771
+    ],
+    "direct": 9.43,
+    "known_walk": 13,
+    "inward": -2.87,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 640,
+    "entrance": [
+      320,
+      693
+    ],
+    "landing": [
+      328,
+      691
+    ],
+    "direct": 8.25,
+    "known_walk": 10,
+    "inward": 4.28,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 641,
+    "entrance": [
+      319,
+      684
+    ],
+    "landing": [
+      321,
+      692
+    ],
+    "direct": 8.25,
+    "known_walk": 10,
+    "inward": -6.98,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 648,
+    "entrance": [
+      314,
+      743
+    ],
+    "landing": [
+      318,
+      748
+    ],
+    "direct": 6.4,
+    "known_walk": 11,
+    "inward": -3.72,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 662,
+    "entrance": [
+      344,
+      683
+    ],
+    "landing": [
+      346,
+      677
+    ],
+    "direct": 6.32,
+    "known_walk": null,
+    "inward": 6.3,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 697,
+    "entrance": [
+      312,
+      667
+    ],
+    "landing": [
+      307,
+      669
+    ],
+    "direct": 5.39,
+    "known_walk": 7,
+    "inward": -3.7,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 707,
+    "entrance": [
+      337,
+      655
+    ],
+    "landing": [
+      335,
+      652
+    ],
+    "direct": 3.61,
+    "known_walk": 9,
+    "inward": 2.28,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 710,
+    "entrance": [
+      340,
+      654
+    ],
+    "landing": [
+      345,
+      655
+    ],
+    "direct": 5.1,
+    "known_walk": 6,
+    "inward": 0.39,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 722,
+    "entrance": [
+      346,
+      651
+    ],
+    "landing": [
+      344,
+      647
+    ],
+    "direct": 4.47,
+    "known_walk": 6,
+    "inward": 3.32,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 798,
+    "entrance": [
+      401,
+      736
+    ],
+    "landing": [
+      407,
+      736
+    ],
+    "direct": 6.0,
+    "known_walk": 6,
+    "inward": 0.13,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 801,
+    "entrance": [
+      402,
+      723
+    ],
+    "landing": [
+      400,
+      724
+    ],
+    "direct": 2.24,
+    "known_walk": 3,
+    "inward": -1.06,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 807,
+    "entrance": [
+      400,
+      707
+    ],
+    "landing": [
+      395,
+      710
+    ],
+    "direct": 5.83,
+    "known_walk": 10,
+    "inward": -3.22,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 812,
+    "entrance": [
+      388,
+      691
+    ],
+    "landing": [
+      382,
+      687
+    ],
+    "direct": 7.21,
+    "known_walk": 10,
+    "inward": 3.42,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 818,
+    "entrance": [
+      395,
+      704
+    ],
+    "landing": [
+      392,
+      696
+    ],
+    "direct": 8.54,
+    "known_walk": 11,
+    "inward": 7.8,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 820,
+    "entrance": [
+      375,
+      683
+    ],
+    "landing": [
+      380,
+      688
+    ],
+    "direct": 7.07,
+    "known_walk": 10,
+    "inward": -4.36,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 820,
+    "entrance": [
+      387,
+      688
+    ],
+    "landing": [
+      386,
+      688
+    ],
+    "direct": 1.0,
+    "known_walk": 1,
+    "inward": -0.09,
+    "coins": 0
+  },
+  {
+    "round": 51,
+    "turn": 849,
+    "entrance": [
+      396,
+      689
+    ],
+    "landing": [
+      388,
+      689
+    ],
+    "direct": 8.0,
+    "known_walk": 12,
+    "inward": -0.55,
+    "coins": 1
+  },
+  {
+    "round": 51,
+    "turn": 889,
+    "entrance": [
+      416,
+      619
+    ],
+    "landing": [
+      419,
+      611
+    ],
+    "direct": 8.54,
+    "known_walk": null,
+    "inward": 7.9,
+    "coins": 1
+  },
+  {
+    "round": 52,
+    "turn": 29,
+    "entrance": [
+      776,
+      442
+    ],
+    "landing": [
+      781,
+      435
+    ],
+    "direct": 8.6,
+    "known_walk": null,
+    "inward": -4.46,
+    "coins": 0
+  },
+  {
+    "round": 52,
+    "turn": 42,
+    "entrance": [
+      779,
+      460
+    ],
+    "landing": [
+      777,
+      466
+    ],
+    "direct": 6.32,
+    "known_walk": 114,
+    "inward": 1.14,
+    "coins": 0
+  },
+  {
+    "round": 52,
+    "turn": 42,
+    "entrance": [
+      759,
+      447
+    ],
+    "landing": [
+      754,
+      439
+    ],
+    "direct": 9.43,
+    "known_walk": null,
+    "inward": 5.72,
+    "coins": 0
+  },
+  {
+    "round": 52,
+    "turn": 136,
+    "entrance": [
+      709,
+      463
+    ],
+    "landing": [
+      716,
+      468
+    ],
+    "direct": 8.6,
+    "known_walk": 24,
+    "inward": -7.78,
+    "coins": 1
+  },
+  {
+    "round": 52,
+    "turn": 175,
+    "entrance": [
+      289,
+      763
+    ],
+    "landing": [
+      281,
+      757
+    ],
+    "direct": 10.0,
+    "known_walk": null,
+    "inward": 2.93,
+    "coins": 0
+  },
+  {
+    "round": 52,
+    "turn": 198,
+    "entrance": [
+      289,
+      763
+    ],
+    "landing": [
+      292,
+      768
+    ],
+    "direct": 5.83,
+    "known_walk": 40,
+    "inward": -3.77,
+    "coins": 0
+  },
+  {
+    "round": 52,
+    "turn": 205,
+    "entrance": [
+      352,
+      743
+    ],
+    "landing": [
+      347,
+      744
+    ],
+    "direct": 5.1,
+    "known_walk": null,
+    "inward": -1.89,
+    "coins": 0
+  },
+  {
+    "round": 52,
+    "turn": 271,
+    "entrance": [
+      329,
+      92
+    ],
+    "landing": [
+      331,
+      99
+    ],
+    "direct": 7.28,
+    "known_walk": null,
+    "inward": 7.28,
+    "coins": 0
+  },
+  {
+    "round": 52,
+    "turn": 311,
+    "entrance": [
+      332,
+      169
+    ],
+    "landing": [
+      332,
+      172
+    ],
+    "direct": 3.0,
+    "known_walk": 3,
+    "inward": 2.85,
+    "coins": 2
+  },
+  {
+    "round": 52,
+    "turn": 408,
+    "entrance": [
+      671,
+      238
+    ],
+    "landing": [
+      670,
+      243
+    ],
+    "direct": 5.1,
+    "known_walk": 30,
+    "inward": 3.58,
+    "coins": 0
+  }
+]

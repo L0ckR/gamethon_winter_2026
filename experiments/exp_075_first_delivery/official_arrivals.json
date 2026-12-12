@@ -1,0 +1,17 @@
+{
+  "49": {
+    "first_sample": 17,
+    "first_positive": 271,
+    "previous_sample": 226
+  },
+  "50": {
+    "first_sample": 43,
+    "first_positive": 296,
+    "previous_sample": 255
+  },
+  "51": {
+    "first_sample": 27,
+    "first_positive": 281,
+    "previous_sample": 237
+  }
+}

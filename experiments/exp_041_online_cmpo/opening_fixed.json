@@ -1,0 +1,50 @@
+[
+  {
+    "seed": 20390,
+    "scale": "large",
+    "repeat_causes": {
+      "path/border": 1,
+      "heal/ok": 1,
+      "facing/ok": 2,
+      "path/ok": 6,
+      "target/collision": 1
+    },
+    "mouse_turns": 535,
+    "repeat": 11,
+    "stationary": 49,
+    "kills": 1,
+    "attacks": 14
+  },
+  {
+    "seed": 20390,
+    "scale": "server",
+    "repeat_causes": {},
+    "mouse_turns": 434,
+    "repeat": 0,
+    "stationary": 4,
+    "kills": 0,
+    "attacks": 0
+  },
+  {
+    "seed": 20491,
+    "scale": "large",
+    "repeat_causes": {},
+    "mouse_turns": 363,
+    "repeat": 0,
+    "stationary": 13,
+    "kills": 1,
+    "attacks": 12
+  },
+  {
+    "seed": 20491,
+    "scale": "server",
+    "repeat_causes": {
+      "wait/ok": 1
+    },
+    "mouse_turns": 500,
+    "repeat": 1,
+    "stationary": 15,
+    "kills": 0,
+    "attacks": 2
+  }
+]

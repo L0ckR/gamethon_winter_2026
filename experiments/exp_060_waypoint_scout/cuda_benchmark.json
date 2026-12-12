@@ -1,0 +1,809 @@
+{
+  "device": "NVIDIA GeForce RTX 4080 SUPER",
+  "round_id": "18557-a11840",
+  "replayed_frames": 327,
+  "policy": "exp_060 replay on recorded test-48 positions",
+  "calls": {
+    "corridor": 476,
+    "astar": 6
+  },
+  "policy_median_ms": 0.829,
+  "policy_p95_ms": 1.395,
+  "benchmarks": [
+    {
+      "turn": 10,
+      "horizon": 42,
+      "queries": 7,
+      "scenario_maps": 1,
+      "graph_nodes": 558,
+      "mean_reachable": 427.0,
+      "pack_ms": 0.66,
+      "scenario_prep_ms": 0.025,
+      "route_selection_ms": 0.022,
+      "cpu_ms": 0.223,
+      "gpu_ms": 0.299,
+      "gpu_graph_init_ms": 517.8942310012644,
+      "cuda_relaxations": 96,
+      "verified_endpoints": [
+        {
+          "end": [
+            604,
+            735
+          ],
+          "first": [
+            610,
+            743
+          ],
+          "steps": 15
+        },
+        {
+          "end": [
+            604,
+            735
+          ],
+          "first": [
+            609,
+            743
+          ],
+          "steps": 14
+        },
+        {
+          "end": [
+            604,
+            735
+          ],
+          "first": [
+            605,
+            743
+          ],
+          "steps": 10
+        },
+        {
+          "end": [
+            603,
+            740
+          ],
+          "first": [
+            607,
+            746
+          ],
+          "steps": 11
+        },
+        {
+          "end": [
+            603,
+            740
+          ],
+          "first": [
+            604,
+            744
+          ],
+          "steps": 6
+        },
+        {
+          "end": [
+            604,
+            735
+          ],
+          "first": [
+            606,
+            743
+          ],
+          "steps": 11
+        },
+        {
+          "end": [
+            604,
+            735
+          ],
+          "first": [
+            607,
+            743
+          ],
+          "steps": 12
+        }
+      ],
+      "changed_endpoint_or_first_step": 0,
+      "cpu_total_ms": 0.931,
+      "cuda_total_ms": 1.007
+    },
+    {
+      "turn": 10,
+      "horizon": 84,
+      "queries": 7,
+      "scenario_maps": 1,
+      "graph_nodes": 569,
+      "mean_reachable": 427.0,
+      "pack_ms": 0.408,
+      "scenario_prep_ms": 0.014,
+      "route_selection_ms": 0.017,
+      "cpu_ms": 0.235,
+      "gpu_ms": 0.235,
+      "gpu_graph_init_ms": null,
+      "cuda_relaxations": 96,
+      "verified_endpoints": [
+        {
+          "end": [
+            604,
+            735
+          ],
+          "first": [
+            610,
+            743
+          ],
+          "steps": 15
+        },
+        {
+          "end": [
+            604,
+            735
+          ],
+          "first": [
+            609,
+            743
+          ],
+          "steps": 14
+        },
+        {
+          "end": [
+            604,
+            735
+          ],
+          "first": [
+            605,
+            743
+          ],
+          "steps": 10
+        },
+        {
+          "end": [
+            603,
+            740
+          ],
+          "first": [
+            607,
+            746
+          ],
+          "steps": 11
+        },
+        {
+          "end": [
+            603,
+            740
+          ],
+          "first": [
+            604,
+            744
+          ],
+          "steps": 6
+        },
+        {
+          "end": [
+            604,
+            735
+          ],
+          "first": [
+            606,
+            743
+          ],
+          "steps": 11
+        },
+        {
+          "end": [
+            604,
+            735
+          ],
+          "first": [
+            607,
+            743
+          ],
+          "steps": 12
+        }
+      ],
+      "changed_endpoint_or_first_step": 0,
+      "cpu_total_ms": 0.673,
+      "cuda_total_ms": 0.674
+    },
+    {
+      "turn": 10,
+      "horizon": 823,
+      "queries": 7,
+      "scenario_maps": 1,
+      "graph_nodes": 569,
+      "mean_reachable": 427.0,
+      "pack_ms": 0.381,
+      "scenario_prep_ms": 0.012,
+      "route_selection_ms": 0.017,
+      "cpu_ms": 0.232,
+      "gpu_ms": 0.25,
+      "gpu_graph_init_ms": null,
+      "cuda_relaxations": 96,
+      "verified_endpoints": [
+        {
+          "end": [
+            604,
+            735
+          ],
+          "first": [
+            610,
+            743
+          ],
+          "steps": 15
+        },
+        {
+          "end": [
+            604,
+            735
+          ],
+          "first": [
+            609,
+            743
+          ],
+          "steps": 14
+        },
+        {
+          "end": [
+            604,
+            735
+          ],
+          "first": [
+            605,
+            743
+          ],
+          "steps": 10
+        },
+        {
+          "end": [
+            603,
+            740
+          ],
+          "first": [
+            607,
+            746
+          ],
+          "steps": 11
+        },
+        {
+          "end": [
+            603,
+            740
+          ],
+          "first": [
+            604,
+            744
+          ],
+          "steps": 6
+        },
+        {
+          "end": [
+            604,
+            735
+          ],
+          "first": [
+            606,
+            743
+          ],
+          "steps": 11
+        },
+        {
+          "end": [
+            604,
+            735
+          ],
+          "first": [
+            607,
+            743
+          ],
+          "steps": 12
+        }
+      ],
+      "changed_endpoint_or_first_step": 0,
+      "cpu_total_ms": 0.642,
+      "cuda_total_ms": 0.659
+    },
+    {
+      "turn": 125,
+      "horizon": 42,
+      "queries": 2,
+      "scenario_maps": 1,
+      "graph_nodes": 544,
+      "mean_reachable": 322.0,
+      "pack_ms": 0.31,
+      "scenario_prep_ms": 0.012,
+      "route_selection_ms": 0.008,
+      "cpu_ms": 0.046,
+      "gpu_ms": 0.268,
+      "gpu_graph_init_ms": 1.2682170054176822,
+      "cuda_relaxations": 96,
+      "verified_endpoints": [
+        {
+          "end": [
+            541,
+            578
+          ],
+          "first": [
+            541,
+            571
+          ],
+          "steps": 10
+        },
+        {
+          "end": [
+            541,
+            578
+          ],
+          "first": [
+            541,
+            575
+          ],
+          "steps": 6
+        }
+      ],
+      "changed_endpoint_or_first_step": 0,
+      "cpu_total_ms": 0.377,
+      "cuda_total_ms": 0.598
+    },
+    {
+      "turn": 125,
+      "horizon": 84,
+      "queries": 2,
+      "scenario_maps": 1,
+      "graph_nodes": 1002,
+      "mean_reachable": 629.5,
+      "pack_ms": 0.326,
+      "scenario_prep_ms": 0.013,
+      "route_selection_ms": 0.011,
+      "cpu_ms": 0.105,
+      "gpu_ms": 0.31,
+      "gpu_graph_init_ms": null,
+      "cuda_relaxations": 160,
+      "verified_endpoints": [
+        {
+          "end": [
+            541,
+            578
+          ],
+          "first": [
+            541,
+            571
+          ],
+          "steps": 10
+        },
+        {
+          "end": [
+            541,
+            578
+          ],
+          "first": [
+            541,
+            575
+          ],
+          "steps": 6
+        }
+      ],
+      "changed_endpoint_or_first_step": 0,
+      "cpu_total_ms": 0.454,
+      "cuda_total_ms": 0.66
+    },
+    {
+      "turn": 125,
+      "horizon": 823,
+      "queries": 2,
+      "scenario_maps": 1,
+      "graph_nodes": 2673,
+      "mean_reachable": 1974.0,
+      "pack_ms": 0.561,
+      "scenario_prep_ms": 0.013,
+      "route_selection_ms": 0.016,
+      "cpu_ms": 0.365,
+      "gpu_ms": 0.78,
+      "gpu_graph_init_ms": 58.145832997979596,
+      "cuda_relaxations": 352,
+      "verified_endpoints": [
+        {
+          "end": [
+            541,
+            578
+          ],
+          "first": [
+            541,
+            571
+          ],
+          "steps": 10
+        },
+        {
+          "end": [
+            541,
+            578
+          ],
+          "first": [
+            541,
+            575
+          ],
+          "steps": 6
+        }
+      ],
+      "changed_endpoint_or_first_step": 0,
+      "cpu_total_ms": 0.955,
+      "cuda_total_ms": 1.37
+    },
+    {
+      "turn": 208,
+      "horizon": 42,
+      "queries": 2,
+      "scenario_maps": 1,
+      "graph_nodes": 849,
+      "mean_reachable": 579.0,
+      "pack_ms": 0.321,
+      "scenario_prep_ms": 0.013,
+      "route_selection_ms": 0.009,
+      "cpu_ms": 0.107,
+      "gpu_ms": 0.23,
+      "gpu_graph_init_ms": null,
+      "cuda_relaxations": 96,
+      "verified_endpoints": [
+        {
+          "end": [
+            548,
+            561
+          ],
+          "first": [
+            541,
+            602
+          ],
+          "steps": 61
+        },
+        {
+          "end": [
+            536,
+            602
+          ],
+          "first": [
+            543,
+            600
+          ],
+          "steps": 12
+        }
+      ],
+      "changed_endpoint_or_first_step": 0,
+      "cpu_total_ms": 0.449,
+      "cuda_total_ms": 0.573
+    },
+    {
+      "turn": 208,
+      "horizon": 42,
+      "queries": 32,
+      "scenario_maps": 16,
+      "graph_nodes": 849,
+      "mean_reachable": 579.0,
+      "pack_ms": 0.321,
+      "scenario_prep_ms": 0.515,
+      "route_selection_ms": 0.111,
+      "cpu_ms": 1.74,
+      "gpu_ms": 0.348,
+      "gpu_graph_init_ms": 1.1884109990205616,
+      "cuda_relaxations": 96,
+      "verified_endpoints": [
+        {
+          "end": [
+            548,
+            561
+          ],
+          "first": [
+            541,
+            602
+          ],
+          "steps": 61
+        },
+        {
+          "end": [
+            536,
+            602
+          ],
+          "first": [
+            543,
+            600
+          ],
+          "steps": 12
+        }
+      ],
+      "changed_endpoint_or_first_step": 1,
+      "cpu_total_ms": 2.686,
+      "cuda_total_ms": 1.295
+    },
+    {
+      "turn": 208,
+      "horizon": 84,
+      "queries": 2,
+      "scenario_maps": 1,
+      "graph_nodes": 1612,
+      "mean_reachable": 1061.0,
+      "pack_ms": 0.382,
+      "scenario_prep_ms": 0.013,
+      "route_selection_ms": 0.02,
+      "cpu_ms": 0.19,
+      "gpu_ms": 0.422,
+      "gpu_graph_init_ms": 55.57467399921734,
+      "cuda_relaxations": 192,
+      "verified_endpoints": [
+        {
+          "end": [
+            536,
+            602
+          ],
+          "first": [
+            540,
+            603
+          ],
+          "steps": 6
+        },
+        {
+          "end": [
+            536,
+            602
+          ],
+          "first": [
+            543,
+            600
+          ],
+          "steps": 12
+        }
+      ],
+      "changed_endpoint_or_first_step": 0,
+      "cpu_total_ms": 0.605,
+      "cuda_total_ms": 0.837
+    },
+    {
+      "turn": 208,
+      "horizon": 84,
+      "queries": 32,
+      "scenario_maps": 16,
+      "graph_nodes": 1612,
+      "mean_reachable": 1061.0,
+      "pack_ms": 0.382,
+      "scenario_prep_ms": 0.593,
+      "route_selection_ms": 0.193,
+      "cpu_ms": 3.214,
+      "gpu_ms": 0.667,
+      "gpu_graph_init_ms": 2.053561998764053,
+      "cuda_relaxations": 192,
+      "verified_endpoints": [
+        {
+          "end": [
+            536,
+            602
+          ],
+          "first": [
+            540,
+            603
+          ],
+          "steps": 6
+        },
+        {
+          "end": [
+            536,
+            602
+          ],
+          "first": [
+            543,
+            600
+          ],
+          "steps": 12
+        }
+      ],
+      "changed_endpoint_or_first_step": 4,
+      "cpu_total_ms": 4.382,
+      "cuda_total_ms": 1.835
+    },
+    {
+      "turn": 208,
+      "horizon": 823,
+      "queries": 2,
+      "scenario_maps": 1,
+      "graph_nodes": 2774,
+      "mean_reachable": 2087.0,
+      "pack_ms": 0.526,
+      "scenario_prep_ms": 0.013,
+      "route_selection_ms": 0.023,
+      "cpu_ms": 0.392,
+      "gpu_ms": 0.51,
+      "gpu_graph_init_ms": null,
+      "cuda_relaxations": 288,
+      "verified_endpoints": [
+        {
+          "end": [
+            536,
+            602
+          ],
+          "first": [
+            540,
+            603
+          ],
+          "steps": 6
+        },
+        {
+          "end": [
+            536,
+            602
+          ],
+          "first": [
+            543,
+            600
+          ],
+          "steps": 12
+        }
+      ],
+      "changed_endpoint_or_first_step": 0,
+      "cpu_total_ms": 0.954,
+      "cuda_total_ms": 1.072
+    },
+    {
+      "turn": 208,
+      "horizon": 823,
+      "queries": 32,
+      "scenario_maps": 16,
+      "graph_nodes": 2774,
+      "mean_reachable": 2087.0,
+      "pack_ms": 0.526,
+      "scenario_prep_ms": 0.799,
+      "route_selection_ms": 0.31,
+      "cpu_ms": 6.636,
+      "gpu_ms": 1.162,
+      "gpu_graph_init_ms": 1.2100059975637123,
+      "cuda_relaxations": 320,
+      "verified_endpoints": [
+        {
+          "end": [
+            536,
+            602
+          ],
+          "first": [
+            540,
+            603
+          ],
+          "steps": 6
+        },
+        {
+          "end": [
+            536,
+            602
+          ],
+          "first": [
+            543,
+            600
+          ],
+          "steps": 12
+        }
+      ],
+      "changed_endpoint_or_first_step": 4,
+      "cpu_total_ms": 8.27,
+      "cuda_total_ms": 2.796
+    },
+    {
+      "turn": 345,
+      "horizon": 42,
+      "queries": 2,
+      "scenario_maps": 1,
+      "graph_nodes": 1163,
+      "mean_reachable": 713.5,
+      "pack_ms": 0.343,
+      "scenario_prep_ms": 0.014,
+      "route_selection_ms": 0.016,
+      "cpu_ms": 0.135,
+      "gpu_ms": 0.297,
+      "gpu_graph_init_ms": 59.34504099423066,
+      "cuda_relaxations": 128,
+      "verified_endpoints": [
+        {
+          "end": [
+            543,
+            598
+          ],
+          "first": [
+            547,
+            640
+          ],
+          "steps": 49
+        },
+        {
+          "end": [
+            535,
+            603
+          ],
+          "first": [
+            544,
+            644
+          ],
+          "steps": 59
+        }
+      ],
+      "changed_endpoint_or_first_step": 0,
+      "cpu_total_ms": 0.508,
+      "cuda_total_ms": 0.671
+    },
+    {
+      "turn": 345,
+      "horizon": 84,
+      "queries": 2,
+      "scenario_maps": 1,
+      "graph_nodes": 2240,
+      "mean_reachable": 1600.0,
+      "pack_ms": 0.454,
+      "scenario_prep_ms": 0.013,
+      "route_selection_ms": 0.021,
+      "cpu_ms": 0.313,
+      "gpu_ms": 0.398,
+      "gpu_graph_init_ms": 62.09644699993078,
+      "cuda_relaxations": 192,
+      "verified_endpoints": [
+        {
+          "end": [
+            540,
+            650
+          ],
+          "first": [
+            545,
+            640
+          ],
+          "steps": 18
+        },
+        {
+          "end": [
+            548,
+            561
+          ],
+          "first": [
+            544,
+            644
+          ],
+          "steps": 108
+        }
+      ],
+      "changed_endpoint_or_first_step": 0,
+      "cpu_total_ms": 0.802,
+      "cuda_total_ms": 0.887
+    },
+    {
+      "turn": 345,
+      "horizon": 823,
+      "queries": 2,
+      "scenario_maps": 1,
+      "graph_nodes": 2894,
+      "mean_reachable": 2158.0,
+      "pack_ms": 0.575,
+      "scenario_prep_ms": 0.014,
+      "route_selection_ms": 0.033,
+      "cpu_ms": 0.425,
+      "gpu_ms": 0.481,
+      "gpu_graph_init_ms": null,
+      "cuda_relaxations": 256,
+      "verified_endpoints": [
+        {
+          "end": [
+            540,
+            650
+          ],
+          "first": [
+            545,
+            640
+          ],
+          "steps": 18
+        },
+        {
+          "end": [
+            540,
+            650
+          ],
+          "first": [
+            544,
+            646
+          ],
+          "steps": 11
+        }
+      ],
+      "changed_endpoint_or_first_step": 0,
+      "cpu_total_ms": 1.047,
+      "cuda_total_ms": 1.102
+    }
+  ]
+}

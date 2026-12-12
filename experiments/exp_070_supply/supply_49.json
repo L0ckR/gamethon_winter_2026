@@ -1,0 +1,35 @@
+{
+  "through_turn": 898,
+  "counts": {
+    "outer": {
+      "floor": 10885,
+      "mouse_ticks": 1908,
+      "cheese": 7,
+      "coins": 4,
+      "bags": 15,
+      "has_cheese": 154,
+      "has_coins": 45,
+      "has_cap": 21
+    },
+    "middle": {
+      "floor": 4829,
+      "coins": 14,
+      "bags": 18,
+      "mouse_ticks": 471,
+      "has_coins": 362,
+      "has_cap": 75,
+      "cheese": 27,
+      "has_cheese": 127
+    },
+    "inner": {
+      "floor": 1181,
+      "mouse_ticks": 245,
+      "has_cheese": 177,
+      "has_coins": 245,
+      "cheese": 13,
+      "coins": 6,
+      "bags": 4,
+      "has_cap": 3
+    }
+  }
+}

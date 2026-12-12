@@ -1,0 +1,51 @@
+{
+  "maps": [
+    {
+      "seed": 31,
+      "balls": 10,
+      "target": 10,
+      "cells": 219,
+      "stationary": 35
+    },
+    {
+      "seed": 32,
+      "balls": 16,
+      "target": 16,
+      "cells": 409,
+      "stationary": 33
+    },
+    {
+      "seed": 33,
+      "balls": 250,
+      "target": 250,
+      "cells": 6592,
+      "stationary": 8423
+    }
+  ],
+  "memory": {
+    "extension_after_fog": true,
+    "stops_at_wall": true,
+    "side_corridor_unconfirmed": true,
+    "cleared_next_round": true
+  },
+  "decision": {
+    "long_way": [
+      [
+        49,
+        50
+      ]
+    ],
+    "exact_detour": {
+      "walking_turns": 10,
+      "landing_cells": 111,
+      "mean_turns_via_portal": 4.08,
+      "better": 93,
+      "equal": 16,
+      "worse": 2
+    },
+    "short_way": [],
+    "inactive": [],
+    "immediate_repeat": [],
+    "swept_by_ball": []
+  }
+}

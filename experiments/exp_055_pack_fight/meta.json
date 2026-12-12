@@ -1,0 +1,17 @@
+{
+  "checkpoint": "experiments/round_reviews/test-23/candidate.pt",
+  "seeds": [
+    55101,
+    55102,
+    55103,
+    55104
+  ],
+  "teams": 25,
+  "turns": 900,
+  "combat_gate": "selected dash or flank on a currently visible target; require finishing subset",
+  "official_kill_points": 1,
+  "old_kill_reward": 0.18666666666666665,
+  "new_kill_reward": 0.5166666666666667,
+  "death_penalty": 0.35,
+  "reward_comparison": "fixed weights for decoder comparison; these matches do not measure newly trained reward"
+}

@@ -1,0 +1,20 @@
+{
+  "exp_id": "exp_095_teammate_solo",
+  "version_id": "exp_095_teammate_solo",
+  "archetype": "teammate_go",
+  "params": {},
+  "balance": {
+    "base_speed": 8,
+    "base_dash_range": 11,
+    "from_round": "dats-escape-test-49"
+  },
+  "description": "Полный Go-планировщик L0ckR a688d21 на сервере. Остаток test-56 и полный test-57.",
+  "server_trial": {
+    "rounds": [
+      "dats-escape-test-56",
+      "dats-escape-test-57"
+    ],
+    "restore_config": "experiments/exp_095_teammate_solo/previous_config.json"
+  },
+  "promoted_at": "2026-12-12T15:47:20.105787+03:00"
+}

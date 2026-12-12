@@ -1,0 +1,126 @@
+{
+  "ok": true,
+  "round_name": "dats-escape-test-52",
+  "analyzed_at": "2026-12-12T14:21:54.359306",
+  "files": [
+    "dats-escape-test-52_exp_075_first_delivery_20261212_140733.jsonl"
+  ],
+  "turns_logged": 516,
+  "turn_range": [
+    1,
+    575
+  ],
+  "explored_floor": 12161,
+  "explored_walls": 4716,
+  "bbox": {
+    "x_min": 64,
+    "x_max": 815,
+    "y_min": 16,
+    "y_max": 807
+  },
+  "loot_seen": {
+    "coins": 4,
+    "cheese": 7,
+    "bags": 10,
+    "boots": 0,
+    "belts": 0,
+    "armors": 0,
+    "caps": 0
+  },
+  "coins_held_peak": 2,
+  "equip_worn_peak": {
+    "boots": 1,
+    "belt": 1,
+    "armor": 0,
+    "cap": 0
+  },
+  "enemies_unique": 253,
+  "dash_opportunities": 439,
+  "dashes_taken": 11,
+  "step_efficiency_pct": 92.5,
+  "actions": {
+    "move": 1667,
+    "dash": 11,
+    "heal": 3,
+    "recall": 6
+  },
+  "accepted_recalls": [
+    {
+      "turn": 47,
+      "mice": 1,
+      "coins": 0
+    },
+    {
+      "turn": 146,
+      "mice": 1,
+      "coins": 0
+    },
+    {
+      "turn": 223,
+      "mice": 1,
+      "coins": 0
+    },
+    {
+      "turn": 314,
+      "mice": 1,
+      "coins": 0
+    },
+    {
+      "turn": 430,
+      "mice": 1,
+      "coins": 0
+    },
+    {
+      "turn": 503,
+      "mice": 1,
+      "coins": 0
+    }
+  ],
+  "move_reasons": {
+    "wall": 291,
+    "ok": 1236,
+    "collision": 92,
+    "trap": 38,
+    "teleport": 16,
+    "recalled": 6,
+    "spawn": 4,
+    "dead": 4
+  },
+  "trap_events": {},
+  "think_ms": {
+    "p50": 3.25,
+    "p95": 13.65,
+    "max": 122.78
+  },
+  "http_codes": {
+    "200": 516
+  },
+  "growth_points": [
+    "[MED] Обрезки об стены (17.2%, 291 шт.) — проверять видимость неизвестных клеток перед рывком/полным шагом.",
+    "[HIGH] Упущенные боевые окна: 439 врагов в радиусе рывка, сделано только 11 рывков — добавить пре-позиционирование `facing` к врагу на 1 ход заранее!"
+  ],
+  "official_snapshot": {
+    "rank": 182,
+    "website_rank": 149,
+    "player": "Муравьиная ферма",
+    "points": 1,
+    "tourney_score": 0,
+    "counters": {
+      "coinsEvacuated": 0,
+      "points": 1,
+      "trapHits": 71,
+      "ballDeaths": 13,
+      "bestRingLaps": 0,
+      "deaths": 36,
+      "deadlyBalls": 10,
+      "miceEvacuated": 0,
+      "distanceTraveled": 8325,
+      "kills": 6
+    },
+    "score": 1,
+    "kills": 6,
+    "losses": 36,
+    "mice_evacuated": 0,
+    "coins_evacuated": 0
+  }
+}

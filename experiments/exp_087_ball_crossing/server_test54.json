@@ -1,0 +1,169 @@
+{
+  "last": 899,
+  "inside_radius_192": {
+    "5bca8377-d775-401a-978c-8bf59b07c169": 762,
+    "f08137c5-f79e-4ea2-8a86-68f28804b3df": 764,
+    "b292e9a2-89d2-4950-8c30-19466a1fb33a": 765,
+    "321e2320-fb6e-4594-a0e0-2a5df15651f0": 765
+  },
+  "loaded_inside_radius_192": {
+    "b292e9a2-89d2-4950-8c30-19466a1fb33a": 794,
+    "5bca8377-d775-401a-978c-8bf59b07c169": 810
+  },
+  "nearest": {
+    "empty": {
+      "turn": 825,
+      "id": "321e2320-fb6e-4594-a0e0-2a5df15651f0",
+      "radius": 120.739,
+      "position": [
+        348,
+        308
+      ],
+      "hp": 50,
+      "coins": 0
+    },
+    "loaded": {
+      "turn": 841,
+      "id": "5bca8377-d775-401a-978c-8bf59b07c169",
+      "radius": 108.784,
+      "position": [
+        376,
+        308
+      ],
+      "hp": 100,
+      "coins": 1
+    }
+  },
+  "ring_plans": {
+    "frontier": 36,
+    "known": 16
+  },
+  "bag_guard": {
+    "near_bag": 96,
+    "moved": 73,
+    "entered_flagged_bag": 0
+  },
+  "cargo_lost": [
+    {
+      "turn": 68,
+      "id": "d036d0ec-4435-400e-9ee0-601bfa99e3e4",
+      "hp": 75,
+      "coins": 2,
+      "reason": "trap",
+      "position": [
+        124,
+        228
+      ]
+    },
+    {
+      "turn": 91,
+      "id": "056501b9-1482-4b11-adbd-8f0b0e6dbce8",
+      "hp": 25,
+      "coins": 2,
+      "reason": "trap",
+      "position": [
+        139,
+        224
+      ]
+    },
+    {
+      "turn": 133,
+      "id": "b292e9a2-89d2-4950-8c30-19466a1fb33a",
+      "hp": 50,
+      "coins": 2,
+      "reason": "dead",
+      "position": [
+        90,
+        208
+      ]
+    },
+    {
+      "turn": 210,
+      "id": "d036d0ec-4435-400e-9ee0-601bfa99e3e4",
+      "hp": 50,
+      "coins": 1,
+      "reason": "teleport",
+      "position": [
+        119,
+        333
+      ]
+    },
+    {
+      "turn": 304,
+      "id": "056501b9-1482-4b11-adbd-8f0b0e6dbce8",
+      "hp": 50,
+      "coins": 1,
+      "reason": "trap",
+      "position": [
+        362,
+        119
+      ]
+    },
+    {
+      "turn": 385,
+      "id": "164894e5-17bb-489c-87a8-c463d157e7dd",
+      "hp": 50,
+      "coins": 2,
+      "reason": "trap",
+      "position": [
+        112,
+        219
+      ]
+    },
+    {
+      "turn": 437,
+      "id": "056501b9-1482-4b11-adbd-8f0b0e6dbce8",
+      "hp": 25,
+      "coins": 2,
+      "reason": "recalled",
+      "position": [
+        107,
+        192
+      ]
+    },
+    {
+      "turn": 558,
+      "id": "b292e9a2-89d2-4950-8c30-19466a1fb33a",
+      "hp": 50,
+      "coins": 1,
+      "reason": "trap",
+      "position": [
+        248,
+        628
+      ]
+    },
+    {
+      "turn": 649,
+      "id": "f08137c5-f79e-4ea2-8a86-68f28804b3df",
+      "hp": 50,
+      "coins": 1,
+      "reason": "trap",
+      "position": [
+        224,
+        257
+      ]
+    },
+    {
+      "turn": 770,
+      "id": "d521fde1-2c2b-49f6-ac43-662e64f0df1a",
+      "hp": 75,
+      "coins": 1,
+      "reason": "trap",
+      "position": [
+        387,
+        199
+      ]
+    },
+    {
+      "turn": 842,
+      "id": "b292e9a2-89d2-4950-8c30-19466a1fb33a",
+      "hp": 25,
+      "coins": 2,
+      "reason": "trap",
+      "position": [
+        346,
+        302
+      ]
+    }
+  ]
+}

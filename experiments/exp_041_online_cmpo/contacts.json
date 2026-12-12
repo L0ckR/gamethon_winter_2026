@@ -1,0 +1,43 @@
+{
+  "active": 6561,
+  "contact": 4535,
+  "rate": 0.6912056089010822,
+  "rounds": {
+    "18510-1e793d": {
+      "active": 849,
+      "contact": 699
+    },
+    "18511-3736ab": {
+      "active": 785,
+      "contact": 530
+    },
+    "18512-a857d0": {
+      "active": 865,
+      "contact": 736
+    },
+    "18513-cb8b3a": {
+      "active": 606,
+      "contact": 454
+    },
+    "18514-4d0d4b": {
+      "active": 273,
+      "contact": 263
+    },
+    "18515-c97240": {
+      "active": 871,
+      "contact": 455
+    },
+    "18516-6b9e20": {
+      "active": 829,
+      "contact": 583
+    },
+    "18517-ed7bbc": {
+      "active": 843,
+      "contact": 529
+    },
+    "18518-b23bb3": {
+      "active": 640,
+      "contact": 286
+    }
+  }
+}

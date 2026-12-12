@@ -1,0 +1,50 @@
+{
+  "seed": 97303,
+  "reset": true,
+  "synthetic_attrition": true,
+  "braid_prob": 0.3,
+  "event": {
+    "turn": 41,
+    "mice": 2,
+    "radius": 279.6,
+    "coins": 3,
+    "state": "012bc94773209c9f23a7050f6b41240a8d06656a830c561137fe74ff2d8ddd1b",
+    "wave": 1,
+    "score": 0
+  },
+  "next_delivery": 194,
+  "score": 980,
+  "rank": 1,
+  "delivered": 68,
+  "losses": 25,
+  "waves": [
+    {
+      "spawn": 0,
+      "first_delivery": null
+    },
+    {
+      "spawn": 47,
+      "first_delivery": 194
+    },
+    {
+      "spawn": 239,
+      "first_delivery": 345
+    },
+    {
+      "spawn": 350,
+      "first_delivery": 448
+    },
+    {
+      "spawn": 471,
+      "first_delivery": 595
+    },
+    {
+      "spawn": 685,
+      "first_delivery": 784
+    },
+    {
+      "spawn": 840,
+      "first_delivery": null
+    }
+  ]
+}

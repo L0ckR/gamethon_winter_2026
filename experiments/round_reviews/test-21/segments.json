@@ -1,0 +1,36 @@
+{
+  "exp_050_giga_rl_v3": {
+    "recall_commands": 1,
+    "hatch_path_steps": 0,
+    "low_hp_cheese_mouse_turns": 9,
+    "heal_orders": 8,
+    "healed_when_low_and_stocked": 8,
+    "one_mouse_one_coin_turns": 0,
+    "trap_move_outcomes": 8,
+    "reported_dead_moves": 4,
+    "dead_reason_dead": 2,
+    "dead_reason_trap": 2,
+    "carrier_dead_moves": 1,
+    "turns": 207,
+    "first": 3,
+    "last": 227,
+    "min_radius": 274.5
+  },
+  "exp_052_giga_rl_v4": {
+    "recall_commands": 5,
+    "hatch_path_steps": 0,
+    "low_hp_cheese_mouse_turns": 8,
+    "heal_orders": 7,
+    "healed_when_low_and_stocked": 7,
+    "one_mouse_one_coin_turns": 49,
+    "trap_move_outcomes": 52,
+    "reported_dead_moves": 31,
+    "dead_reason_trap": 27,
+    "carrier_dead_moves": 4,
+    "dead_reason_dead": 4,
+    "turns": 653,
+    "first": 228,
+    "last": 898,
+    "min_radius": 203.3
+  }
+}

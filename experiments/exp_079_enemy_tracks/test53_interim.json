@@ -1,0 +1,109 @@
+{
+  "ok": true,
+  "round_name": "dats-escape-test-53",
+  "analyzed_at": "2026-12-12T14:40:09.604102",
+  "files": [
+    "dats-escape-test-53_exp_078_portal_detour_20261212_143005.jsonl",
+    "dats-escape-test-53_exp_079_enemy_tracks_20261212_143927.jsonl"
+  ],
+  "turns_logged": 402,
+  "turn_range": [
+    2,
+    404
+  ],
+  "explored_floor": 8841,
+  "explored_walls": 3908,
+  "bbox": {
+    "x_min": 240,
+    "x_max": 571,
+    "y_min": 7,
+    "y_max": 815
+  },
+  "loot_seen": {
+    "coins": 5,
+    "cheese": 13,
+    "bags": 23,
+    "boots": 0,
+    "belts": 0,
+    "armors": 0,
+    "caps": 0
+  },
+  "coins_held_peak": 7,
+  "equip_worn_peak": {
+    "boots": 1,
+    "belt": 1,
+    "armor": 1,
+    "cap": 1
+  },
+  "enemies_unique": 156,
+  "dash_opportunities": 218,
+  "dashes_taken": 4,
+  "step_efficiency_pct": 92.1,
+  "actions": {
+    "move": 1344,
+    "heal": 9,
+    "dash": 4,
+    "recall": 2
+  },
+  "accepted_recalls": [
+    {
+      "turn": 169,
+      "mice": 1,
+      "coins": 0
+    },
+    {
+      "turn": 311,
+      "mice": 1,
+      "coins": 0
+    }
+  ],
+  "move_reasons": {
+    "ok": 967,
+    "wall": 289,
+    "collision": 54,
+    "trap": 25,
+    "dead": 6,
+    "teleport": 13,
+    "spawn": 3,
+    "recalled": 2
+  },
+  "trap_events": {},
+  "think_ms": {
+    "p50": 3.11,
+    "p95": 7.51,
+    "max": 727.38
+  },
+  "http_codes": {
+    "200": 402
+  },
+  "growth_points": [
+    "[MED] Обрезки об стены (21.3%, 289 шт.) — проверять видимость неизвестных клеток перед рывком/полным шагом.",
+    "[HIGH] Упущенные боевые окна: 218 врагов в радиусе рывка, сделано только 4 рывков — добавить пре-позиционирование `facing` к врагу на 1 ход заранее!",
+    "[HIGH] Максимальный груз одной мыши составил 7 монет. Проверьте путь этого носителя до клетки эвакуации и место потери груза."
+  ],
+  "leaderboard": {
+    "rank": 165,
+    "website_rank": 160,
+    "player": "Муравьиная ферма",
+    "points": 2,
+    "tourney_score": 0,
+    "counters": {
+      "bestRingLaps": 0,
+      "coinsEvacuated": 0,
+      "kills": 4,
+      "deaths": 20,
+      "distanceTraveled": 6776,
+      "ballDeaths": 4,
+      "trapHits": 44,
+      "deadlyBalls": 3,
+      "miceEvacuated": 0,
+      "points": 2
+    },
+    "score": 2,
+    "kills": 4,
+    "losses": 20,
+    "mice_evacuated": 0,
+    "coins_evacuated": 0
+  },
+  "fetched_at": "2026-12-12T11:39:57.782797+00:00"
+}

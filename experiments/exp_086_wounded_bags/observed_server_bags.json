@@ -1,0 +1,317 @@
+{
+  "49": {
+    "through": 898,
+    "first_entries": {
+      "bag": {
+        "entries": 23,
+        "confirmed_hatch_sites": 6
+      },
+      "other": {
+        "entries": 4801,
+        "confirmed_hatch_sites": 56
+      }
+    },
+    "trap_deaths": {
+      "all": 26,
+      "on_previously_seen_bag": 1,
+      "carrying_coins": 0,
+      "bag_was_destination": 1
+    },
+    "examples": [
+      {
+        "turn": 392,
+        "mouse": "ef78936d-98a1-4397-aee6-57d72d1a2cf7",
+        "cell": [
+          442,
+          83
+        ],
+        "hp": 25,
+        "coins": 0,
+        "target": [
+          442,
+          83
+        ]
+      }
+    ]
+  },
+  "50": {
+    "through": 899,
+    "first_entries": {
+      "bag": {
+        "entries": 23,
+        "confirmed_hatch_sites": 4
+      },
+      "other": {
+        "entries": 5192,
+        "confirmed_hatch_sites": 70
+      }
+    },
+    "trap_deaths": {
+      "all": 41,
+      "on_previously_seen_bag": 3,
+      "carrying_coins": 0,
+      "bag_was_destination": 3
+    },
+    "examples": [
+      {
+        "turn": 313,
+        "mouse": "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+        "cell": [
+          728,
+          552
+        ],
+        "hp": 25,
+        "coins": 0,
+        "target": [
+          728,
+          552
+        ]
+      },
+      {
+        "turn": 492,
+        "mouse": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+        "cell": [
+          520,
+          719
+        ],
+        "hp": 25,
+        "coins": 0,
+        "target": [
+          520,
+          719
+        ]
+      },
+      {
+        "turn": 840,
+        "mouse": "9a657b6b-2e33-4013-b733-c638a256044e",
+        "cell": [
+          431,
+          584
+        ],
+        "hp": 50,
+        "coins": 0,
+        "target": [
+          431,
+          584
+        ]
+      }
+    ]
+  },
+  "51": {
+    "through": 897,
+    "first_entries": {
+      "bag": {
+        "entries": 16,
+        "confirmed_hatch_sites": 3
+      },
+      "other": {
+        "entries": 3173,
+        "confirmed_hatch_sites": 32
+      }
+    },
+    "trap_deaths": {
+      "all": 15,
+      "on_previously_seen_bag": 2,
+      "carrying_coins": 0,
+      "bag_was_destination": 1
+    },
+    "examples": [
+      {
+        "turn": 497,
+        "mouse": "094ba486-9f7b-419a-8d4d-828ff91f4cdc",
+        "cell": [
+          569,
+          639
+        ],
+        "hp": 50,
+        "coins": 0,
+        "target": [
+          569,
+          639
+        ]
+      },
+      {
+        "turn": 558,
+        "mouse": "601e8e45-b13f-4a05-a000-82acb98fe1ef",
+        "cell": [
+          427,
+          736
+        ],
+        "hp": 50,
+        "coins": 0,
+        "target": [
+          424,
+          735
+        ]
+      }
+    ]
+  },
+  "52": {
+    "through": 899,
+    "first_entries": {
+      "bag": {
+        "entries": 8,
+        "confirmed_hatch_sites": 3
+      },
+      "other": {
+        "entries": 3285,
+        "confirmed_hatch_sites": 37
+      }
+    },
+    "trap_deaths": {
+      "all": 36,
+      "on_previously_seen_bag": 2,
+      "carrying_coins": 0,
+      "bag_was_destination": 2
+    },
+    "examples": [
+      {
+        "turn": 622,
+        "mouse": "ad4bb531-4b6b-438d-80e5-e6fa0748a0ca",
+        "cell": [
+          630,
+          410
+        ],
+        "hp": 25,
+        "coins": 0,
+        "target": [
+          630,
+          410
+        ]
+      },
+      {
+        "turn": 690,
+        "mouse": "25dd2892-6e40-434e-b93e-ce382e3a12be",
+        "cell": [
+          612,
+          469
+        ],
+        "hp": 25,
+        "coins": 0,
+        "target": [
+          612,
+          469
+        ]
+      }
+    ]
+  },
+  "53": {
+    "through": 898,
+    "first_entries": {
+      "bag": {
+        "entries": 20,
+        "confirmed_hatch_sites": 6
+      },
+      "other": {
+        "entries": 4501,
+        "confirmed_hatch_sites": 33
+      }
+    },
+    "trap_deaths": {
+      "all": 21,
+      "on_previously_seen_bag": 7,
+      "carrying_coins": 2,
+      "bag_was_destination": 5
+    },
+    "examples": [
+      {
+        "turn": 168,
+        "mouse": "de594177-68a6-4e5b-a453-7cea17426436",
+        "cell": [
+          413,
+          48
+        ],
+        "hp": 20,
+        "coins": 0,
+        "target": [
+          413,
+          48
+        ]
+      },
+      {
+        "turn": 229,
+        "mouse": "f7f993f6-2f4d-4433-b758-a836fd7b57ea",
+        "cell": [
+          423,
+          78
+        ],
+        "hp": 50,
+        "coins": 0,
+        "target": [
+          423,
+          78
+        ]
+      },
+      {
+        "turn": 251,
+        "mouse": "5d963b61-693f-440b-aa5c-3c77ae11e4bb",
+        "cell": [
+          452,
+          88
+        ],
+        "hp": 25,
+        "coins": 0,
+        "target": [
+          452,
+          88
+        ]
+      },
+      {
+        "turn": 309,
+        "mouse": "e8abf4cc-cbf2-4f2f-bd51-754725295803",
+        "cell": [
+          480,
+          175
+        ],
+        "hp": 20,
+        "coins": 4,
+        "target": [
+          480,
+          175
+        ]
+      },
+      {
+        "turn": 310,
+        "mouse": "0c060478-6a98-426a-aea5-83fe034467da",
+        "cell": [
+          432,
+          159
+        ],
+        "hp": 50,
+        "coins": 0,
+        "target": [
+          432,
+          159
+        ]
+      },
+      {
+        "turn": 758,
+        "mouse": "0c060478-6a98-426a-aea5-83fe034467da",
+        "cell": [
+          299,
+          595
+        ],
+        "hp": 50,
+        "coins": 3,
+        "target": [
+          296,
+          595
+        ]
+      },
+      {
+        "turn": 764,
+        "mouse": "f0322164-a76c-481c-a3eb-ba5f28bf937a",
+        "cell": [
+          299,
+          595
+        ],
+        "hp": 50,
+        "coins": 0,
+        "target": [
+          296,
+          595
+        ]
+      }
+    ]
+  }
+}

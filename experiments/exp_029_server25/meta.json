@@ -1,0 +1,15 @@
+{
+  "exp_id": "exp_029_server25",
+  "parent_id": "exp_027_solo_history",
+  "algo_type": "solo_history_bc",
+  "description": "25 active teams on server-scale training maps",
+  "params_json": "{\"scale\": \"server\", \"team_count\": 25, \"episodes\": 20, \"seed_start\": 9400}",
+  "timestamp": "2026-12-11T20:22:17.058279",
+  "status": "trained",
+  "params": {
+    "scale": "server",
+    "team_count": 25,
+    "episodes": 20,
+    "seed_start": 9400
+  }
+}

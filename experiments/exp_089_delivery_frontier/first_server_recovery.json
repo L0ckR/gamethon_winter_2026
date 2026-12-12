@@ -1,0 +1,641 @@
+{
+  "round": "dats-escape-test-55",
+  "mouse": "0a4983ac-6d17-43e0-a674-f469e25450d6",
+  "commands": [
+    {
+      "turn": 497,
+      "start": [
+        203,
+        545
+      ],
+      "frontier": [
+        209,
+        534
+      ],
+      "steps_to_center": 348,
+      "http": 200,
+      "reply": {
+        "code": 0,
+        "errors": []
+      },
+      "think_ms": 939.87,
+      "confirmed_motion": true,
+      "server_steps": 8,
+      "server_position": [
+        199,
+        545
+      ],
+      "sent_path": [
+        [
+          202,
+          545
+        ],
+        [
+          202,
+          544
+        ],
+        [
+          202,
+          543
+        ],
+        [
+          201,
+          543
+        ],
+        [
+          200,
+          543
+        ],
+        [
+          199,
+          543
+        ],
+        [
+          199,
+          544
+        ],
+        [
+          199,
+          545
+        ]
+      ]
+    },
+    {
+      "turn": 498,
+      "start": [
+        199,
+        545
+      ],
+      "frontier": [
+        209,
+        534
+      ],
+      "steps_to_center": 346,
+      "http": 200,
+      "reply": {
+        "code": 0,
+        "errors": []
+      },
+      "think_ms": 19.62,
+      "confirmed_motion": true,
+      "server_steps": 8,
+      "server_position": [
+        205,
+        547
+      ],
+      "sent_path": [
+        [
+          199,
+          546
+        ],
+        [
+          200,
+          546
+        ],
+        [
+          200,
+          547
+        ],
+        [
+          201,
+          547
+        ],
+        [
+          202,
+          547
+        ],
+        [
+          203,
+          547
+        ],
+        [
+          204,
+          547
+        ],
+        [
+          205,
+          547
+        ]
+      ]
+    },
+    {
+      "turn": 499,
+      "start": [
+        205,
+        547
+      ],
+      "frontier": [
+        209,
+        534
+      ],
+      "steps_to_center": 342,
+      "http": 200,
+      "reply": {
+        "code": 0,
+        "errors": [
+          "command already submitted this turn"
+        ]
+      },
+      "think_ms": 14.42,
+      "confirmed_motion": false,
+      "server_steps": 1,
+      "server_position": [
+        205,
+        548
+      ],
+      "sent_path": [
+        [
+          206,
+          547
+        ],
+        [
+          207,
+          547
+        ],
+        [
+          208,
+          547
+        ],
+        [
+          209,
+          547
+        ],
+        [
+          210,
+          547
+        ],
+        [
+          211,
+          547
+        ],
+        [
+          212,
+          547
+        ],
+        [
+          212,
+          546
+        ]
+      ]
+    },
+    {
+      "turn": 500,
+      "start": [
+        205,
+        548
+      ],
+      "frontier": [
+        209,
+        534
+      ],
+      "steps_to_center": 343,
+      "http": 429,
+      "reply": {
+        "error": "too many requests from this user",
+        "errCode": 24
+      },
+      "think_ms": 17.58,
+      "confirmed_motion": false,
+      "server_steps": null,
+      "server_position": null,
+      "sent_path": [
+        [
+          205,
+          547
+        ],
+        [
+          206,
+          547
+        ],
+        [
+          207,
+          547
+        ],
+        [
+          208,
+          547
+        ],
+        [
+          209,
+          547
+        ],
+        [
+          210,
+          547
+        ],
+        [
+          211,
+          547
+        ],
+        [
+          211,
+          546
+        ]
+      ]
+    },
+    {
+      "turn": 501,
+      "start": [
+        205,
+        548
+      ],
+      "frontier": [
+        209,
+        534
+      ],
+      "steps_to_center": 343,
+      "http": 429,
+      "reply": {
+        "error": "too many requests from this user",
+        "errCode": 24
+      },
+      "think_ms": 14.24,
+      "confirmed_motion": false,
+      "server_steps": null,
+      "server_position": null,
+      "sent_path": [
+        [
+          205,
+          547
+        ],
+        [
+          206,
+          547
+        ],
+        [
+          207,
+          547
+        ],
+        [
+          208,
+          547
+        ],
+        [
+          209,
+          547
+        ],
+        [
+          210,
+          547
+        ],
+        [
+          211,
+          547
+        ],
+        [
+          211,
+          546
+        ]
+      ]
+    },
+    {
+      "turn": 504,
+      "start": [
+        197,
+        552
+      ],
+      "frontier": [
+        209,
+        534
+      ],
+      "steps_to_center": 355,
+      "http": 200,
+      "reply": {
+        "code": 0,
+        "errors": []
+      },
+      "think_ms": 10.65,
+      "confirmed_motion": true,
+      "server_steps": 8,
+      "server_position": [
+        200,
+        547
+      ],
+      "sent_path": [
+        [
+          197,
+          551
+        ],
+        [
+          198,
+          551
+        ],
+        [
+          199,
+          551
+        ],
+        [
+          199,
+          550
+        ],
+        [
+          199,
+          549
+        ],
+        [
+          199,
+          548
+        ],
+        [
+          200,
+          548
+        ],
+        [
+          200,
+          547
+        ]
+      ]
+    },
+    {
+      "turn": 505,
+      "start": [
+        200,
+        547
+      ],
+      "frontier": [
+        209,
+        534
+      ],
+      "steps_to_center": 347,
+      "http": 200,
+      "reply": {
+        "code": 0,
+        "errors": []
+      },
+      "think_ms": 18.82,
+      "confirmed_motion": true,
+      "server_steps": 8,
+      "server_position": [
+        208,
+        547
+      ],
+      "sent_path": [
+        [
+          201,
+          547
+        ],
+        [
+          202,
+          547
+        ],
+        [
+          203,
+          547
+        ],
+        [
+          204,
+          547
+        ],
+        [
+          205,
+          547
+        ],
+        [
+          206,
+          547
+        ],
+        [
+          207,
+          547
+        ],
+        [
+          208,
+          547
+        ]
+      ]
+    },
+    {
+      "turn": 506,
+      "start": [
+        208,
+        547
+      ],
+      "frontier": [
+        209,
+        534
+      ],
+      "steps_to_center": 343,
+      "http": 429,
+      "reply": {
+        "error": "too many requests from this user",
+        "errCode": 24
+      },
+      "think_ms": 18.55,
+      "confirmed_motion": false,
+      "server_steps": null,
+      "server_position": null,
+      "sent_path": [
+        [
+          209,
+          547
+        ],
+        [
+          210,
+          547
+        ],
+        [
+          211,
+          547
+        ],
+        [
+          212,
+          547
+        ],
+        [
+          212,
+          546
+        ],
+        [
+          212,
+          545
+        ],
+        [
+          212,
+          544
+        ],
+        [
+          212,
+          543
+        ]
+      ]
+    },
+    {
+      "turn": 507,
+      "start": [
+        208,
+        547
+      ],
+      "frontier": [
+        209,
+        534
+      ],
+      "steps_to_center": 343,
+      "http": 200,
+      "reply": {
+        "code": 0,
+        "errors": [
+          "command already submitted this turn"
+        ]
+      },
+      "think_ms": 16.2,
+      "confirmed_motion": false,
+      "server_steps": 8,
+      "server_position": [
+        204,
+        551
+      ],
+      "sent_path": [
+        [
+          209,
+          547
+        ],
+        [
+          210,
+          547
+        ],
+        [
+          211,
+          547
+        ],
+        [
+          212,
+          547
+        ],
+        [
+          212,
+          546
+        ],
+        [
+          212,
+          545
+        ],
+        [
+          212,
+          544
+        ],
+        [
+          212,
+          543
+        ]
+      ]
+    },
+    {
+      "turn": 508,
+      "start": [
+        204,
+        551
+      ],
+      "frontier": [
+        209,
+        534
+      ],
+      "steps_to_center": 351,
+      "http": 200,
+      "reply": {
+        "code": 0,
+        "errors": []
+      },
+      "think_ms": 16.9,
+      "confirmed_motion": true,
+      "server_steps": 8,
+      "server_position": [
+        208,
+        547
+      ],
+      "sent_path": [
+        [
+          204,
+          550
+        ],
+        [
+          204,
+          549
+        ],
+        [
+          204,
+          548
+        ],
+        [
+          204,
+          547
+        ],
+        [
+          205,
+          547
+        ],
+        [
+          206,
+          547
+        ],
+        [
+          207,
+          547
+        ],
+        [
+          208,
+          547
+        ]
+      ]
+    },
+    {
+      "turn": 509,
+      "start": [
+        208,
+        547
+      ],
+      "frontier": [
+        209,
+        534
+      ],
+      "steps_to_center": 343,
+      "http": 200,
+      "reply": {
+        "code": 0,
+        "errors": [
+          "command already submitted this turn"
+        ]
+      },
+      "think_ms": 18.1,
+      "confirmed_motion": false,
+      "server_steps": 8,
+      "server_position": [
+        204,
+        551
+      ],
+      "sent_path": [
+        [
+          209,
+          547
+        ],
+        [
+          210,
+          547
+        ],
+        [
+          211,
+          547
+        ],
+        [
+          212,
+          547
+        ],
+        [
+          212,
+          546
+        ],
+        [
+          212,
+          545
+        ],
+        [
+          212,
+          544
+        ],
+        [
+          212,
+          543
+        ]
+      ]
+    }
+  ]
+}

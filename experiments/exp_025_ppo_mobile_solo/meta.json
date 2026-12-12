@@ -1,0 +1,13 @@
+{
+  "exp_id": "exp_025_ppo_mobile_solo",
+  "archetype": "ppo_mobile_solo",
+  "params": {
+    "ckpt": "/home/ivan/projects/gt/ml/checkpoints/ppo_cuda_best.pt"
+  },
+  "promoted_at": "2026-12-11T20:13:20.111628",
+  "replay_check": {
+    "mouse_decisions": 217,
+    "old_paths": 11,
+    "new_paths": 210
+  }
+}

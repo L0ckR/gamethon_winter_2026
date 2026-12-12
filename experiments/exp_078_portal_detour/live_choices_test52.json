@@ -1,0 +1,156 @@
+{
+  "round": 52,
+  "last_observed": 899,
+  "plans": [
+    {
+      "turn": 726,
+      "start": [
+        482,
+        776
+      ],
+      "cargo": 0,
+      "estimate": {
+        "turn": 726,
+        "mouse_id": "433a7028-ccd4-4e9d-b3cf-c69dfc43dcb0",
+        "entrance": [
+          476,
+          775
+        ],
+        "approach": 15,
+        "walk_cost": 80,
+        "expected_after": 54.84,
+        "gain": 9.16
+      },
+      "command": {
+        "id": "433a7028-ccd4-4e9d-b3cf-c69dfc43dcb0",
+        "path": [
+          [
+            483,
+            776
+          ],
+          [
+            483,
+            777
+          ],
+          [
+            483,
+            778
+          ],
+          [
+            483,
+            779
+          ],
+          [
+            482,
+            779
+          ],
+          [
+            481,
+            779
+          ],
+          [
+            480,
+            779
+          ],
+          [
+            479,
+            779
+          ]
+        ]
+      },
+      "move_http": 200,
+      "response": {
+        "code": 0,
+        "errors": [
+          "command is for turn 726, the current turn is 728"
+        ]
+      },
+      "accepted": false,
+      "arena_ms": 3992.9,
+      "think_ms": 4.74,
+      "move_ms": 20.01,
+      "next_move": null,
+      "confirmed_use_of_planned_portal": null
+    },
+    {
+      "turn": 761,
+      "start": [
+        471,
+        779
+      ],
+      "cargo": 0,
+      "estimate": {
+        "turn": 761,
+        "mouse_id": "433a7028-ccd4-4e9d-b3cf-c69dfc43dcb0",
+        "entrance": [
+          476,
+          775
+        ],
+        "approach": 9,
+        "walk_cost": 80,
+        "expected_after": 52.25,
+        "gain": 11.75
+      },
+      "command": {
+        "id": "433a7028-ccd4-4e9d-b3cf-c69dfc43dcb0",
+        "path": [
+          [
+            472,
+            779
+          ],
+          [
+            473,
+            779
+          ],
+          [
+            474,
+            779
+          ],
+          [
+            474,
+            778
+          ],
+          [
+            474,
+            777
+          ],
+          [
+            474,
+            776
+          ],
+          [
+            474,
+            775
+          ],
+          [
+            475,
+            775
+          ]
+        ]
+      },
+      "move_http": 200,
+      "response": {
+        "code": 0,
+        "errors": []
+      },
+      "accepted": true,
+      "arena_ms": 465.17,
+      "think_ms": 3.27,
+      "move_ms": 819.02,
+      "next_move": {
+        "mouseId": "433a7028-ccd4-4e9d-b3cf-c69dfc43dcb0",
+        "action": "move",
+        "requested": 8,
+        "steps": 8,
+        "completed": true,
+        "alive": true,
+        "position": [
+          475,
+          775
+        ],
+        "facing": "right"
+      },
+      "confirmed_use_of_planned_portal": false
+    }
+  ]
+}

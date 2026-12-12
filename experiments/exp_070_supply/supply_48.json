@@ -1,0 +1,33 @@
+{
+  "through_turn": 899,
+  "counts": {
+    "outer": {
+      "floor": 2812,
+      "bags": 6,
+      "mouse_ticks": 655,
+      "coins": 7,
+      "cheese": 11,
+      "has_coins": 98,
+      "has_cheese": 109,
+      "has_cap": 37
+    },
+    "middle": {
+      "floor": 1769,
+      "cheese": 21,
+      "mouse_ticks": 885,
+      "has_coins": 885,
+      "has_cheese": 448,
+      "coins": 7,
+      "bags": 9
+    },
+    "inner": {
+      "floor": 1184,
+      "cheese": 14,
+      "mouse_ticks": 156,
+      "has_coins": 156,
+      "coins": 3,
+      "has_cheese": 137,
+      "bags": 3
+    }
+  }
+}

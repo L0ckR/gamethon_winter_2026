@@ -1,0 +1,26 @@
+[
+  {
+    "turn": 283,
+    "mouse_id": "cand_waypoint_scout-m9",
+    "entrance": [
+      536,
+      639
+    ],
+    "approach": 5,
+    "walk_cost": 80,
+    "expected_after": 45.2,
+    "gain": 26.8
+  },
+  {
+    "turn": 431,
+    "mouse_id": "cand_waypoint_scout-m20",
+    "entrance": [
+      171,
+      391
+    ],
+    "approach": 14,
+    "walk_cost": 80,
+    "expected_after": 29.74,
+    "gain": 34.26
+  }
+]

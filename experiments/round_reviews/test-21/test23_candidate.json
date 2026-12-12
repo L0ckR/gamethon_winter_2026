@@ -1,0 +1,8 @@
+{
+  "exp_id": "exp_052_giga_rl_v4",
+  "archetype": "giga_v3",
+  "params": {
+    "deterministic": true,
+    "ckpt": "/home/ivan/projects/gt/experiments/round_reviews/test-21/v4_best.pt"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "setup": {
+    "train_groups": 64,
+    "copies": 10,
+    "horizon": 8
+  },
+  "parent": {
+    "groups": 24,
+    "mean_regret": 4.943747313072284,
+    "top_action_optimal": 0.20833333333333334,
+    "pair_accuracy": 0.5231096108229253
+  },
+  "rank": {
+    "groups": 24,
+    "mean_regret": 4.8026660196483135,
+    "top_action_optimal": 0.20833333333333334,
+    "pair_accuracy": 0.5193470022742274
+  },
+  "grpo": {
+    "groups": 24,
+    "mean_regret": 4.943747313072284,
+    "top_action_optimal": 0.20833333333333334,
+    "pair_accuracy": 0.5237118042415588
+  }
+}

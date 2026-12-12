@@ -1,0 +1,216 @@
+{
+  "exp_091_probe_direction": {
+    "first": 2,
+    "last": 69,
+    "accepted_turns": 52,
+    "move_errors": 7,
+    "skipped_turns": {
+      "empty_respawn_wait": 1
+    },
+    "unmatched_moves": {
+      "teleported": 5
+    },
+    "missing_next_observation": 0,
+    "recalls": [
+      {
+        "turn": 68,
+        "coins": 0
+      }
+    ],
+    "mice": {
+      "moves": 168,
+      "requested": 947,
+      "steps": 850,
+      "walls": 23,
+      "spawn_blocks": 1,
+      "fatal_traps": 3,
+      "predicted_wall_hits": 4,
+      "collisions": 22
+    },
+    "loaded": {},
+    "nearest_loaded": null,
+    "first_accepted": 4,
+    "p50_ms": 2.91,
+    "p95_ms": 6.11
+  },
+  "exp_092_one_turn_coin": {
+    "first": 70,
+    "last": 232,
+    "accepted_turns": 135,
+    "move_errors": 10,
+    "skipped_turns": {
+      "empty_respawn_wait": 5
+    },
+    "unmatched_moves": {
+      "teleported": 4
+    },
+    "missing_next_observation": 1,
+    "recalls": [
+      {
+        "turn": 231,
+        "coins": 2
+      }
+    ],
+    "mice": {
+      "moves": 344,
+      "requested": 2124,
+      "steps": 2032,
+      "walls": 47,
+      "spawn_blocks": 4,
+      "fatal_traps": 3,
+      "predicted_wall_hits": 9,
+      "collisions": 5
+    },
+    "loaded": {
+      "moves": 137,
+      "requested": 859,
+      "steps": 813,
+      "walls": 36,
+      "spawn_blocks": 0,
+      "fatal_traps": 1,
+      "predicted_wall_hits": 8,
+      "collisions": 1
+    },
+    "nearest_loaded": {
+      "turn": 192,
+      "distance": 203.2,
+      "coins": 2,
+      "hp": 100,
+      "position": [
+        401,
+        208
+      ]
+    },
+    "first_accepted": 75,
+    "p50_ms": 2.71,
+    "p95_ms": 20.16
+  },
+  "exp_093_ball_clock": {
+    "first": 233,
+    "last": 323,
+    "accepted_turns": 80,
+    "move_errors": 2,
+    "skipped_turns": {
+      "empty_respawn_wait": 7
+    },
+    "unmatched_moves": {
+      "teleported": 9
+    },
+    "missing_next_observation": 1,
+    "recalls": [
+      {
+        "turn": 320,
+        "coins": 1
+      }
+    ],
+    "mice": {
+      "moves": 266,
+      "requested": 1738,
+      "steps": 1650,
+      "walls": 39,
+      "spawn_blocks": 0,
+      "fatal_traps": 4,
+      "predicted_wall_hits": 8,
+      "collisions": 12
+    },
+    "loaded": {
+      "moves": 29,
+      "requested": 179,
+      "steps": 161,
+      "walls": 8,
+      "spawn_blocks": 0,
+      "fatal_traps": 1,
+      "predicted_wall_hits": 3,
+      "collisions": 4
+    },
+    "nearest_loaded": {
+      "turn": 297,
+      "distance": 266.6,
+      "coins": 1,
+      "hp": 25,
+      "position": [
+        598,
+        221
+      ]
+    },
+    "first_accepted": 237,
+    "p50_ms": 3.75,
+    "p95_ms": 9.08
+  },
+  "exp_094_blocked_routes": {
+    "first": 324,
+    "last": 392,
+    "accepted_turns": 65,
+    "move_errors": 2,
+    "skipped_turns": {
+      "empty_respawn_wait": 2
+    },
+    "unmatched_moves": {
+      "teleported": 3
+    },
+    "missing_next_observation": 1,
+    "recalls": [],
+    "mice": {
+      "moves": 250,
+      "requested": 1492,
+      "steps": 1426,
+      "walls": 41,
+      "spawn_blocks": 0,
+      "fatal_traps": 2,
+      "predicted_wall_hits": 12,
+      "collisions": 2
+    },
+    "loaded": {},
+    "nearest_loaded": null,
+    "first_accepted": 326,
+    "p50_ms": 11.0,
+    "p95_ms": 16.53
+  },
+  "exp_095_teammate_solo": {
+    "first": 394,
+    "last": 761,
+    "accepted_turns": 341,
+    "move_errors": 0,
+    "skipped_turns": {
+      "empty_respawn_wait": 25
+    },
+    "unmatched_moves": {
+      "teleported": 29
+    },
+    "missing_next_observation": 3,
+    "recalls": [],
+    "mice": {
+      "moves": 999,
+      "requested": 5139,
+      "steps": 4792,
+      "walls": 0,
+      "spawn_blocks": 44,
+      "fatal_traps": 24,
+      "predicted_wall_hits": 0,
+      "collisions": 107
+    },
+    "loaded": {
+      "moves": 116,
+      "requested": 575,
+      "steps": 568,
+      "walls": 0,
+      "spawn_blocks": 0,
+      "fatal_traps": 2,
+      "predicted_wall_hits": 0,
+      "collisions": 1
+    },
+    "nearest_loaded": {
+      "turn": 491,
+      "distance": 237.0,
+      "coins": 7,
+      "hp": 25,
+      "position": [
+        248,
+        583
+      ]
+    },
+    "first_accepted": 394,
+    "p50_ms": 1.315,
+    "p95_ms": 10.87
+  }
+}

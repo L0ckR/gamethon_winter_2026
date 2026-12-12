@@ -1,0 +1,44 @@
+{
+  "before": {
+    "mean_diameter": 73.2755980861244,
+    "multi_mouse_turns": 3135,
+    "mean_score": 997,
+    "mean_rank": 5,
+    "collisions": 357,
+    "kills": 1,
+    "losses": 39,
+    "picked_coins": 450,
+    "delivered_coins": 273,
+    "healthy_stationary": 426,
+    "healthy_turns": 10729,
+    "squad_wipes": 0
+  },
+  "after": {
+    "mean_diameter": 47.628417037507944,
+    "multi_mouse_turns": 3146,
+    "mean_score": 553.25,
+    "mean_rank": 5.75,
+    "collisions": 750,
+    "kills": 1,
+    "losses": 57,
+    "picked_coins": 345,
+    "delivered_coins": 154,
+    "healthy_stationary": 731,
+    "healthy_turns": 9963,
+    "squad_wipes": 2
+  },
+  "spaced": {
+    "mean_diameter": 48.932118164676304,
+    "multi_mouse_turns": 3182,
+    "mean_score": 752,
+    "mean_rank": 6.25,
+    "collisions": 54,
+    "kills": 3,
+    "losses": 49,
+    "picked_coins": 389,
+    "delivered_coins": 204,
+    "healthy_stationary": 299,
+    "healthy_turns": 10440,
+    "squad_wipes": 1
+  }
+}

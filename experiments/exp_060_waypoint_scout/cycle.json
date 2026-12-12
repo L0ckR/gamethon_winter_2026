@@ -1,0 +1,16 @@
+{
+  "evac_scout": {
+    "frames": 218,
+    "movement_decisions_in_cycle": 86,
+    "returns_to_previous_turn_position": 84,
+    "invalid_steps": 0,
+    "p95_ms": 1.62
+  },
+  "waypoint_scout": {
+    "frames": 218,
+    "movement_decisions_in_cycle": 86,
+    "returns_to_previous_turn_position": 20,
+    "invalid_steps": 0,
+    "p95_ms": 1.5
+  }
+}

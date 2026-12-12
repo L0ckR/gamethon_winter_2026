@@ -1,0 +1,13 @@
+{
+  "realm": "dats-escape-test-52",
+  "round_id": "18561-68a7eb",
+  "version": "exp_075_first_delivery",
+  "first_accepted": 1,
+  "mice": 7,
+  "move_http": 200,
+  "move_response": {
+    "code": 0,
+    "errors": []
+  },
+  "log": "experiments/live_logs/dats-escape-test-52_exp_075_first_delivery_20261212_140733.jsonl"
+}

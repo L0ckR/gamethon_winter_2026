@@ -1,0 +1,20 @@
+{
+  "exp_id": "exp_068_three_groups",
+  "version_id": "exp_068_three_groups",
+  "archetype": "waypoint_scout",
+  "params": {
+    "boots_first": true,
+    "avoid_ball_impact_turns": 45,
+    "wounded_supply_search": true,
+    "caps_second": true,
+    "caps_lead": true,
+    "cap_frontiers_only": true,
+    "group_explore_turns": 180
+  },
+  "balance": {
+    "base_speed": 8,
+    "base_dash_range": 11,
+    "from_round": "dats-escape-test-49"
+  },
+  "description": "Три группы 2–3–2, разведка до хода 180. Ведёт самая здоровая мышь с приоритетом кепки при равном HP. Ведомые повторяют пройденные клетки. Общая память карты и подбор сыра."
+}

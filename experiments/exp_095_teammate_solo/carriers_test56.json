@@ -1,0 +1,161 @@
+{
+  "round": 56,
+  "through": 899,
+  "first_visible_exit": null,
+  "spans": [
+    {
+      "id": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+      "first": 413,
+      "nearest": 237.0,
+      "peak": 7,
+      "start_distance": 309.3,
+      "outcomes": {
+        "heal_actions": 1,
+        "confirmed_steps": 369
+      },
+      "last": 491,
+      "end_distance": 237.0,
+      "last_hp": 25,
+      "last_coins": 7,
+      "end_event": {
+        "mouseId": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+        "action": "move",
+        "requested": 4,
+        "steps": 4,
+        "completed": false,
+        "reason": "trap",
+        "alive": false,
+        "position": [
+          248,
+          579
+        ],
+        "facing": "up"
+      }
+    },
+    {
+      "id": "3b8ef240-929d-4a63-8660-b027070090a2",
+      "first": 593,
+      "nearest": 330.6,
+      "peak": 3,
+      "start_distance": 345.8,
+      "outcomes": {
+        "confirmed_steps": 35
+      },
+      "last": 600,
+      "end_distance": 330.6,
+      "last_hp": 25,
+      "last_coins": 3,
+      "end_event": {
+        "reason": "observation_gap"
+      }
+    },
+    {
+      "id": "3b8ef240-929d-4a63-8660-b027070090a2",
+      "first": 602,
+      "nearest": 320.0,
+      "peak": 7,
+      "start_distance": 322.5,
+      "outcomes": {
+        "confirmed_steps": 38
+      },
+      "last": 613,
+      "end_distance": 326.0,
+      "last_hp": 25,
+      "last_coins": 7,
+      "end_event": {
+        "mouseId": "3b8ef240-929d-4a63-8660-b027070090a2",
+        "action": "move",
+        "requested": 2,
+        "steps": 2,
+        "completed": false,
+        "reason": "trap",
+        "alive": false,
+        "position": [
+          264,
+          703
+        ],
+        "facing": "left"
+      }
+    },
+    {
+      "id": "e6cec431-66ed-4180-a114-366a92a09df4",
+      "first": 637,
+      "nearest": 297.1,
+      "peak": 3,
+      "start_distance": 365.3,
+      "outcomes": {
+        "confirmed_steps": 120
+      },
+      "last": 659,
+      "end_distance": 303.5,
+      "last_hp": 5,
+      "last_coins": 3,
+      "end_event": {
+        "mouseId": "e6cec431-66ed-4180-a114-366a92a09df4",
+        "action": "move",
+        "requested": 6,
+        "steps": 0,
+        "completed": false,
+        "reason": "dead",
+        "alive": false,
+        "position": [
+          161,
+          239
+        ],
+        "facing": "up"
+      }
+    },
+    {
+      "id": "f4ac5698-5581-4a45-bfe5-48693d94164c",
+      "first": 769,
+      "nearest": 379.1,
+      "peak": 1,
+      "start_distance": 379.1,
+      "outcomes": {},
+      "last": 769,
+      "end_distance": 379.1,
+      "last_hp": 25,
+      "last_coins": 1,
+      "end_event": {
+        "mouseId": "f4ac5698-5581-4a45-bfe5-48693d94164c",
+        "action": "move",
+        "requested": 1,
+        "steps": 0,
+        "completed": false,
+        "reason": "dead",
+        "alive": false,
+        "position": [
+          40,
+          489
+        ],
+        "facing": "right"
+      }
+    },
+    {
+      "id": "fee53069-dcb7-432f-b7b1-03905660211b",
+      "first": 870,
+      "nearest": 337.4,
+      "peak": 1,
+      "start_distance": 337.4,
+      "outcomes": {},
+      "last": 870,
+      "end_distance": 337.4,
+      "last_hp": 25,
+      "last_coins": 1,
+      "end_event": {
+        "mouseId": "fee53069-dcb7-432f-b7b1-03905660211b",
+        "action": "move",
+        "requested": 3,
+        "steps": 1,
+        "completed": false,
+        "reason": "trap",
+        "alive": false,
+        "position": [
+          745,
+          451
+        ],
+        "facing": "left"
+      }
+    }
+  ]
+}

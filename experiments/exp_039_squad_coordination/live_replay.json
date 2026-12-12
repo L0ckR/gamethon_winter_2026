@@ -1,0 +1,9 @@
+{
+  "turns": 406,
+  "server_collisions": 277,
+  "server_collisions_zero_steps": 175,
+  "projected_friendly_conflicts_before": 191,
+  "projected_friendly_conflicts_after": 0,
+  "planned_walk_steps_before": 5641,
+  "planned_walk_steps_after": 4829
+}

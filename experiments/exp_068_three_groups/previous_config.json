@@ -1,0 +1,19 @@
+{
+  "exp_id": "exp_066_cap_scout",
+  "version_id": "exp_066_cap_scout",
+  "archetype": "waypoint_scout",
+  "params": {
+    "boots_first": true,
+    "avoid_ball_impact_turns": 45,
+    "wounded_supply_search": true,
+    "caps_second": true,
+    "caps_lead": true,
+    "cap_frontiers_only": true
+  },
+  "balance": {
+    "base_speed": 8,
+    "base_dash_range": 11,
+    "from_round": "dats-escape-test-49"
+  },
+  "description": "Ботинки и затем кепка. Мышь в кепке первой проверяет общий коридор, спутники следуют по подтверждённым клеткам. После расхода кепки состав передовой группы пересчитывается."
+}

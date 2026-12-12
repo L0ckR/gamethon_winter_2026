@@ -1,0 +1,117 @@
+{
+  "turn": 408,
+  "map": "18557-a11840",
+  "inner_floor": 202.41047403728888,
+  "portals": {
+    "b3d9a133-dff3-41b6-97c8-f2f24c8d9de1": [
+      547,
+      569
+    ],
+    "e1ef367a-580b-4d21-83a3-4335682f7542": [
+      547,
+      569
+    ]
+  },
+  "cmd": {
+    "roundId": "18557-a11840",
+    "turnNo": 408,
+    "mice": [
+      {
+        "id": "b3d9a133-dff3-41b6-97c8-f2f24c8d9de1",
+        "path": [
+          [
+            546,
+            603
+          ],
+          [
+            545,
+            603
+          ],
+          [
+            544,
+            603
+          ],
+          [
+            544,
+            602
+          ],
+          [
+            544,
+            601
+          ]
+        ]
+      },
+      {
+        "id": "e1ef367a-580b-4d21-83a3-4335682f7542",
+        "path": [
+          [
+            548,
+            616
+          ],
+          [
+            548,
+            615
+          ],
+          [
+            548,
+            614
+          ],
+          [
+            547,
+            614
+          ],
+          [
+            547,
+            613
+          ]
+        ]
+      }
+    ]
+  },
+  "mice": [
+    {
+      "id": "e1ef367a-580b-4d21-83a3-4335682f7542",
+      "position": [
+        548,
+        617
+      ],
+      "facing": "down",
+      "hp": 100,
+      "speed": 5,
+      "immunityTurns": 0,
+      "dashCooldown": 0,
+      "pocket": {
+        "cheese": 0,
+        "coins": 4
+      },
+      "equipment": {
+        "boots": 0,
+        "belt": 1,
+        "armor": 0,
+        "cap": 0
+      }
+    },
+    {
+      "id": "b3d9a133-dff3-41b6-97c8-f2f24c8d9de1",
+      "position": [
+        547,
+        603
+      ],
+      "facing": "right",
+      "hp": 100,
+      "speed": 5,
+      "immunityTurns": 0,
+      "dashCooldown": 0,
+      "pocket": {
+        "cheese": 0,
+        "coins": 5
+      },
+      "equipment": {
+        "boots": 0,
+        "belt": 1,
+        "armor": 0,
+        "cap": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "counters": {
+    "follower_turns": 363,
+    "follower_moves": 135,
+    "cheese_picked_min": 18,
+    "guide_turns": 315,
+    "guide_moves": 304
+  },
+  "snapshots": [
+    {
+      "turn": 0,
+      "observed": 22,
+      "alive": 7,
+      "distinct_frontiers": 3
+    },
+    {
+      "turn": 5,
+      "observed": 786,
+      "alive": 7,
+      "distinct_frontiers": 3
+    },
+    {
+      "turn": 20,
+      "observed": 2129,
+      "alive": 7,
+      "distinct_frontiers": 3
+    },
+    {
+      "turn": 60,
+      "observed": 4953,
+      "alive": 2,
+      "distinct_frontiers": 1
+    },
+    {
+      "turn": 120,
+      "observed": 7343,
+      "alive": 2,
+      "distinct_frontiers": 1
+    },
+    {
+      "turn": 179,
+      "observed": 12261,
+      "alive": 5,
+      "distinct_frontiers": 3
+    }
+  ],
+  "match": {
+    "losses": 8,
+    "healthy_turns": 359,
+    "healthy_stationary": 28,
+    "picked_coins": 8,
+    "delivered_coins": 7,
+    "collisions": 1,
+    "turn_ms_p95": 8.333607998793013
+  }
+}

@@ -1,0 +1,2271 @@
+{
+  "summary": [
+    {
+      "width": 32,
+      "depth": 4,
+      "regret": 11.147837308736948,
+      "profitable": 1,
+      "survives": 3,
+      "transitions": 1643.3076923076924,
+      "p95_ms": 4.805775750355679
+    },
+    {
+      "width": 32,
+      "depth": 6,
+      "regret": 10.196767256810116,
+      "profitable": 2,
+      "survives": 2,
+      "transitions": 3179.3076923076924,
+      "p95_ms": 3.7209124993751175
+    },
+    {
+      "width": 32,
+      "depth": 8,
+      "regret": 10.196767256810116,
+      "profitable": 2,
+      "survives": 2,
+      "transitions": 4715.307692307692,
+      "p95_ms": 5.920828000853362
+    },
+    {
+      "width": 32,
+      "depth": 12,
+      "regret": 10.196767256810116,
+      "profitable": 2,
+      "survives": 2,
+      "transitions": 7787.307692307692,
+      "p95_ms": 6.431708500713285
+    },
+    {
+      "width": 128,
+      "depth": 4,
+      "regret": 11.147837308736948,
+      "profitable": 1,
+      "survives": 10,
+      "transitions": 3912.230769230769,
+      "p95_ms": 4.034719999253866
+    },
+    {
+      "width": 128,
+      "depth": 6,
+      "regret": 10.196767256810116,
+      "profitable": 2,
+      "survives": 2,
+      "transitions": 10056.23076923077,
+      "p95_ms": 4.682611497628386
+    },
+    {
+      "width": 128,
+      "depth": 8,
+      "regret": 10.196767256810116,
+      "profitable": 2,
+      "survives": 2,
+      "transitions": 16200.23076923077,
+      "p95_ms": 6.216790500729985
+    },
+    {
+      "width": 128,
+      "depth": 12,
+      "regret": 10.196767256810116,
+      "profitable": 2,
+      "survives": 2,
+      "transitions": 28488.23076923077,
+      "p95_ms": 7.309337001061067
+    },
+    {
+      "width": 512,
+      "depth": 4,
+      "regret": 11.147837308736948,
+      "profitable": 1,
+      "survives": 13,
+      "transitions": 6258.692307692308,
+      "p95_ms": 4.481902999941667
+    },
+    {
+      "width": 512,
+      "depth": 6,
+      "regret": 9.831379597003643,
+      "profitable": 3,
+      "survives": 3,
+      "transitions": 30506.076923076922,
+      "p95_ms": 6.033146750269225
+    },
+    {
+      "width": 512,
+      "depth": 8,
+      "regret": 9.831379597003643,
+      "profitable": 3,
+      "survives": 3,
+      "transitions": 55082.07692307692,
+      "p95_ms": 8.498811498611758
+    },
+    {
+      "width": 512,
+      "depth": 12,
+      "regret": 9.831379597003643,
+      "profitable": 3,
+      "survives": 3,
+      "transitions": 104234.07692307692,
+      "p95_ms": 12.054597249516519
+    },
+    {
+      "width": 1024,
+      "depth": 4,
+      "regret": 11.147837308736948,
+      "profitable": 1,
+      "survives": 13,
+      "transitions": 6258.692307692308,
+      "p95_ms": 4.035091748846753
+    },
+    {
+      "width": 1024,
+      "depth": 6,
+      "regret": 8.70205703148475,
+      "profitable": 4,
+      "survives": 5,
+      "transitions": 54136.846153846156,
+      "p95_ms": 7.46920999881695
+    },
+    {
+      "width": 1024,
+      "depth": 8,
+      "regret": 8.70205703148475,
+      "profitable": 4,
+      "survives": 4,
+      "transitions": 103288.84615384616,
+      "p95_ms": 10.10872024926357
+    },
+    {
+      "width": 1024,
+      "depth": 12,
+      "regret": 8.70205703148475,
+      "profitable": 4,
+      "survives": 4,
+      "transitions": 201592.84615384616,
+      "p95_ms": 16.656510248139966
+    }
+  ],
+  "selected": {
+    "width": 1024,
+    "depth": 6,
+    "regret": 8.70205703148475,
+    "profitable": 4,
+    "survives": 5,
+    "transitions": 54136.846153846156,
+    "p95_ms": 7.46920999881695
+  },
+  "cases": {
+    "w32d4": [
+      {
+        "case": "420004-10",
+        "repeat": 0,
+        "index": 2,
+        "regret": 0.0,
+        "profitable": true,
+        "survives": true,
+        "ms": 3.076402997976402,
+        "transitions": 1359
+      },
+      {
+        "case": "420004-7",
+        "repeat": 0,
+        "index": 0,
+        "regret": 5.382887840270996,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.931573002570076,
+        "transitions": 1671
+      },
+      {
+        "case": "420008-14",
+        "repeat": 0,
+        "index": 0,
+        "regret": 6.487287998199463,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.133032998244744,
+        "transitions": 1671
+      },
+      {
+        "case": "420009-15",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.682470321655273,
+        "profitable": false,
+        "survives": true,
+        "ms": 2.7236079986323602,
+        "transitions": 1671
+      },
+      {
+        "case": "420009-6",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.85670280456543,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.9464210019796155,
+        "transitions": 1671
+      },
+      {
+        "case": "420011-11",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.681816101074219,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.019199000642402,
+        "transitions": 1671
+      },
+      {
+        "case": "420012-6",
+        "repeat": 0,
+        "index": 0,
+        "regret": 17.595748901367188,
+        "profitable": false,
+        "survives": true,
+        "ms": 3.035490997717716,
+        "transitions": 1671
+      },
+      {
+        "case": "420015-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 14.681193351745605,
+        "profitable": false,
+        "survives": false,
+        "ms": 1.9153100001858547,
+        "transitions": 1671
+      },
+      {
+        "case": "420020-17",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.164508819580078,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.1647659996233415,
+        "transitions": 1671
+      },
+      {
+        "case": "420022-19",
+        "repeat": 0,
+        "index": 0,
+        "regret": 18.896451950073242,
+        "profitable": false,
+        "survives": false,
+        "ms": 3.097479999269126,
+        "transitions": 1671
+      },
+      {
+        "case": "420024-18",
+        "repeat": 0,
+        "index": 0,
+        "regret": 4.589017868041992,
+        "profitable": false,
+        "survives": false,
+        "ms": 1.9031900010304525,
+        "transitions": 1671
+      },
+      {
+        "case": "420025-10",
+        "repeat": 0,
+        "index": 4,
+        "regret": 7.77806282043457,
+        "profitable": false,
+        "survives": false,
+        "ms": 1.882960001239553,
+        "transitions": 1671
+      },
+      {
+        "case": "420027-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.125736236572266,
+        "profitable": false,
+        "survives": false,
+        "ms": 1.8848500003514346,
+        "transitions": 1623
+      }
+    ],
+    "w32d6": [
+      {
+        "case": "420004-10",
+        "repeat": 0,
+        "index": 2,
+        "regret": 0.0,
+        "profitable": true,
+        "survives": true,
+        "ms": 2.166656999179395,
+        "transitions": 2895
+      },
+      {
+        "case": "420004-7",
+        "repeat": 0,
+        "index": 0,
+        "regret": 5.382887840270996,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.1225259988568723,
+        "transitions": 3207
+      },
+      {
+        "case": "420008-14",
+        "repeat": 0,
+        "index": 0,
+        "regret": 6.487287998199463,
+        "profitable": false,
+        "survives": false,
+        "ms": 1.52759699994931,
+        "transitions": 3207
+      },
+      {
+        "case": "420009-15",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.682470321655273,
+        "profitable": false,
+        "survives": false,
+        "ms": 3.0111369997030124,
+        "transitions": 3207
+      },
+      {
+        "case": "420009-6",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.85670280456543,
+        "profitable": false,
+        "survives": false,
+        "ms": 5.088353998871753,
+        "transitions": 3207
+      },
+      {
+        "case": "420011-11",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.681816101074219,
+        "profitable": false,
+        "survives": false,
+        "ms": 3.56928700057324,
+        "transitions": 3207
+      },
+      {
+        "case": "420012-6",
+        "repeat": 0,
+        "index": 3,
+        "regret": 5.231838226318359,
+        "profitable": true,
+        "survives": true,
+        "ms": 3.1638719992770348,
+        "transitions": 3207
+      },
+      {
+        "case": "420015-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 14.681193351745605,
+        "profitable": false,
+        "survives": false,
+        "ms": 1.8361619986535516,
+        "transitions": 3207
+      },
+      {
+        "case": "420020-17",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.164508819580078,
+        "profitable": false,
+        "survives": false,
+        "ms": 1.9591950003814418,
+        "transitions": 3207
+      },
+      {
+        "case": "420022-19",
+        "repeat": 0,
+        "index": 0,
+        "regret": 18.896451950073242,
+        "profitable": false,
+        "survives": false,
+        "ms": 3.094162999332184,
+        "transitions": 3207
+      },
+      {
+        "case": "420024-18",
+        "repeat": 0,
+        "index": 0,
+        "regret": 4.589017868041992,
+        "profitable": false,
+        "survives": false,
+        "ms": 1.6619589987385552,
+        "transitions": 3207
+      },
+      {
+        "case": "420025-10",
+        "repeat": 0,
+        "index": 4,
+        "regret": 7.77806282043457,
+        "profitable": false,
+        "survives": false,
+        "ms": 1.650260997848818,
+        "transitions": 3207
+      },
+      {
+        "case": "420027-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.125736236572266,
+        "profitable": false,
+        "survives": false,
+        "ms": 1.7348130022583064,
+        "transitions": 3159
+      }
+    ],
+    "w32d8": [
+      {
+        "case": "420004-10",
+        "repeat": 0,
+        "index": 2,
+        "regret": 0.0,
+        "profitable": true,
+        "survives": true,
+        "ms": 2.6991970007657073,
+        "transitions": 4431
+      },
+      {
+        "case": "420004-7",
+        "repeat": 0,
+        "index": 0,
+        "regret": 5.382887840270996,
+        "profitable": false,
+        "survives": false,
+        "ms": 4.035296999063576,
+        "transitions": 4743
+      },
+      {
+        "case": "420008-14",
+        "repeat": 0,
+        "index": 0,
+        "regret": 6.487287998199463,
+        "profitable": false,
+        "survives": false,
+        "ms": 3.972325001086574,
+        "transitions": 4743
+      },
+      {
+        "case": "420009-15",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.682470321655273,
+        "profitable": false,
+        "survives": false,
+        "ms": 5.693999999493826,
+        "transitions": 4743
+      },
+      {
+        "case": "420009-6",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.85670280456543,
+        "profitable": false,
+        "survives": false,
+        "ms": 5.552238002564991,
+        "transitions": 4743
+      },
+      {
+        "case": "420011-11",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.681816101074219,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.395085000898689,
+        "transitions": 4743
+      },
+      {
+        "case": "420012-6",
+        "repeat": 0,
+        "index": 3,
+        "regret": 5.231838226318359,
+        "profitable": true,
+        "survives": true,
+        "ms": 4.260820998752024,
+        "transitions": 4743
+      },
+      {
+        "case": "420015-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 14.681193351745605,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.763045999017777,
+        "transitions": 4743
+      },
+      {
+        "case": "420020-17",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.164508819580078,
+        "profitable": false,
+        "survives": false,
+        "ms": 3.029732997674728,
+        "transitions": 4743
+      },
+      {
+        "case": "420022-19",
+        "repeat": 0,
+        "index": 0,
+        "regret": 18.896451950073242,
+        "profitable": false,
+        "survives": false,
+        "ms": 4.84099000095739,
+        "transitions": 4743
+      },
+      {
+        "case": "420024-18",
+        "repeat": 0,
+        "index": 0,
+        "regret": 4.589017868041992,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.799608999339398,
+        "transitions": 4743
+      },
+      {
+        "case": "420025-10",
+        "repeat": 0,
+        "index": 4,
+        "regret": 7.77806282043457,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.6456609994056635,
+        "transitions": 4743
+      },
+      {
+        "case": "420027-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.125736236572266,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.688340999156935,
+        "transitions": 4695
+      }
+    ],
+    "w32d12": [
+      {
+        "case": "420004-10",
+        "repeat": 0,
+        "index": 2,
+        "regret": 0.0,
+        "profitable": true,
+        "survives": true,
+        "ms": 4.65615899884142,
+        "transitions": 7503
+      },
+      {
+        "case": "420004-7",
+        "repeat": 0,
+        "index": 0,
+        "regret": 5.382887840270996,
+        "profitable": false,
+        "survives": false,
+        "ms": 4.423256999871228,
+        "transitions": 7815
+      },
+      {
+        "case": "420008-14",
+        "repeat": 0,
+        "index": 0,
+        "regret": 6.487287998199463,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.614136999909533,
+        "transitions": 7815
+      },
+      {
+        "case": "420009-15",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.682470321655273,
+        "profitable": false,
+        "survives": false,
+        "ms": 4.56624900107272,
+        "transitions": 7815
+      },
+      {
+        "case": "420009-6",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.85670280456543,
+        "profitable": false,
+        "survives": false,
+        "ms": 6.4772129990160465,
+        "transitions": 7815
+      },
+      {
+        "case": "420011-11",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.681816101074219,
+        "profitable": false,
+        "survives": false,
+        "ms": 4.567653999401955,
+        "transitions": 7815
+      },
+      {
+        "case": "420012-6",
+        "repeat": 0,
+        "index": 3,
+        "regret": 5.231838226318359,
+        "profitable": true,
+        "survives": true,
+        "ms": 5.845117000717437,
+        "transitions": 7815
+      },
+      {
+        "case": "420015-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 14.681193351745605,
+        "profitable": false,
+        "survives": false,
+        "ms": 5.932584001129726,
+        "transitions": 7815
+      },
+      {
+        "case": "420020-17",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.164508819580078,
+        "profitable": false,
+        "survives": false,
+        "ms": 3.68754299779539,
+        "transitions": 7815
+      },
+      {
+        "case": "420022-19",
+        "repeat": 0,
+        "index": 0,
+        "regret": 18.896451950073242,
+        "profitable": false,
+        "survives": false,
+        "ms": 5.9646739973686635,
+        "transitions": 7815
+      },
+      {
+        "case": "420024-18",
+        "repeat": 0,
+        "index": 0,
+        "regret": 4.589017868041992,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.8506810012913775,
+        "transitions": 7815
+      },
+      {
+        "case": "420025-10",
+        "repeat": 0,
+        "index": 4,
+        "regret": 7.77806282043457,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.9282380019139964,
+        "transitions": 7815
+      },
+      {
+        "case": "420027-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.125736236572266,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.9540780014940538,
+        "transitions": 7767
+      }
+    ],
+    "w128d4": [
+      {
+        "case": "420004-10",
+        "repeat": 0,
+        "index": 2,
+        "regret": 0.0,
+        "profitable": true,
+        "survives": true,
+        "ms": 57.60608099808451,
+        "transitions": 2391
+      },
+      {
+        "case": "420004-7",
+        "repeat": 0,
+        "index": 0,
+        "regret": 5.382887840270996,
+        "profitable": false,
+        "survives": true,
+        "ms": 2.2670789985568263,
+        "transitions": 3999
+      },
+      {
+        "case": "420008-14",
+        "repeat": 0,
+        "index": 0,
+        "regret": 6.487287998199463,
+        "profitable": false,
+        "survives": true,
+        "ms": 1.3093640009174123,
+        "transitions": 4023
+      },
+      {
+        "case": "420009-15",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.682470321655273,
+        "profitable": false,
+        "survives": true,
+        "ms": 2.143347999663092,
+        "transitions": 3975
+      },
+      {
+        "case": "420009-6",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.85670280456543,
+        "profitable": false,
+        "survives": true,
+        "ms": 2.339303002372617,
+        "transitions": 4143
+      },
+      {
+        "case": "420011-11",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.681816101074219,
+        "profitable": false,
+        "survives": false,
+        "ms": 1.967999000044074,
+        "transitions": 4023
+      },
+      {
+        "case": "420012-6",
+        "repeat": 0,
+        "index": 0,
+        "regret": 17.595748901367188,
+        "profitable": false,
+        "survives": true,
+        "ms": 3.8423470032284968,
+        "transitions": 4047
+      },
+      {
+        "case": "420015-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 14.681193351745605,
+        "profitable": false,
+        "survives": true,
+        "ms": 2.652458999364171,
+        "transitions": 3999
+      },
+      {
+        "case": "420020-17",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.164508819580078,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.226557000540197,
+        "transitions": 4047
+      },
+      {
+        "case": "420022-19",
+        "repeat": 0,
+        "index": 0,
+        "regret": 18.896451950073242,
+        "profitable": false,
+        "survives": true,
+        "ms": 3.08008600040921,
+        "transitions": 4167
+      },
+      {
+        "case": "420024-18",
+        "repeat": 0,
+        "index": 0,
+        "regret": 4.589017868041992,
+        "profitable": false,
+        "survives": true,
+        "ms": 1.9168750004610047,
+        "transitions": 4047
+      },
+      {
+        "case": "420025-10",
+        "repeat": 0,
+        "index": 4,
+        "regret": 7.77806282043457,
+        "profitable": false,
+        "survives": false,
+        "ms": 1.8808979984896723,
+        "transitions": 4071
+      },
+      {
+        "case": "420027-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.125736236572266,
+        "profitable": false,
+        "survives": true,
+        "ms": 1.8743199980235659,
+        "transitions": 3927
+      }
+    ],
+    "w128d6": [
+      {
+        "case": "420004-10",
+        "repeat": 0,
+        "index": 2,
+        "regret": 0.0,
+        "profitable": true,
+        "survives": true,
+        "ms": 1.6441719999420457,
+        "transitions": 8535
+      },
+      {
+        "case": "420004-7",
+        "repeat": 0,
+        "index": 0,
+        "regret": 5.382887840270996,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.306366000993876,
+        "transitions": 10143
+      },
+      {
+        "case": "420008-14",
+        "repeat": 0,
+        "index": 0,
+        "regret": 6.487287998199463,
+        "profitable": false,
+        "survives": false,
+        "ms": 1.652243001444731,
+        "transitions": 10167
+      },
+      {
+        "case": "420009-15",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.682470321655273,
+        "profitable": false,
+        "survives": false,
+        "ms": 4.675872998632258,
+        "transitions": 10119
+      },
+      {
+        "case": "420009-6",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.85670280456543,
+        "profitable": false,
+        "survives": false,
+        "ms": 3.511500999593409,
+        "transitions": 10287
+      },
+      {
+        "case": "420011-11",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.681816101074219,
+        "profitable": false,
+        "survives": false,
+        "ms": 1.889220999146346,
+        "transitions": 10167
+      },
+      {
+        "case": "420012-6",
+        "repeat": 0,
+        "index": 3,
+        "regret": 5.231838226318359,
+        "profitable": true,
+        "survives": true,
+        "ms": 3.1008190017018933,
+        "transitions": 10191
+      },
+      {
+        "case": "420015-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 14.681193351745605,
+        "profitable": false,
+        "survives": false,
+        "ms": 1.9918119978683535,
+        "transitions": 10143
+      },
+      {
+        "case": "420020-17",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.164508819580078,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.134277998266043,
+        "transitions": 10191
+      },
+      {
+        "case": "420022-19",
+        "repeat": 0,
+        "index": 0,
+        "regret": 18.896451950073242,
+        "profitable": false,
+        "survives": false,
+        "ms": 3.3855759975267574,
+        "transitions": 10311
+      },
+      {
+        "case": "420024-18",
+        "repeat": 0,
+        "index": 0,
+        "regret": 4.589017868041992,
+        "profitable": false,
+        "survives": false,
+        "ms": 1.9821889982267749,
+        "transitions": 10191
+      },
+      {
+        "case": "420025-10",
+        "repeat": 0,
+        "index": 4,
+        "regret": 7.77806282043457,
+        "profitable": false,
+        "survives": false,
+        "ms": 1.8923480020021088,
+        "transitions": 10215
+      },
+      {
+        "case": "420027-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.125736236572266,
+        "profitable": false,
+        "survives": false,
+        "ms": 1.8963570000778418,
+        "transitions": 10071
+      }
+    ],
+    "w128d8": [
+      {
+        "case": "420004-10",
+        "repeat": 0,
+        "index": 2,
+        "regret": 0.0,
+        "profitable": true,
+        "survives": true,
+        "ms": 1.7161989999294747,
+        "transitions": 14679
+      },
+      {
+        "case": "420004-7",
+        "repeat": 0,
+        "index": 0,
+        "regret": 5.382887840270996,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.4135179992299527,
+        "transitions": 16287
+      },
+      {
+        "case": "420008-14",
+        "repeat": 0,
+        "index": 0,
+        "regret": 6.487287998199463,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.1198760005063377,
+        "transitions": 16311
+      },
+      {
+        "case": "420009-15",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.682470321655273,
+        "profitable": false,
+        "survives": false,
+        "ms": 3.179603001626674,
+        "transitions": 16263
+      },
+      {
+        "case": "420009-6",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.85670280456543,
+        "profitable": false,
+        "survives": false,
+        "ms": 4.47671100118896,
+        "transitions": 16431
+      },
+      {
+        "case": "420011-11",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.681816101074219,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.248444998258492,
+        "transitions": 16311
+      },
+      {
+        "case": "420012-6",
+        "repeat": 0,
+        "index": 3,
+        "regret": 5.231838226318359,
+        "profitable": true,
+        "survives": true,
+        "ms": 3.89065300259972,
+        "transitions": 16335
+      },
+      {
+        "case": "420015-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 14.681193351745605,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.818941997247748,
+        "transitions": 16287
+      },
+      {
+        "case": "420020-17",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.164508819580078,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.7489469975989778,
+        "transitions": 16335
+      },
+      {
+        "case": "420022-19",
+        "repeat": 0,
+        "index": 0,
+        "regret": 18.896451950073242,
+        "profitable": false,
+        "survives": false,
+        "ms": 4.726540999399731,
+        "transitions": 16455
+      },
+      {
+        "case": "420024-18",
+        "repeat": 0,
+        "index": 0,
+        "regret": 4.589017868041992,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.411853001831332,
+        "transitions": 16335
+      },
+      {
+        "case": "420025-10",
+        "repeat": 0,
+        "index": 4,
+        "regret": 7.77806282043457,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.377928998612333,
+        "transitions": 16359
+      },
+      {
+        "case": "420027-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.125736236572266,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.3790980012563523,
+        "transitions": 16215
+      }
+    ],
+    "w128d12": [
+      {
+        "case": "420004-10",
+        "repeat": 0,
+        "index": 2,
+        "regret": 0.0,
+        "profitable": true,
+        "survives": true,
+        "ms": 2.9545819998020306,
+        "transitions": 26967
+      },
+      {
+        "case": "420004-7",
+        "repeat": 0,
+        "index": 0,
+        "regret": 5.382887840270996,
+        "profitable": false,
+        "survives": false,
+        "ms": 4.469323997909669,
+        "transitions": 28575
+      },
+      {
+        "case": "420008-14",
+        "repeat": 0,
+        "index": 0,
+        "regret": 6.487287998199463,
+        "profitable": false,
+        "survives": false,
+        "ms": 5.423472997790668,
+        "transitions": 28599
+      },
+      {
+        "case": "420009-15",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.682470321655273,
+        "profitable": false,
+        "survives": false,
+        "ms": 5.954364998615347,
+        "transitions": 28551
+      },
+      {
+        "case": "420009-6",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.85670280456543,
+        "profitable": false,
+        "survives": false,
+        "ms": 6.541901999298716,
+        "transitions": 28719
+      },
+      {
+        "case": "420011-11",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.681816101074219,
+        "profitable": false,
+        "survives": false,
+        "ms": 3.3892379979079124,
+        "transitions": 28599
+      },
+      {
+        "case": "420012-6",
+        "repeat": 0,
+        "index": 3,
+        "regret": 5.231838226318359,
+        "profitable": true,
+        "survives": true,
+        "ms": 6.0026529972674325,
+        "transitions": 28623
+      },
+      {
+        "case": "420015-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 14.681193351745605,
+        "profitable": false,
+        "survives": false,
+        "ms": 3.5633699990285095,
+        "transitions": 28575
+      },
+      {
+        "case": "420020-17",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.164508819580078,
+        "profitable": false,
+        "survives": false,
+        "ms": 5.653512998833321,
+        "transitions": 28623
+      },
+      {
+        "case": "420022-19",
+        "repeat": 0,
+        "index": 0,
+        "regret": 18.896451950073242,
+        "profitable": false,
+        "survives": false,
+        "ms": 6.0606070001085754,
+        "transitions": 28743
+      },
+      {
+        "case": "420024-18",
+        "repeat": 0,
+        "index": 0,
+        "regret": 4.589017868041992,
+        "profitable": false,
+        "survives": false,
+        "ms": 3.4416449998389,
+        "transitions": 28623
+      },
+      {
+        "case": "420025-10",
+        "repeat": 0,
+        "index": 4,
+        "regret": 7.77806282043457,
+        "profitable": false,
+        "survives": false,
+        "ms": 3.592854998714756,
+        "transitions": 28647
+      },
+      {
+        "case": "420027-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.125736236572266,
+        "profitable": false,
+        "survives": false,
+        "ms": 3.790681999817025,
+        "transitions": 28503
+      }
+    ],
+    "w512d4": [
+      {
+        "case": "420004-10",
+        "repeat": 0,
+        "index": 2,
+        "regret": 0.0,
+        "profitable": true,
+        "survives": true,
+        "ms": 2.1417360003397334,
+        "transitions": 2391
+      },
+      {
+        "case": "420004-7",
+        "repeat": 0,
+        "index": 0,
+        "regret": 5.382887840270996,
+        "profitable": false,
+        "survives": true,
+        "ms": 2.066518998617539,
+        "transitions": 6159
+      },
+      {
+        "case": "420008-14",
+        "repeat": 0,
+        "index": 0,
+        "regret": 6.487287998199463,
+        "profitable": false,
+        "survives": true,
+        "ms": 1.8228189983346965,
+        "transitions": 5679
+      },
+      {
+        "case": "420009-15",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.682470321655273,
+        "profitable": false,
+        "survives": true,
+        "ms": 2.6405469980090857,
+        "transitions": 6087
+      },
+      {
+        "case": "420009-6",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.85670280456543,
+        "profitable": false,
+        "survives": true,
+        "ms": 2.9111140029272065,
+        "transitions": 8127
+      },
+      {
+        "case": "420011-11",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.681816101074219,
+        "profitable": false,
+        "survives": true,
+        "ms": 2.010819000133779,
+        "transitions": 6087
+      },
+      {
+        "case": "420012-6",
+        "repeat": 0,
+        "index": 0,
+        "regret": 17.595748901367188,
+        "profitable": false,
+        "survives": true,
+        "ms": 4.6302779992402066,
+        "transitions": 6855
+      },
+      {
+        "case": "420015-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 14.681193351745605,
+        "profitable": false,
+        "survives": true,
+        "ms": 2.116882002155762,
+        "transitions": 5871
+      },
+      {
+        "case": "420020-17",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.164508819580078,
+        "profitable": false,
+        "survives": true,
+        "ms": 2.241696998680709,
+        "transitions": 6783
+      },
+      {
+        "case": "420022-19",
+        "repeat": 0,
+        "index": 0,
+        "regret": 18.896451950073242,
+        "profitable": false,
+        "survives": true,
+        "ms": 4.419700999278575,
+        "transitions": 8607
+      },
+      {
+        "case": "420024-18",
+        "repeat": 0,
+        "index": 0,
+        "regret": 4.589017868041992,
+        "profitable": false,
+        "survives": true,
+        "ms": 3.1758080003783107,
+        "transitions": 6327
+      },
+      {
+        "case": "420025-10",
+        "repeat": 0,
+        "index": 4,
+        "regret": 7.77806282043457,
+        "profitable": false,
+        "survives": true,
+        "ms": 3.198941998562077,
+        "transitions": 6807
+      },
+      {
+        "case": "420027-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.125736236572266,
+        "profitable": false,
+        "survives": true,
+        "ms": 3.9067629986675456,
+        "transitions": 5583
+      }
+    ],
+    "w512d6": [
+      {
+        "case": "420004-10",
+        "repeat": 0,
+        "index": 2,
+        "regret": 0.0,
+        "profitable": true,
+        "survives": true,
+        "ms": 4.792779000126757,
+        "transitions": 22695
+      },
+      {
+        "case": "420004-7",
+        "repeat": 0,
+        "index": 0,
+        "regret": 5.382887840270996,
+        "profitable": false,
+        "survives": false,
+        "ms": 4.250472000421723,
+        "transitions": 30735
+      },
+      {
+        "case": "420008-14",
+        "repeat": 0,
+        "index": 4,
+        "regret": 1.737248420715332,
+        "profitable": true,
+        "survives": true,
+        "ms": 3.549324999767123,
+        "transitions": 30255
+      },
+      {
+        "case": "420009-15",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.682470321655273,
+        "profitable": false,
+        "survives": false,
+        "ms": 5.124835999595234,
+        "transitions": 30663
+      },
+      {
+        "case": "420009-6",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.85670280456543,
+        "profitable": false,
+        "survives": false,
+        "ms": 4.749913001433015,
+        "transitions": 32703
+      },
+      {
+        "case": "420011-11",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.681816101074219,
+        "profitable": false,
+        "survives": false,
+        "ms": 2.846397997927852,
+        "transitions": 30663
+      },
+      {
+        "case": "420012-6",
+        "repeat": 0,
+        "index": 3,
+        "regret": 5.231838226318359,
+        "profitable": true,
+        "survives": true,
+        "ms": 4.87098200028413,
+        "transitions": 31431
+      },
+      {
+        "case": "420015-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 14.681193351745605,
+        "profitable": false,
+        "survives": false,
+        "ms": 3.072850999160437,
+        "transitions": 30447
+      },
+      {
+        "case": "420020-17",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.164508819580078,
+        "profitable": false,
+        "survives": false,
+        "ms": 3.3504780003568158,
+        "transitions": 31359
+      },
+      {
+        "case": "420022-19",
+        "repeat": 0,
+        "index": 0,
+        "regret": 18.896451950073242,
+        "profitable": false,
+        "survives": false,
+        "ms": 5.182572000194341,
+        "transitions": 33183
+      },
+      {
+        "case": "420024-18",
+        "repeat": 0,
+        "index": 0,
+        "regret": 4.589017868041992,
+        "profitable": false,
+        "survives": false,
+        "ms": 3.54833099845564,
+        "transitions": 30903
+      },
+      {
+        "case": "420025-10",
+        "repeat": 0,
+        "index": 4,
+        "regret": 7.77806282043457,
+        "profitable": false,
+        "survives": false,
+        "ms": 3.1593029998475686,
+        "transitions": 31383
+      },
+      {
+        "case": "420027-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.125736236572266,
+        "profitable": false,
+        "survives": false,
+        "ms": 3.178801001922693,
+        "transitions": 30159
+      }
+    ],
+    "w512d8": [
+      {
+        "case": "420004-10",
+        "repeat": 0,
+        "index": 2,
+        "regret": 0.0,
+        "profitable": true,
+        "survives": true,
+        "ms": 3.0203669994079974,
+        "transitions": 47271
+      },
+      {
+        "case": "420004-7",
+        "repeat": 0,
+        "index": 0,
+        "regret": 5.382887840270996,
+        "profitable": false,
+        "survives": false,
+        "ms": 4.347588001110125,
+        "transitions": 55311
+      },
+      {
+        "case": "420008-14",
+        "repeat": 0,
+        "index": 4,
+        "regret": 1.737248420715332,
+        "profitable": true,
+        "survives": true,
+        "ms": 3.6619029997382313,
+        "transitions": 54831
+      },
+      {
+        "case": "420009-15",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.682470321655273,
+        "profitable": false,
+        "survives": false,
+        "ms": 5.605252001259942,
+        "transitions": 55239
+      },
+      {
+        "case": "420009-6",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.85670280456543,
+        "profitable": false,
+        "survives": false,
+        "ms": 6.867080999654718,
+        "transitions": 57279
+      },
+      {
+        "case": "420011-11",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.681816101074219,
+        "profitable": false,
+        "survives": false,
+        "ms": 3.919984999811277,
+        "transitions": 55239
+      },
+      {
+        "case": "420012-6",
+        "repeat": 0,
+        "index": 3,
+        "regret": 5.231838226318359,
+        "profitable": true,
+        "survives": true,
+        "ms": 6.645500998274656,
+        "transitions": 56007
+      },
+      {
+        "case": "420015-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 14.681193351745605,
+        "profitable": false,
+        "survives": false,
+        "ms": 4.4752819994755555,
+        "transitions": 55023
+      },
+      {
+        "case": "420020-17",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.164508819580078,
+        "profitable": false,
+        "survives": false,
+        "ms": 5.519204998563509,
+        "transitions": 55935
+      },
+      {
+        "case": "420022-19",
+        "repeat": 0,
+        "index": 0,
+        "regret": 18.896451950073242,
+        "profitable": false,
+        "survives": false,
+        "ms": 8.932763001212152,
+        "transitions": 57759
+      },
+      {
+        "case": "420024-18",
+        "repeat": 0,
+        "index": 0,
+        "regret": 4.589017868041992,
+        "profitable": false,
+        "survives": false,
+        "ms": 5.0340759989921935,
+        "transitions": 55479
+      },
+      {
+        "case": "420025-10",
+        "repeat": 0,
+        "index": 4,
+        "regret": 7.77806282043457,
+        "profitable": false,
+        "survives": false,
+        "ms": 5.891094999242341,
+        "transitions": 55959
+      },
+      {
+        "case": "420027-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.125736236572266,
+        "profitable": false,
+        "survives": false,
+        "ms": 4.387346001749393,
+        "transitions": 54735
+      }
+    ],
+    "w512d12": [
+      {
+        "case": "420004-10",
+        "repeat": 0,
+        "index": 2,
+        "regret": 0.0,
+        "profitable": true,
+        "survives": true,
+        "ms": 6.345943998894654,
+        "transitions": 96423
+      },
+      {
+        "case": "420004-7",
+        "repeat": 0,
+        "index": 0,
+        "regret": 5.382887840270996,
+        "profitable": false,
+        "survives": false,
+        "ms": 6.381192000844749,
+        "transitions": 104463
+      },
+      {
+        "case": "420008-14",
+        "repeat": 0,
+        "index": 4,
+        "regret": 1.737248420715332,
+        "profitable": true,
+        "survives": true,
+        "ms": 5.594986003416125,
+        "transitions": 103983
+      },
+      {
+        "case": "420009-15",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.682470321655273,
+        "profitable": false,
+        "survives": false,
+        "ms": 8.426050000707619,
+        "transitions": 104391
+      },
+      {
+        "case": "420009-6",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.85670280456543,
+        "profitable": false,
+        "survives": false,
+        "ms": 17.080607001844328,
+        "transitions": 106431
+      },
+      {
+        "case": "420011-11",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.681816101074219,
+        "profitable": false,
+        "survives": false,
+        "ms": 8.248333000665298,
+        "transitions": 104391
+      },
+      {
+        "case": "420012-6",
+        "repeat": 0,
+        "index": 3,
+        "regret": 5.231838226318359,
+        "profitable": true,
+        "survives": true,
+        "ms": 11.4177479990758,
+        "transitions": 105159
+      },
+      {
+        "case": "420015-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 14.681193351745605,
+        "profitable": false,
+        "survives": false,
+        "ms": 7.317046001844574,
+        "transitions": 104175
+      },
+      {
+        "case": "420020-17",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.164508819580078,
+        "profitable": false,
+        "survives": false,
+        "ms": 8.09334799851058,
+        "transitions": 105087
+      },
+      {
+        "case": "420022-19",
+        "repeat": 0,
+        "index": 0,
+        "regret": 18.896451950073242,
+        "profitable": false,
+        "survives": false,
+        "ms": 11.645370002952404,
+        "transitions": 106911
+      },
+      {
+        "case": "420024-18",
+        "repeat": 0,
+        "index": 0,
+        "regret": 4.589017868041992,
+        "profitable": false,
+        "survives": false,
+        "ms": 7.354403001954779,
+        "transitions": 104631
+      },
+      {
+        "case": "420025-10",
+        "repeat": 0,
+        "index": 4,
+        "regret": 7.77806282043457,
+        "profitable": false,
+        "survives": false,
+        "ms": 7.161008001276059,
+        "transitions": 105111
+      },
+      {
+        "case": "420027-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.125736236572266,
+        "profitable": false,
+        "survives": false,
+        "ms": 9.154315001069335,
+        "transitions": 103887
+      }
+    ],
+    "w1024d4": [
+      {
+        "case": "420004-10",
+        "repeat": 0,
+        "index": 2,
+        "regret": 0.0,
+        "profitable": true,
+        "survives": true,
+        "ms": 2.3282389993255492,
+        "transitions": 2391
+      },
+      {
+        "case": "420004-7",
+        "repeat": 0,
+        "index": 0,
+        "regret": 5.382887840270996,
+        "profitable": false,
+        "survives": true,
+        "ms": 3.4715479996521026,
+        "transitions": 6159
+      },
+      {
+        "case": "420008-14",
+        "repeat": 0,
+        "index": 0,
+        "regret": 6.487287998199463,
+        "profitable": false,
+        "survives": true,
+        "ms": 3.119053002592409,
+        "transitions": 5679
+      },
+      {
+        "case": "420009-15",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.682470321655273,
+        "profitable": false,
+        "survives": true,
+        "ms": 5.433591999462806,
+        "transitions": 6087
+      },
+      {
+        "case": "420009-6",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.85670280456543,
+        "profitable": false,
+        "survives": true,
+        "ms": 4.758881001180271,
+        "transitions": 8127
+      },
+      {
+        "case": "420011-11",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.681816101074219,
+        "profitable": false,
+        "survives": true,
+        "ms": 3.153984998789383,
+        "transitions": 6087
+      },
+      {
+        "case": "420012-6",
+        "repeat": 0,
+        "index": 0,
+        "regret": 17.595748901367188,
+        "profitable": false,
+        "survives": true,
+        "ms": 5.114591000165092,
+        "transitions": 6855
+      },
+      {
+        "case": "420015-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 14.681193351745605,
+        "profitable": false,
+        "survives": true,
+        "ms": 4.411980000440963,
+        "transitions": 5871
+      },
+      {
+        "case": "420020-17",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.164508819580078,
+        "profitable": false,
+        "survives": true,
+        "ms": 4.757458998938091,
+        "transitions": 6783
+      },
+      {
+        "case": "420022-19",
+        "repeat": 0,
+        "index": 0,
+        "regret": 18.896451950073242,
+        "profitable": false,
+        "survives": true,
+        "ms": 4.917189999105176,
+        "transitions": 8607
+      },
+      {
+        "case": "420024-18",
+        "repeat": 0,
+        "index": 0,
+        "regret": 4.589017868041992,
+        "profitable": false,
+        "survives": true,
+        "ms": 3.1486750012845732,
+        "transitions": 6327
+      },
+      {
+        "case": "420025-10",
+        "repeat": 0,
+        "index": 4,
+        "regret": 7.77806282043457,
+        "profitable": false,
+        "survives": true,
+        "ms": 3.5354840001673438,
+        "transitions": 6807
+      },
+      {
+        "case": "420027-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.125736236572266,
+        "profitable": false,
+        "survives": true,
+        "ms": 3.4832950004783925,
+        "transitions": 5583
+      }
+    ],
+    "w1024d6": [
+      {
+        "case": "420004-10",
+        "repeat": 0,
+        "index": 2,
+        "regret": 0.0,
+        "profitable": true,
+        "survives": true,
+        "ms": 3.2543550005357247,
+        "transitions": 34983
+      },
+      {
+        "case": "420004-7",
+        "repeat": 0,
+        "index": 0,
+        "regret": 5.382887840270996,
+        "profitable": false,
+        "survives": true,
+        "ms": 5.158291001862381,
+        "transitions": 55311
+      },
+      {
+        "case": "420008-14",
+        "repeat": 0,
+        "index": 4,
+        "regret": 1.737248420715332,
+        "profitable": true,
+        "survives": true,
+        "ms": 4.647119003493572,
+        "transitions": 54831
+      },
+      {
+        "case": "420009-15",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.682470321655273,
+        "profitable": false,
+        "survives": false,
+        "ms": 5.746085000282619,
+        "transitions": 55239
+      },
+      {
+        "case": "420009-6",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.85670280456543,
+        "profitable": false,
+        "survives": false,
+        "ms": 6.760100000974489,
+        "transitions": 57279
+      },
+      {
+        "case": "420011-11",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.681816101074219,
+        "profitable": false,
+        "survives": false,
+        "ms": 5.741158998716855,
+        "transitions": 55239
+      },
+      {
+        "case": "420012-6",
+        "repeat": 0,
+        "index": 3,
+        "regret": 5.231838226318359,
+        "profitable": true,
+        "survives": true,
+        "ms": 6.70661900221603,
+        "transitions": 56007
+      },
+      {
+        "case": "420015-12",
+        "repeat": 0,
+        "index": 1,
+        "regret": 0.0,
+        "profitable": true,
+        "survives": true,
+        "ms": 5.185812999116024,
+        "transitions": 55023
+      },
+      {
+        "case": "420020-17",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.164508819580078,
+        "profitable": false,
+        "survives": false,
+        "ms": 5.354468001314672,
+        "transitions": 55935
+      },
+      {
+        "case": "420022-19",
+        "repeat": 0,
+        "index": 0,
+        "regret": 18.896451950073242,
+        "profitable": false,
+        "survives": false,
+        "ms": 6.849801000498701,
+        "transitions": 57759
+      },
+      {
+        "case": "420024-18",
+        "repeat": 0,
+        "index": 0,
+        "regret": 4.589017868041992,
+        "profitable": false,
+        "survives": false,
+        "ms": 5.366109002352459,
+        "transitions": 55479
+      },
+      {
+        "case": "420025-10",
+        "repeat": 0,
+        "index": 4,
+        "regret": 7.77806282043457,
+        "profitable": false,
+        "survives": false,
+        "ms": 4.967540000507142,
+        "transitions": 55959
+      },
+      {
+        "case": "420027-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.125736236572266,
+        "profitable": false,
+        "survives": false,
+        "ms": 5.420094999863068,
+        "transitions": 54735
+      }
+    ],
+    "w1024d8": [
+      {
+        "case": "420004-10",
+        "repeat": 0,
+        "index": 2,
+        "regret": 0.0,
+        "profitable": true,
+        "survives": true,
+        "ms": 6.075946999771986,
+        "transitions": 84135
+      },
+      {
+        "case": "420004-7",
+        "repeat": 0,
+        "index": 0,
+        "regret": 5.382887840270996,
+        "profitable": false,
+        "survives": false,
+        "ms": 9.718725999846356,
+        "transitions": 104463
+      },
+      {
+        "case": "420008-14",
+        "repeat": 0,
+        "index": 4,
+        "regret": 1.737248420715332,
+        "profitable": true,
+        "survives": true,
+        "ms": 8.949705999839352,
+        "transitions": 103983
+      },
+      {
+        "case": "420009-15",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.682470321655273,
+        "profitable": false,
+        "survives": false,
+        "ms": 8.028062002267689,
+        "transitions": 104391
+      },
+      {
+        "case": "420009-6",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.85670280456543,
+        "profitable": false,
+        "survives": false,
+        "ms": 9.761674002220389,
+        "transitions": 106431
+      },
+      {
+        "case": "420011-11",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.681816101074219,
+        "profitable": false,
+        "survives": false,
+        "ms": 6.720230001519667,
+        "transitions": 104391
+      },
+      {
+        "case": "420012-6",
+        "repeat": 0,
+        "index": 3,
+        "regret": 5.231838226318359,
+        "profitable": true,
+        "survives": true,
+        "ms": 12.425078999513062,
+        "transitions": 105159
+      },
+      {
+        "case": "420015-12",
+        "repeat": 0,
+        "index": 1,
+        "regret": 0.0,
+        "profitable": true,
+        "survives": true,
+        "ms": 7.607531002577161,
+        "transitions": 104175
+      },
+      {
+        "case": "420020-17",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.164508819580078,
+        "profitable": false,
+        "survives": false,
+        "ms": 7.4346549990877975,
+        "transitions": 105087
+      },
+      {
+        "case": "420022-19",
+        "repeat": 0,
+        "index": 0,
+        "regret": 18.896451950073242,
+        "profitable": false,
+        "survives": false,
+        "ms": 9.76091100164922,
+        "transitions": 106911
+      },
+      {
+        "case": "420024-18",
+        "repeat": 0,
+        "index": 0,
+        "regret": 4.589017868041992,
+        "profitable": false,
+        "survives": false,
+        "ms": 6.797430000005988,
+        "transitions": 104631
+      },
+      {
+        "case": "420025-10",
+        "repeat": 0,
+        "index": 4,
+        "regret": 7.77806282043457,
+        "profitable": false,
+        "survives": false,
+        "ms": 6.788090999179985,
+        "transitions": 105111
+      },
+      {
+        "case": "420027-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.125736236572266,
+        "profitable": false,
+        "survives": false,
+        "ms": 7.139806999475695,
+        "transitions": 103887
+      }
+    ],
+    "w1024d12": [
+      {
+        "case": "420004-10",
+        "repeat": 0,
+        "index": 2,
+        "regret": 0.0,
+        "profitable": true,
+        "survives": true,
+        "ms": 9.974075001082383,
+        "transitions": 182439
+      },
+      {
+        "case": "420004-7",
+        "repeat": 0,
+        "index": 0,
+        "regret": 5.382887840270996,
+        "profitable": false,
+        "survives": false,
+        "ms": 12.04794099976425,
+        "transitions": 202767
+      },
+      {
+        "case": "420008-14",
+        "repeat": 0,
+        "index": 4,
+        "regret": 1.737248420715332,
+        "profitable": true,
+        "survives": true,
+        "ms": 10.927618001005612,
+        "transitions": 202287
+      },
+      {
+        "case": "420009-15",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.682470321655273,
+        "profitable": false,
+        "survives": false,
+        "ms": 15.120531999855302,
+        "transitions": 202695
+      },
+      {
+        "case": "420009-6",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.85670280456543,
+        "profitable": false,
+        "survives": false,
+        "ms": 18.128395000530872,
+        "transitions": 204735
+      },
+      {
+        "case": "420011-11",
+        "repeat": 0,
+        "index": 0,
+        "regret": 9.681816101074219,
+        "profitable": false,
+        "survives": false,
+        "ms": 11.86458899974241,
+        "transitions": 202695
+      },
+      {
+        "case": "420012-6",
+        "repeat": 0,
+        "index": 3,
+        "regret": 5.231838226318359,
+        "profitable": true,
+        "survives": true,
+        "ms": 16.28697900014231,
+        "transitions": 203463
+      },
+      {
+        "case": "420015-12",
+        "repeat": 0,
+        "index": 1,
+        "regret": 0.0,
+        "profitable": true,
+        "survives": true,
+        "ms": 11.501863002195023,
+        "transitions": 202479
+      },
+      {
+        "case": "420020-17",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.164508819580078,
+        "profitable": false,
+        "survives": false,
+        "ms": 12.143623000156367,
+        "transitions": 203391
+      },
+      {
+        "case": "420022-19",
+        "repeat": 0,
+        "index": 0,
+        "regret": 18.896451950073242,
+        "profitable": false,
+        "survives": false,
+        "ms": 16.187879999051802,
+        "transitions": 205215
+      },
+      {
+        "case": "420024-18",
+        "repeat": 0,
+        "index": 0,
+        "regret": 4.589017868041992,
+        "profitable": false,
+        "survives": false,
+        "ms": 10.682149997592205,
+        "transitions": 202935
+      },
+      {
+        "case": "420025-10",
+        "repeat": 0,
+        "index": 4,
+        "regret": 7.77806282043457,
+        "profitable": false,
+        "survives": false,
+        "ms": 11.935530998016475,
+        "transitions": 203415
+      },
+      {
+        "case": "420027-12",
+        "repeat": 0,
+        "index": 0,
+        "regret": 20.125736236572266,
+        "profitable": false,
+        "survives": false,
+        "ms": 15.875869001320098,
+        "transitions": 202191
+      }
+    ]
+  }
+}

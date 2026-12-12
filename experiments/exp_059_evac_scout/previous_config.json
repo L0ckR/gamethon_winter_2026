@@ -1,0 +1,7 @@
+{
+  "exp_id": "exp_058_apex_red_city",
+  "version_id": "exp_058_apex_red_city",
+  "archetype": "red_city",
+  "params": {},
+  "description": "Apex Red City Protocol: proven_safe highway + exact wall_cells vs spawn separation + 300k full-map A* without soft_outer_r dead-end trap + exact center exit-room entry & CELL_EXIT stop + fragile wounded highway shield"
+}

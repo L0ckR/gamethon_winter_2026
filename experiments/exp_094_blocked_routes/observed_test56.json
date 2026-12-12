@@ -1,0 +1,58 @@
+{
+  "round": 56,
+  "through": 333,
+  "cases": [
+    {
+      "turn": 329,
+      "id": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+      "obstruction": "wall",
+      "original": [
+        [
+          154,
+          707
+        ],
+        [
+          153,
+          707
+        ],
+        [
+          153,
+          706
+        ],
+        [
+          153,
+          705
+        ]
+      ],
+      "sent": [
+        [
+          154,
+          707
+        ],
+        [
+          153,
+          707
+        ],
+        [
+          153,
+          706
+        ]
+      ],
+      "accepted": true,
+      "matched": true,
+      "outcome": {
+        "mouseId": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+        "action": "move",
+        "requested": 3,
+        "steps": 3,
+        "completed": true,
+        "alive": true,
+        "position": [
+          153,
+          706
+        ],
+        "facing": "up"
+      }
+    }
+  ]
+}

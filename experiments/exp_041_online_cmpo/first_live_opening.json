@@ -1,0 +1,12 @@
+{
+  "match": "bc-10342",
+  "turns": 100,
+  "mouse_turns": 377,
+  "stationary": 19,
+  "repeat": 4,
+  "causes": {
+    "move/border": 1,
+    "move/collision": 2,
+    "turn/ok": 1
+  }
+}

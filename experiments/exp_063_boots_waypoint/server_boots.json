@@ -1,0 +1,12 @@
+{
+  "mouse_id": "b3d9a133-dff3-41b6-97c8-f2f24c8d9de1",
+  "turn_through": 742,
+  "first_observed_boots": 557,
+  "closest_radius": 84.8,
+  "confirmed_ordinary_moves": {
+    "turns": 133,
+    "steps": 581,
+    "turns_over_5": 53,
+    "steps_over_5": 101
+  }
+}

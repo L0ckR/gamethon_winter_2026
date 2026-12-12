@@ -1,0 +1,30 @@
+{
+  "exp_id": "exp_053_ppo_muon",
+  "parent_id": "exp_052_giga_rl_v4",
+  "archetype": "giga_v3",
+  "params": {
+    "ckpt": "experiments/exp_053_ppo_muon/muon/latest.pt",
+    "deterministic": true
+  },
+  "start_update": 210,
+  "finish_update": 215,
+  "policy_optimizer": "Muon on trainable squad_tf matrices; AdamW on remaining trainable parameters",
+  "muon_adjust_lr_fn": "match_rms_adamw",
+  "lr": 3.75e-06,
+  "minibatch": 64,
+  "ppo_epochs": 4,
+  "target_kl": 0.015,
+  "aux_updates": 0,
+  "workers": 1,
+  "training_episode_turns": 260,
+  "seeds": [
+    53101,
+    53102,
+    53103,
+    53104
+  ],
+  "teams": 25,
+  "turns": 900,
+  "replay_seed": 53101,
+  "device": "NVIDIA GeForce RTX 4080 SUPER"
+}

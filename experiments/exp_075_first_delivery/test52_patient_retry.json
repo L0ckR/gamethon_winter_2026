@@ -1,0 +1,31 @@
+{
+  "round": 52,
+  "variant": "patient_retry",
+  "through": 60,
+  "actual_recalls": [
+    {
+      "turn": 47,
+      "alive": 1,
+      "coins": 0,
+      "control_recall": true,
+      "candidate_recall": true,
+      "move_response": {
+        "code": 0,
+        "errors": []
+      }
+    }
+  ],
+  "additional_first_recalls": [],
+  "observed_waves": [
+    {
+      "first_seen": 1,
+      "closest": 334.9,
+      "last_seen": 47
+    },
+    {
+      "first_seen": 53,
+      "closest": 368.9,
+      "last_seen": 60
+    }
+  ]
+}

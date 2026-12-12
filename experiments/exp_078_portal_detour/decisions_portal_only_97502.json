@@ -1,0 +1,14 @@
+[
+  {
+    "turn": 70,
+    "mouse_id": "cand_waypoint_scout-m3",
+    "entrance": [
+      304,
+      132
+    ],
+    "approach": 2,
+    "walk_cost": 80,
+    "expected_after": 55.94,
+    "gain": 16.06
+  }
+]

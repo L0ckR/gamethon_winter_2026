@@ -1,0 +1,137 @@
+{
+  "first": 2,
+  "last": 158,
+  "counts": {
+    "turns": 157,
+    "mouse_turns": 524,
+    "contact": 100,
+    "recall": 1,
+    "rejected": 0,
+    "eligible": 6,
+    "healed": 5,
+    "attacks": 11,
+    "known_hatch_steps": 0,
+    "collision": 1,
+    "trap": 10
+  },
+  "deaths": [
+    [
+      49,
+      "dead",
+      [
+        603,
+        115
+      ],
+      1
+    ],
+    [
+      59,
+      "trap",
+      [
+        585,
+        141
+      ],
+      0
+    ],
+    [
+      72,
+      "trap",
+      [
+        591,
+        143
+      ],
+      4
+    ],
+    [
+      132,
+      "trap",
+      [
+        586,
+        127
+      ],
+      1
+    ],
+    [
+      149,
+      "dead",
+      [
+        484,
+        26
+      ],
+      0
+    ],
+    [
+      151,
+      "dead",
+      [
+        499,
+        29
+      ],
+      0
+    ]
+  ],
+  "attacks": [
+    [
+      24,
+      "f6581c87-415e-4f0c-8766-e929fc34f7b4",
+      "238d23327a2c7a34de2372da62580a6b"
+    ],
+    [
+      27,
+      "4ebf8417-2545-43ab-bc19-2ee27a69c720",
+      "566cfca70d8b80df08569663a4a0e25d"
+    ],
+    [
+      28,
+      "f6581c87-415e-4f0c-8766-e929fc34f7b4",
+      "238d23327a2c7a34de2372da62580a6b"
+    ],
+    [
+      71,
+      "917f156b-c837-49ef-8847-8b400e6c24be",
+      "99fd31e1f9415eea03adf2d06a532c66"
+    ],
+    [
+      77,
+      "917f156b-c837-49ef-8847-8b400e6c24be",
+      "711144b1efb0a9f6faa94db647d8522e"
+    ],
+    [
+      83,
+      "c2b1073a-6d5a-41db-82e5-681aeca686af",
+      "b0f1dee5f1576db395e5e494df1522a8"
+    ],
+    [
+      86,
+      "917f156b-c837-49ef-8847-8b400e6c24be",
+      "b0f1dee5f1576db395e5e494df1522a8"
+    ],
+    [
+      109,
+      "c2b1073a-6d5a-41db-82e5-681aeca686af",
+      "f17264ff571a26409c214be288d3e278"
+    ],
+    [
+      140,
+      "b6e6fea9-f819-4945-8624-261bbccfa3f7",
+      "42230e4338853037d8be1ac7756c63e1"
+    ],
+    [
+      147,
+      "f6581c87-415e-4f0c-8766-e929fc34f7b4",
+      "42230e4338853037d8be1ac7756c63e1"
+    ],
+    [
+      153,
+      "f6581c87-415e-4f0c-8766-e929fc34f7b4",
+      "3d1e7606a12d0213f355a2a423e188fb"
+    ]
+  ],
+  "round_id": "18534-7191d5",
+  "version": "exp_055_pack_fight",
+  "ppo_update": 340,
+  "ppo_lr": 2e-06,
+  "gpu_pct": 12,
+  "gpu_mib": 10334,
+  "checkpoint": "round_reviews/test-23/candidate.pt"
+}

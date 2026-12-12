@@ -1,0 +1,10 @@
+{
+  "local_experiment": "exp_068_three_groups",
+  "local_match": "v3-345895",
+  "local_seed": 345895,
+  "local_turn": 165,
+  "time": 1797071793.817673,
+  "server_experiment": "exp_066_cap_scout",
+  "server_round": "dats-escape-test-50",
+  "server_turn": 561
+}

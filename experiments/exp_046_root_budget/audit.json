@@ -1,0 +1,631 @@
+[
+  {
+    "seed": 463200,
+    "kind": "combat",
+    "best_passive": 7.552476109926589,
+    "budgets": {
+      "12": {
+        "plans": 12,
+        "attacks": 11,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": -0.1450374464870334
+      },
+      "24": {
+        "plans": 24,
+        "attacks": 17,
+        "profitable": 1,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": -0.1450374464870334
+      },
+      "48": {
+        "plans": 48,
+        "attacks": 30,
+        "profitable": 3,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": -0.1450374464870334
+      }
+    }
+  },
+  {
+    "seed": 463202,
+    "kind": "contested",
+    "best_passive": 70.8977426296075,
+    "budgets": {
+      "12": {
+        "plans": 12,
+        "attacks": 8,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": 4.653378053834762
+      },
+      "24": {
+        "plans": 24,
+        "attacks": 17,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": 4.653378053834762
+      },
+      "48": {
+        "plans": 48,
+        "attacks": 29,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": false,
+        "selected_profitable": false,
+        "selected_utility": 29.206784446401883
+      }
+    }
+  },
+  {
+    "seed": 463203,
+    "kind": "combat",
+    "best_passive": -1.3075201496488038,
+    "budgets": {
+      "12": {
+        "plans": 12,
+        "attacks": 5,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": -3.624876356148563
+      },
+      "24": {
+        "plans": 24,
+        "attacks": 7,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": -3.624876356148563
+      },
+      "48": {
+        "plans": 48,
+        "attacks": 14,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": -3.624876356148563
+      }
+    }
+  },
+  {
+    "seed": 463205,
+    "kind": "contested",
+    "best_passive": 16.34569852212297,
+    "budgets": {
+      "12": {
+        "plans": 12,
+        "attacks": 2,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": -1.9998101271677116
+      },
+      "24": {
+        "plans": 24,
+        "attacks": 3,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": -1.9998101271677116
+      },
+      "48": {
+        "plans": 48,
+        "attacks": 6,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": -1.9998101271677116
+      }
+    }
+  },
+  {
+    "seed": 463206,
+    "kind": "combat",
+    "best_passive": 31.10877888805362,
+    "budgets": {
+      "12": {
+        "plans": 12,
+        "attacks": 7,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": 6.0957472346290995
+      },
+      "24": {
+        "plans": 24,
+        "attacks": 10,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": 6.0957472346290995
+      },
+      "48": {
+        "plans": 48,
+        "attacks": 24,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": 14.465518212000383
+      }
+    }
+  },
+  {
+    "seed": 463208,
+    "kind": "contested",
+    "best_passive": 10.747545475033819,
+    "budgets": {
+      "12": {
+        "plans": 12,
+        "attacks": 5,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": 6.506747258790082
+      },
+      "24": {
+        "plans": 24,
+        "attacks": 14,
+        "profitable": 3,
+        "surviving_profitable": 1,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": 6.506747258790082
+      },
+      "48": {
+        "plans": 48,
+        "attacks": 27,
+        "profitable": 7,
+        "surviving_profitable": 2,
+        "top_before_guard_profitable": true,
+        "selected_attack": true,
+        "selected_profitable": true,
+        "selected_utility": 18.598313209604758
+      }
+    }
+  },
+  {
+    "seed": 463209,
+    "kind": "combat",
+    "best_passive": 7.94122342494278,
+    "budgets": {
+      "12": {
+        "plans": 12,
+        "attacks": 5,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": -4.673339082729998
+      },
+      "24": {
+        "plans": 24,
+        "attacks": 13,
+        "profitable": 2,
+        "surviving_profitable": 1,
+        "top_before_guard_profitable": true,
+        "selected_attack": true,
+        "selected_profitable": true,
+        "selected_utility": 28.04772946121868
+      },
+      "48": {
+        "plans": 48,
+        "attacks": 28,
+        "profitable": 4,
+        "surviving_profitable": 1,
+        "top_before_guard_profitable": true,
+        "selected_attack": true,
+        "selected_profitable": true,
+        "selected_utility": 28.04772946121868
+      }
+    }
+  },
+  {
+    "seed": 463211,
+    "kind": "contested",
+    "best_passive": 5.286074809893485,
+    "budgets": {
+      "12": {
+        "plans": 12,
+        "attacks": 5,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": false,
+        "selected_profitable": false,
+        "selected_utility": -3.9068158804792
+      },
+      "24": {
+        "plans": 24,
+        "attacks": 8,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": 3.0931841195208
+      },
+      "48": {
+        "plans": 48,
+        "attacks": 16,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": 3.0931841195208
+      }
+    }
+  },
+  {
+    "seed": 463212,
+    "kind": "combat",
+    "best_passive": 13.82409330715188,
+    "budgets": {
+      "12": {
+        "plans": 12,
+        "attacks": 3,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": 8.579586753202602
+      },
+      "24": {
+        "plans": 24,
+        "attacks": 9,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": 8.294317806964001
+      },
+      "48": {
+        "plans": 48,
+        "attacks": 20,
+        "profitable": 1,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": 8.294317806964001
+      }
+    }
+  },
+  {
+    "seed": 463215,
+    "kind": "combat",
+    "best_passive": 20.22746960825259,
+    "budgets": {
+      "12": {
+        "plans": 12,
+        "attacks": 7,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": 13.816333622234927
+      },
+      "24": {
+        "plans": 24,
+        "attacks": 10,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": 13.816333622234927
+      },
+      "48": {
+        "plans": 48,
+        "attacks": 22,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": 13.816333622234927
+      }
+    }
+  },
+  {
+    "seed": 463218,
+    "kind": "combat",
+    "best_passive": 7.014197276813388,
+    "budgets": {
+      "12": {
+        "plans": 12,
+        "attacks": 8,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": -0.22367902596293104
+      },
+      "24": {
+        "plans": 24,
+        "attacks": 11,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": -1.5909158638388905
+      },
+      "48": {
+        "plans": 48,
+        "attacks": 21,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": -1.8533682507817004
+      }
+    }
+  },
+  {
+    "seed": 463221,
+    "kind": "combat",
+    "best_passive": 5.112797234270402,
+    "budgets": {
+      "12": {
+        "plans": 12,
+        "attacks": 3,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": -6.024357798986
+      },
+      "24": {
+        "plans": 24,
+        "attacks": 6,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": -6.024357798986
+      },
+      "48": {
+        "plans": 48,
+        "attacks": 14,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": -6.024357798986
+      }
+    }
+  },
+  {
+    "seed": 463227,
+    "kind": "combat",
+    "best_passive": 8.970731501148554,
+    "budgets": {
+      "12": {
+        "plans": 12,
+        "attacks": 6,
+        "profitable": 1,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": false,
+        "selected_profitable": false,
+        "selected_utility": -19.00186144161236
+      },
+      "24": {
+        "plans": 24,
+        "attacks": 15,
+        "profitable": 1,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": -15.229209811406621
+      },
+      "48": {
+        "plans": 48,
+        "attacks": 26,
+        "profitable": 1,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": false,
+        "selected_profitable": false,
+        "selected_utility": -16.90440423943068
+      }
+    }
+  },
+  {
+    "seed": 463230,
+    "kind": "combat",
+    "best_passive": 10.043600659896459,
+    "budgets": {
+      "12": {
+        "plans": 12,
+        "attacks": 7,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": false,
+        "selected_profitable": false,
+        "selected_utility": 10.043600659896459
+      },
+      "24": {
+        "plans": 24,
+        "attacks": 15,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": -10.620300400000001
+      },
+      "48": {
+        "plans": 48,
+        "attacks": 31,
+        "profitable": 2,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": 5.1356199881095
+      }
+    }
+  },
+  {
+    "seed": 463232,
+    "kind": "contested",
+    "best_passive": 40.10549942087903,
+    "budgets": {
+      "12": {
+        "plans": 12,
+        "attacks": 5,
+        "profitable": 1,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": 6.117880241553923
+      },
+      "24": {
+        "plans": 24,
+        "attacks": 12,
+        "profitable": 1,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": 6.117880241553923
+      },
+      "48": {
+        "plans": 48,
+        "attacks": 15,
+        "profitable": 1,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": 6.117880241553923
+      }
+    }
+  },
+  {
+    "seed": 463233,
+    "kind": "combat",
+    "best_passive": 16.047212938182057,
+    "budgets": {
+      "12": {
+        "plans": 12,
+        "attacks": 4,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": 7.131433357608835
+      },
+      "24": {
+        "plans": 24,
+        "attacks": 10,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": 7.131433357608835
+      },
+      "48": {
+        "plans": 48,
+        "attacks": 17,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": 7.131433357608835
+      }
+    }
+  },
+  {
+    "seed": 463235,
+    "kind": "contested",
+    "best_passive": 18.12340335514522,
+    "budgets": {
+      "12": {
+        "plans": 12,
+        "attacks": 5,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": -3.6992051657641416
+      },
+      "24": {
+        "plans": 24,
+        "attacks": 8,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": -3.6992051657641416
+      },
+      "48": {
+        "plans": 48,
+        "attacks": 16,
+        "profitable": 0,
+        "surviving_profitable": 0,
+        "top_before_guard_profitable": false,
+        "selected_attack": true,
+        "selected_profitable": false,
+        "selected_utility": -3.6992051657641416
+      }
+    }
+  }
+]

@@ -1,0 +1,262 @@
+[
+  {
+    "round": 48,
+    "start_turn": 9,
+    "position": [
+      611,
+      739
+    ],
+    "variant": "maze_explore",
+    "shortest_possible_steps": 82,
+    "turns": 24,
+    "reached": true,
+    "best_inward": 59.4,
+    "most_repeated_position": [
+      [
+        611,
+        739
+      ],
+      1
+    ]
+  },
+  {
+    "round": 48,
+    "start_turn": 45,
+    "position": [
+      583,
+      672
+    ],
+    "variant": "maze_explore",
+    "shortest_possible_steps": 108,
+    "turns": 40,
+    "reached": true,
+    "best_inward": 55.6,
+    "most_repeated_position": [
+      [
+        583,
+        672
+      ],
+      2
+    ]
+  },
+  {
+    "round": 48,
+    "start_turn": 529,
+    "position": [
+      551,
+      578
+    ],
+    "variant": "maze_explore",
+    "shortest_possible_steps": 149,
+    "turns": 40,
+    "reached": true,
+    "best_inward": 60.9,
+    "most_repeated_position": [
+      [
+        551,
+        578
+      ],
+      1
+    ]
+  },
+  {
+    "round": 49,
+    "start_turn": 27,
+    "position": [
+      270,
+      720
+    ],
+    "variant": "maze_explore",
+    "shortest_possible_steps": 109,
+    "turns": 20,
+    "reached": true,
+    "best_inward": 57.8,
+    "most_repeated_position": [
+      [
+        270,
+        720
+      ],
+      1
+    ]
+  },
+  {
+    "round": 49,
+    "start_turn": 67,
+    "position": [
+      284,
+      647
+    ],
+    "variant": "maze_explore",
+    "shortest_possible_steps": 122,
+    "turns": 31,
+    "reached": true,
+    "best_inward": 57.5,
+    "most_repeated_position": [
+      [
+        284,
+        647
+      ],
+      1
+    ]
+  },
+  {
+    "round": 49,
+    "start_turn": 120,
+    "position": [
+      287,
+      576
+    ],
+    "variant": "maze_explore",
+    "shortest_possible_steps": 114,
+    "turns": 39,
+    "reached": true,
+    "best_inward": 57.5,
+    "most_repeated_position": [
+      [
+        340,
+        597
+      ],
+      2
+    ]
+  },
+  {
+    "round": 50,
+    "start_turn": 12,
+    "position": [
+      656,
+      120
+    ],
+    "variant": "maze_explore",
+    "shortest_possible_steps": 90,
+    "turns": 37,
+    "reached": true,
+    "best_inward": 59.8,
+    "most_repeated_position": [
+      [
+        656,
+        120
+      ],
+      1
+    ]
+  },
+  {
+    "round": 50,
+    "start_turn": 90,
+    "position": [
+      732,
+      204
+    ],
+    "variant": "maze_explore",
+    "shortest_possible_steps": 78,
+    "turns": 11,
+    "reached": true,
+    "best_inward": 58.8,
+    "most_repeated_position": [
+      [
+        732,
+        204
+      ],
+      1
+    ]
+  },
+  {
+    "round": 50,
+    "start_turn": 115,
+    "position": [
+      679,
+      266
+    ],
+    "variant": "maze_explore",
+    "shortest_possible_steps": 114,
+    "turns": 49,
+    "reached": true,
+    "best_inward": 55.6,
+    "most_repeated_position": [
+      [
+        679,
+        266
+      ],
+      1
+    ]
+  },
+  {
+    "round": 51,
+    "start_turn": 366,
+    "position": [
+      578,
+      213
+    ],
+    "variant": "maze_explore",
+    "shortest_possible_steps": 85,
+    "turns": 27,
+    "reached": true,
+    "best_inward": 55.3,
+    "most_repeated_position": [
+      [
+        578,
+        213
+      ],
+      1
+    ]
+  },
+  {
+    "round": 51,
+    "start_turn": 432,
+    "position": [
+      563,
+      748
+    ],
+    "variant": "maze_explore",
+    "shortest_possible_steps": 225,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 25.7,
+    "most_repeated_position": [
+      [
+        572,
+        723
+      ],
+      2
+    ]
+  },
+  {
+    "round": 51,
+    "start_turn": 668,
+    "position": [
+      301,
+      703
+    ],
+    "variant": "maze_explore",
+    "shortest_possible_steps": 95,
+    "turns": 68,
+    "reached": true,
+    "best_inward": 55.7,
+    "most_repeated_position": [
+      [
+        340,
+        679
+      ],
+      2
+    ]
+  },
+  {
+    "round": 52,
+    "start_turn": 123,
+    "position": [
+      739,
+      475
+    ],
+    "variant": "maze_explore",
+    "shortest_possible_steps": 302,
+    "turns": 150,
+    "reached": false,
+    "best_inward": 31.5,
+    "most_repeated_position": [
+      [
+        779,
+        487
+      ],
+      39
+    ]
+  }
+]

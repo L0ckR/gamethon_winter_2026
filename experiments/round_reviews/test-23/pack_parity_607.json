@@ -1,0 +1,25 @@
+{
+  "first": 480,
+  "last": 607,
+  "config": "exp_054_pack_u280",
+  "counts": {
+    "turns": 127,
+    "enemy_turns": 0,
+    "attacks": 0,
+    "recalls": 0,
+    "rejected": 2,
+    "mouse_turns": 127,
+    "full_coin_mouse_turns": 127,
+    "heal_orders": 3,
+    "full_with_coin_action": 125,
+    "collisions": 0,
+    "trap_moves": 2
+  },
+  "examples_full_coin": [
+    482,
+    483,
+    484,
+    485
+  ],
+  "check": "Identical masks, recall legality and decoded commands on identical center-push choices"
+}

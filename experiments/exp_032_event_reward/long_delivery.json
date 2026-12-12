@@ -1,0 +1,18 @@
+{
+  "seed": 20390,
+  "wall_hits": 53,
+  "trap_hits": 31,
+  "healthy_turns": 900,
+  "healthy_stationary": 25,
+  "healthy_steps": 5443,
+  "healthy_step_budget": 5836,
+  "evacuated_mice": 0,
+  "delivered_coins": 0,
+  "score": 0,
+  "rank": 24,
+  "won": 0,
+  "kills": 0,
+  "losses": 8,
+  "expeditions": 2,
+  "turn_ms": 4.653231777770594
+}
