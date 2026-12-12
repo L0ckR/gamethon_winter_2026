@@ -1,0 +1,705 @@
+{
+  "round": 58,
+  "through": 899,
+  "counts": {
+    "exp_094_blocked_routes": {
+      "eligible": 6,
+      "other_destination": 4,
+      "changed_position": 5,
+      "retry_same_cell": 2
+    },
+    "exp_100_ball_phase": {
+      "eligible": 111,
+      "stay": 1,
+      "other_destination": 2,
+      "changed_position": 2,
+      "retry_same_cell": 108
+    },
+    "exp_102_collision_response": {
+      "eligible": 7,
+      "other_destination": 5,
+      "changed_position": 5,
+      "attack_blocker": 2
+    }
+  },
+  "examples": {
+    "exp_094_blocked_routes": [
+      {
+        "t": 29,
+        "mouse": "bafd8294-1427-4b1f-a8f4-3d4f2c8a9a3b",
+        "cell": [
+          591,
+          84
+        ],
+        "kind": "other_destination",
+        "reply": {
+          "id": "bafd8294-1427-4b1f-a8f4-3d4f2c8a9a3b",
+          "path": [
+            [
+              591,
+              86
+            ],
+            [
+              591,
+              87
+            ],
+            [
+              590,
+              87
+            ]
+          ]
+        },
+        "result": {
+          "mouseId": "bafd8294-1427-4b1f-a8f4-3d4f2c8a9a3b",
+          "action": "move",
+          "requested": 3,
+          "steps": 2,
+          "completed": false,
+          "reason": "wall",
+          "alive": true,
+          "position": [
+            591,
+            87
+          ],
+          "facing": "down"
+        }
+      },
+      {
+        "t": 33,
+        "mouse": "bafd8294-1427-4b1f-a8f4-3d4f2c8a9a3b",
+        "cell": [
+          592,
+          86
+        ],
+        "kind": "other_destination",
+        "reply": {
+          "id": "bafd8294-1427-4b1f-a8f4-3d4f2c8a9a3b",
+          "path": [
+            [
+              592,
+              86
+            ],
+            [
+              592,
+              85
+            ]
+          ]
+        },
+        "result": {
+          "mouseId": "bafd8294-1427-4b1f-a8f4-3d4f2c8a9a3b",
+          "action": "move",
+          "requested": 2,
+          "steps": 0,
+          "completed": false,
+          "reason": "collision",
+          "alive": true,
+          "position": [
+            592,
+            87
+          ],
+          "facing": "left"
+        }
+      },
+      {
+        "t": 35,
+        "mouse": "bafd8294-1427-4b1f-a8f4-3d4f2c8a9a3b",
+        "cell": [
+          592,
+          85
+        ],
+        "kind": "retry_same_cell",
+        "reply": {
+          "id": "bafd8294-1427-4b1f-a8f4-3d4f2c8a9a3b",
+          "path": [
+            [
+              592,
+              85
+            ]
+          ]
+        },
+        "result": {
+          "mouseId": "bafd8294-1427-4b1f-a8f4-3d4f2c8a9a3b",
+          "action": "move",
+          "requested": 1,
+          "steps": 1,
+          "completed": true,
+          "alive": true,
+          "position": [
+            592,
+            85
+          ],
+          "facing": "up"
+        }
+      },
+      {
+        "t": 37,
+        "mouse": "bafd8294-1427-4b1f-a8f4-3d4f2c8a9a3b",
+        "cell": [
+          595,
+          90
+        ],
+        "kind": "other_destination",
+        "reply": {
+          "id": "bafd8294-1427-4b1f-a8f4-3d4f2c8a9a3b",
+          "path": [
+            [
+              595,
+              90
+            ],
+            [
+              595,
+              91
+            ],
+            [
+              595,
+              92
+            ],
+            [
+              595,
+              93
+            ],
+            [
+              594,
+              93
+            ]
+          ]
+        },
+        "result": {
+          "mouseId": "bafd8294-1427-4b1f-a8f4-3d4f2c8a9a3b",
+          "action": "move",
+          "requested": 5,
+          "steps": 4,
+          "completed": false,
+          "reason": "wall",
+          "alive": true,
+          "position": [
+            595,
+            93
+          ],
+          "facing": "down"
+        }
+      },
+      {
+        "t": 39,
+        "mouse": "bafd8294-1427-4b1f-a8f4-3d4f2c8a9a3b",
+        "cell": [
+          596,
+          96
+        ],
+        "kind": "other_destination",
+        "reply": {
+          "id": "bafd8294-1427-4b1f-a8f4-3d4f2c8a9a3b",
+          "path": [
+            [
+              595,
+              95
+            ],
+            [
+              594,
+              95
+            ]
+          ]
+        },
+        "result": {
+          "mouseId": "bafd8294-1427-4b1f-a8f4-3d4f2c8a9a3b",
+          "action": "move",
+          "requested": 2,
+          "steps": 2,
+          "completed": true,
+          "alive": true,
+          "position": [
+            594,
+            95
+          ],
+          "facing": "left"
+        }
+      },
+      {
+        "t": 45,
+        "mouse": "bafd8294-1427-4b1f-a8f4-3d4f2c8a9a3b",
+        "cell": [
+          592,
+          96
+        ],
+        "kind": "retry_same_cell",
+        "reply": {
+          "id": "bafd8294-1427-4b1f-a8f4-3d4f2c8a9a3b",
+          "path": [
+            [
+              592,
+              96
+            ]
+          ]
+        },
+        "result": {
+          "mouseId": "bafd8294-1427-4b1f-a8f4-3d4f2c8a9a3b",
+          "action": "move",
+          "requested": 1,
+          "steps": 1,
+          "completed": true,
+          "alive": true,
+          "position": [
+            592,
+            96
+          ],
+          "facing": "right"
+        }
+      }
+    ],
+    "exp_100_ball_phase": [
+      {
+        "t": 108,
+        "mouse": "c8563b21-8ff9-4b68-8daa-f7c1190bcabe",
+        "cell": [
+          60,
+          395
+        ],
+        "kind": "stay",
+        "reply": {
+          "id": "c8563b21-8ff9-4b68-8daa-f7c1190bcabe",
+          "facing": "down"
+        },
+        "result": {
+          "mouseId": "c8563b21-8ff9-4b68-8daa-f7c1190bcabe",
+          "action": "turn",
+          "requested": 0,
+          "steps": 0,
+          "completed": true,
+          "alive": true,
+          "position": [
+            59,
+            395
+          ],
+          "facing": "down"
+        }
+      },
+      {
+        "t": 125,
+        "mouse": "cf0e67c9-3b70-4a03-8647-5e2b111c698d",
+        "cell": [
+          232,
+          759
+        ],
+        "kind": "other_destination",
+        "reply": {
+          "id": "cf0e67c9-3b70-4a03-8647-5e2b111c698d",
+          "path": [
+            [
+              231,
+              758
+            ],
+            [
+              232,
+              758
+            ]
+          ]
+        },
+        "result": {
+          "mouseId": "cf0e67c9-3b70-4a03-8647-5e2b111c698d",
+          "action": "move",
+          "requested": 2,
+          "steps": 2,
+          "completed": true,
+          "alive": true,
+          "position": [
+            232,
+            758
+          ],
+          "facing": "right"
+        }
+      },
+      {
+        "t": 420,
+        "mouse": "ed6838c3-4660-43e1-9167-67d2898cdb9c",
+        "cell": [
+          661,
+          687
+        ],
+        "kind": "other_destination",
+        "reply": {
+          "id": "ed6838c3-4660-43e1-9167-67d2898cdb9c",
+          "path": [
+            [
+              661,
+              687
+            ],
+            [
+              660,
+              687
+            ],
+            [
+              659,
+              687
+            ]
+          ]
+        },
+        "result": {
+          "mouseId": "ed6838c3-4660-43e1-9167-67d2898cdb9c",
+          "action": "move",
+          "requested": 3,
+          "steps": 3,
+          "completed": true,
+          "alive": true,
+          "position": [
+            659,
+            687
+          ],
+          "facing": "left"
+        }
+      },
+      {
+        "t": 434,
+        "mouse": "ed6838c3-4660-43e1-9167-67d2898cdb9c",
+        "cell": [
+          654,
+          695
+        ],
+        "kind": "retry_same_cell",
+        "reply": {
+          "id": "ed6838c3-4660-43e1-9167-67d2898cdb9c",
+          "path": [
+            [
+              654,
+              695
+            ]
+          ]
+        },
+        "result": {
+          "mouseId": "ed6838c3-4660-43e1-9167-67d2898cdb9c",
+          "action": "move",
+          "requested": 1,
+          "steps": 0,
+          "completed": false,
+          "reason": "collision",
+          "alive": true,
+          "position": [
+            654,
+            696
+          ],
+          "facing": "up"
+        }
+      },
+      {
+        "t": 435,
+        "mouse": "ed6838c3-4660-43e1-9167-67d2898cdb9c",
+        "cell": [
+          654,
+          695
+        ],
+        "kind": "retry_same_cell",
+        "reply": {
+          "id": "ed6838c3-4660-43e1-9167-67d2898cdb9c",
+          "path": [
+            [
+              654,
+              695
+            ]
+          ]
+        },
+        "result": {
+          "mouseId": "ed6838c3-4660-43e1-9167-67d2898cdb9c",
+          "action": "move",
+          "requested": 1,
+          "steps": 0,
+          "completed": false,
+          "reason": "collision",
+          "alive": true,
+          "position": [
+            654,
+            696
+          ],
+          "facing": "up"
+        }
+      },
+      {
+        "t": 436,
+        "mouse": "ed6838c3-4660-43e1-9167-67d2898cdb9c",
+        "cell": [
+          654,
+          695
+        ],
+        "kind": "retry_same_cell",
+        "reply": {
+          "id": "ed6838c3-4660-43e1-9167-67d2898cdb9c",
+          "path": [
+            [
+              654,
+              695
+            ]
+          ]
+        },
+        "result": {
+          "mouseId": "ed6838c3-4660-43e1-9167-67d2898cdb9c",
+          "action": "move",
+          "requested": 1,
+          "steps": 0,
+          "completed": false,
+          "reason": "collision",
+          "alive": true,
+          "position": [
+            654,
+            696
+          ],
+          "facing": "up"
+        }
+      }
+    ],
+    "exp_102_collision_response": [
+      {
+        "t": 645,
+        "mouse": "bafd8294-1427-4b1f-a8f4-3d4f2c8a9a3b",
+        "cell": [
+          724,
+          649
+        ],
+        "kind": "other_destination",
+        "reply": {
+          "id": "bafd8294-1427-4b1f-a8f4-3d4f2c8a9a3b",
+          "path": [
+            [
+              724,
+              649
+            ],
+            [
+              723,
+              649
+            ],
+            [
+              723,
+              650
+            ],
+            [
+              722,
+              650
+            ],
+            [
+              721,
+              650
+            ]
+          ]
+        },
+        "result": {
+          "mouseId": "bafd8294-1427-4b1f-a8f4-3d4f2c8a9a3b",
+          "action": "move",
+          "requested": 5,
+          "steps": 5,
+          "completed": true,
+          "alive": true,
+          "position": [
+            721,
+            650
+          ],
+          "facing": "left"
+        }
+      },
+      {
+        "t": 645,
+        "mouse": "c8563b21-8ff9-4b68-8daa-f7c1190bcabe",
+        "cell": [
+          725,
+          647
+        ],
+        "kind": "other_destination",
+        "reply": {
+          "id": "c8563b21-8ff9-4b68-8daa-f7c1190bcabe",
+          "path": [
+            [
+              724,
+              648
+            ],
+            [
+              723,
+              648
+            ],
+            [
+              723,
+              649
+            ]
+          ]
+        },
+        "result": {
+          "mouseId": "c8563b21-8ff9-4b68-8daa-f7c1190bcabe",
+          "action": "move",
+          "requested": 3,
+          "steps": 3,
+          "completed": true,
+          "alive": true,
+          "position": [
+            723,
+            649
+          ],
+          "facing": "down"
+        }
+      },
+      {
+        "t": 665,
+        "mouse": "3bf08da1-744a-42c9-83e3-500bf796d756",
+        "cell": [
+          715,
+          601
+        ],
+        "kind": "other_destination",
+        "reply": {
+          "id": "3bf08da1-744a-42c9-83e3-500bf796d756",
+          "path": [
+            [
+              715,
+              601
+            ],
+            [
+              715,
+              602
+            ],
+            [
+              715,
+              603
+            ],
+            [
+              715,
+              604
+            ],
+            [
+              715,
+              605
+            ],
+            [
+              715,
+              606
+            ],
+            [
+              715,
+              607
+            ],
+            [
+              715,
+              608
+            ]
+          ]
+        },
+        "result": {
+          "mouseId": "3bf08da1-744a-42c9-83e3-500bf796d756",
+          "action": "move",
+          "requested": 8,
+          "steps": 8,
+          "completed": true,
+          "alive": true,
+          "position": [
+            715,
+            608
+          ],
+          "facing": "down"
+        }
+      },
+      {
+        "t": 688,
+        "mouse": "c8563b21-8ff9-4b68-8daa-f7c1190bcabe",
+        "cell": [
+          660,
+          611
+        ],
+        "kind": "attack_blocker",
+        "reply": {
+          "id": "c8563b21-8ff9-4b68-8daa-f7c1190bcabe",
+          "path": [
+            [
+              660,
+              611
+            ]
+          ],
+          "target": "4f55db9bc57e8bdada1d65da85ba636e"
+        },
+        "result": {
+          "mouseId": "c8563b21-8ff9-4b68-8daa-f7c1190bcabe",
+          "action": "dash",
+          "requested": 0,
+          "steps": 0,
+          "completed": true,
+          "alive": true,
+          "position": [
+            661,
+            611
+          ],
+          "facing": "left"
+        }
+      },
+      {
+        "t": 788,
+        "mouse": "c93475c9-2251-4e9e-8382-d4d765f8ba9f",
+        "cell": [
+          143,
+          125
+        ],
+        "kind": "other_destination",
+        "reply": {
+          "id": "c93475c9-2251-4e9e-8382-d4d765f8ba9f",
+          "path": [
+            [
+              142,
+              124
+            ],
+            [
+              143,
+              124
+            ],
+            [
+              144,
+              124
+            ]
+          ]
+        },
+        "result": {
+          "mouseId": "c93475c9-2251-4e9e-8382-d4d765f8ba9f",
+          "action": "move",
+          "requested": 3,
+          "steps": 3,
+          "completed": true,
+          "alive": true,
+          "position": [
+            144,
+            124
+          ],
+          "facing": "right"
+        }
+      },
+      {
+        "t": 891,
+        "mouse": "3bf08da1-744a-42c9-83e3-500bf796d756",
+        "cell": [
+          453,
+          800
+        ],
+        "kind": "other_destination",
+        "reply": {
+          "id": "3bf08da1-744a-42c9-83e3-500bf796d756",
+          "path": [
+            [
+              453,
+              800
+            ],
+            [
+              452,
+              800
+            ],
+            [
+              451,
+              800
+            ]
+          ]
+        },
+        "result": {
+          "mouseId": "3bf08da1-744a-42c9-83e3-500bf796d756",
+          "action": "move",
+          "requested": 3,
+          "steps": 3,
+          "completed": true,
+          "alive": true,
+          "position": [
+            451,
+            800
+          ],
+          "facing": "left"
+        }
+      }
+    ]
+  }
+}

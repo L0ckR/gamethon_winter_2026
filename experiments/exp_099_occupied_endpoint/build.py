@@ -40,4 +40,5 @@ edits = {"planner.go": [
     ("p.board.update(a)", update + "p.board.update(a)"),
     ("choices[i] = append(choices[i], idle)", filter_options + "choices[i] = append(choices[i], idle)"),
 ]}
-build_files(out, edits, sys.argv[1] if len(sys.argv) > 1 else "go")
+if __name__ == "__main__":
+    build_files(out, edits, sys.argv[1] if len(sys.argv) > 1 else "go")

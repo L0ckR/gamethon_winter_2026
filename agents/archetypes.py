@@ -183,6 +183,7 @@ def create_agent(archetype: str, overrides: Dict[str, Any] | None = None) -> Bas
         "go_carrier_footsteps": "exp_097_carrier_footsteps",
         "go_spawn_edges": "exp_098_spawn_edges",
         "go_carrier_exit": "exp_101_carrier_exit",
+        "go_collision_response": "exp_102_collision_response",
         "go_ball_phase": "exp_100_ball_phase",
         "go_occupied_endpoint": "exp_099_occupied_endpoint",
     }

@@ -1,0 +1,91 @@
+{
+  "round": 58,
+  "version": "exp_102_collision_response",
+  "other_versions": [
+    "exp_094_blocked_routes",
+    "exp_100_ball_phase"
+  ],
+  "first": 560,
+  "last": 899,
+  "observed_turns": 338,
+  "exposure": {
+    "loaded_mouse_turns": 82
+  },
+  "confirmed_drops": {
+    "hatch": {
+      "carrier_deaths": 3,
+      "coins_dropped": 5
+    }
+  },
+  "unmatched_carrier_losses": [
+    {
+      "turn": 880,
+      "mouse": "bafd8294-1427-4b1f-a8f4-3d4f2c8a9a3b",
+      "cell": [
+        192,
+        161
+      ],
+      "coins_before": 1,
+      "arena_reason": "trap"
+    }
+  ],
+  "events": [
+    {
+      "turn": 596,
+      "mouse": "cf0e67c9-3b70-4a03-8647-5e2b111c698d",
+      "cell": [
+        213,
+        119
+      ],
+      "coins": 1,
+      "cause": "hatch"
+    },
+    {
+      "turn": 600,
+      "mouse": "bafd8294-1427-4b1f-a8f4-3d4f2c8a9a3b",
+      "cell": [
+        244,
+        128
+      ],
+      "coins": 2,
+      "cause": "hatch"
+    },
+    {
+      "turn": 682,
+      "mouse": "121669f9-5308-40f4-a304-dcf8bd63e351",
+      "cell": [
+        670,
+        607
+      ],
+      "coins": 2,
+      "cause": "hatch"
+    }
+  ],
+  "official": {
+    "fetched_at": "2026-12-12T13:47:38.513040+00:00",
+    "team": {
+      "rank": 203,
+      "website_rank": 189,
+      "player": "Муравьиная ферма",
+      "points": 2,
+      "tourney_score": 0,
+      "counters": {
+        "deaths": 63,
+        "ballDeaths": 18,
+        "deadlyBalls": 16,
+        "miceEvacuated": 0,
+        "kills": 11,
+        "bestRingLaps": 0,
+        "points": 2,
+        "coinsEvacuated": 0,
+        "trapHits": 175,
+        "distanceTraveled": 15014
+      },
+      "score": 2,
+      "kills": 11,
+      "losses": 63,
+      "mice_evacuated": 0,
+      "coins_evacuated": 0
+    }
+  }
+}

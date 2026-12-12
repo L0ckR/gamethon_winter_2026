@@ -1,0 +1,12 @@
+{
+  "exp_id": "exp_102_collision_response",
+  "version_id": "exp_102_collision_response",
+  "archetype": "go_collision_response",
+  "params": {},
+  "balance": {
+    "base_speed": 8,
+    "base_dash_range": 11,
+    "from_round": "dats-escape-test-49"
+  },
+  "description": "После подтверждённой коллизии временно исключает занятый врагом финиш. Здоровая пустая мышь может ударить стоящего перед ней блокирующего противника."
+}

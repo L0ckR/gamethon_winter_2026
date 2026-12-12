@@ -1,0 +1,12 @@
+{
+  "exp_id": "exp_100_ball_phase",
+  "version_id": "exp_100_ball_phase",
+  "archetype": "go_ball_phase",
+  "params": {},
+  "balance": {
+    "base_speed": 8,
+    "base_dash_range": 11,
+    "from_round": "dats-escape-test-49"
+  },
+  "description": "Хранит фазу шара в коридоре с двумя известными стенами и защищает ход пересечения до нового наблюдения."
+}

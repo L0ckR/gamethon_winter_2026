@@ -25,7 +25,10 @@ def report(number, version):
                 row = json.loads(line)
                 if row.get("_type") == "turn":
                     rows[row["obs"]["turnNo"]] = exp,row
-                for event in row.get("logs") or []:
+                logs = row.get("logs")
+                if not isinstance(logs, list):
+                    continue
+                for event in logs:
                     message = event["message"]
                     if message.startswith("mouse "):
                         events[message.split()[1]].add((event["time"],message))
