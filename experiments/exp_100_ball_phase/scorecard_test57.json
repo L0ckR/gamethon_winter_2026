@@ -1,0 +1,196 @@
+{
+  "round": 57,
+  "version": "exp_095_teammate_solo",
+  "other_versions": [],
+  "first": 4,
+  "last": 898,
+  "observed_turns": 883,
+  "exposure": {
+    "loaded_mouse_turns": 461
+  },
+  "confirmed_drops": {
+    "hatch": {
+      "carrier_deaths": 4,
+      "coins_dropped": 8
+    },
+    "combat": {
+      "carrier_deaths": 2,
+      "coins_dropped": 2
+    },
+    "ball": {
+      "carrier_deaths": 7,
+      "coins_dropped": 21
+    }
+  },
+  "unmatched_carrier_losses": [
+    {
+      "turn": 844,
+      "mouse": "9e53b4ea-51df-4fa8-b322-1d0fdd35d052",
+      "cell": [
+        565,
+        716
+      ],
+      "coins_before": 1,
+      "arena_reason": "trap"
+    }
+  ],
+  "events": [
+    {
+      "turn": 19,
+      "mouse": "6a9af7bc-093d-4661-9f7e-644b36c3d183",
+      "cell": [
+        492,
+        61
+      ],
+      "coins": 1,
+      "cause": "hatch"
+    },
+    {
+      "turn": 31,
+      "mouse": "c931e3ca-8e99-4165-bb07-7b17c82ee61c",
+      "cell": [
+        457,
+        100
+      ],
+      "coins": 1,
+      "cause": "hatch"
+    },
+    {
+      "turn": 71,
+      "mouse": "929c48ae-938a-440e-95fb-8a3a460a3d4a",
+      "cell": [
+        444,
+        126
+      ],
+      "coins": 3,
+      "cause": "ball"
+    },
+    {
+      "turn": 81,
+      "mouse": "b7b220f9-dbd3-48d2-937a-2c16375f6ace",
+      "cell": [
+        481,
+        140
+      ],
+      "coins": 5,
+      "cause": "hatch"
+    },
+    {
+      "turn": 145,
+      "mouse": "9e53b4ea-51df-4fa8-b322-1d0fdd35d052",
+      "cell": [
+        471,
+        120
+      ],
+      "coins": 7,
+      "cause": "ball"
+    },
+    {
+      "turn": 231,
+      "mouse": "762b509d-9f8e-4ba9-b8f8-21d3d26ac052",
+      "cell": [
+        630,
+        396
+      ],
+      "coins": 3,
+      "cause": "ball"
+    },
+    {
+      "turn": 255,
+      "mouse": "762b509d-9f8e-4ba9-b8f8-21d3d26ac052",
+      "cell": [
+        72,
+        372
+      ],
+      "coins": 1,
+      "cause": "combat"
+    },
+    {
+      "turn": 318,
+      "mouse": "929c48ae-938a-440e-95fb-8a3a460a3d4a",
+      "cell": [
+        671,
+        470
+      ],
+      "coins": 1,
+      "cause": "hatch"
+    },
+    {
+      "turn": 388,
+      "mouse": "5f74a0d0-03f0-483e-b0b6-54a511f9b967",
+      "cell": [
+        691,
+        560
+      ],
+      "coins": 1,
+      "cause": "ball"
+    },
+    {
+      "turn": 499,
+      "mouse": "c931e3ca-8e99-4165-bb07-7b17c82ee61c",
+      "cell": [
+        83,
+        338
+      ],
+      "coins": 1,
+      "cause": "combat"
+    },
+    {
+      "turn": 507,
+      "mouse": "929c48ae-938a-440e-95fb-8a3a460a3d4a",
+      "cell": [
+        124,
+        367
+      ],
+      "coins": 5,
+      "cause": "ball"
+    },
+    {
+      "turn": 549,
+      "mouse": "9e53b4ea-51df-4fa8-b322-1d0fdd35d052",
+      "cell": [
+        595,
+        188
+      ],
+      "coins": 1,
+      "cause": "ball"
+    },
+    {
+      "turn": 747,
+      "mouse": "9e53b4ea-51df-4fa8-b322-1d0fdd35d052",
+      "cell": [
+        232,
+        707
+      ],
+      "coins": 1,
+      "cause": "ball"
+    }
+  ],
+  "official": {
+    "fetched_at": "2026-12-12T13:25:33.847159+00:00",
+    "team": {
+      "rank": 187,
+      "website_rank": 161,
+      "player": "Муравьиная ферма",
+      "points": 4,
+      "tourney_score": 0,
+      "counters": {
+        "bestRingLaps": 0,
+        "deaths": 90,
+        "miceEvacuated": 0,
+        "coinsEvacuated": 0,
+        "distanceTraveled": 16569,
+        "deadlyBalls": 32,
+        "points": 4,
+        "kills": 15,
+        "trapHits": 254,
+        "ballDeaths": 38
+      },
+      "score": 4,
+      "kills": 15,
+      "losses": 90,
+      "mice_evacuated": 0,
+      "coins_evacuated": 0
+    }
+  }
+}

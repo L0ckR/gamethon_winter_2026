@@ -1,0 +1,69 @@
+{
+  "round": 58,
+  "turn": 353,
+  "version": "exp_100_ball_phase",
+  "source": "experiments/live_logs/dats-escape-test-58_exp_100_ball_phase_20261212_162348.jsonl",
+  "mouse": {
+    "id": "cf0e67c9-3b70-4a03-8647-5e2b111c698d",
+    "position": [
+      335,
+      511
+    ],
+    "facing": "left",
+    "hp": 25,
+    "speed": 10,
+    "immunityTurns": 0,
+    "dashCooldown": 0,
+    "pocket": {
+      "cheese": 2,
+      "coins": 7
+    },
+    "equipment": {
+      "boots": 1,
+      "belt": 1,
+      "armor": 1,
+      "cap": 0
+    }
+  },
+  "submitted": {
+    "id": "cf0e67c9-3b70-4a03-8647-5e2b111c698d",
+    "heal": 1
+  },
+  "http": 200,
+  "response": {
+    "code": 0,
+    "errors": []
+  },
+  "next_move": {
+    "mouseId": "cf0e67c9-3b70-4a03-8647-5e2b111c698d",
+    "action": "heal",
+    "requested": 0,
+    "steps": 0,
+    "completed": false,
+    "reason": "dead",
+    "alive": false,
+    "position": [
+      335,
+      511
+    ],
+    "facing": "left"
+  },
+  "events": [
+    {
+      "time": "2026-12-12T13:31:19.889605271Z",
+      "message": "mouse cf0e67c9-3b70-4a03-8647-5e2b111c698d hit by rolling ball at [339 511], damage 75 (HP 25/100)"
+    },
+    {
+      "time": "2026-12-12T13:31:21.378540533Z",
+      "message": "mouse cf0e67c9-3b70-4a03-8647-5e2b111c698d ate 1 cheese: HP 25 -> 75"
+    },
+    {
+      "time": "2026-12-12T13:31:21.394612011Z",
+      "message": "mouse cf0e67c9-3b70-4a03-8647-5e2b111c698d died at [335 511], dropped a bag: 1 cheese, 7 coins, 1 boots, 1 belt, 1 armor"
+    },
+    {
+      "time": "2026-12-12T13:31:21.394619957Z",
+      "message": "mouse cf0e67c9-3b70-4a03-8647-5e2b111c698d was crushed by a rolling ball at [335 511] (damage 75)"
+    }
+  ]
+}

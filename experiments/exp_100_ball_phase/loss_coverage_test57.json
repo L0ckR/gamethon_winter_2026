@@ -1,0 +1,49 @@
+{
+  "through": 497,
+  "events": [
+    {
+      "turn": 71,
+      "mouse": "929c48ae-938a-440e-95fb-8a3a460a3d4a",
+      "cell": [
+        444,
+        126
+      ],
+      "coins": 3,
+      "cause": "ball",
+      "prediction_age": null
+    },
+    {
+      "turn": 145,
+      "mouse": "9e53b4ea-51df-4fa8-b322-1d0fdd35d052",
+      "cell": [
+        471,
+        120
+      ],
+      "coins": 7,
+      "cause": "ball",
+      "prediction_age": 95
+    },
+    {
+      "turn": 231,
+      "mouse": "762b509d-9f8e-4ba9-b8f8-21d3d26ac052",
+      "cell": [
+        630,
+        396
+      ],
+      "coins": 3,
+      "cause": "ball",
+      "prediction_age": null
+    },
+    {
+      "turn": 388,
+      "mouse": "5f74a0d0-03f0-483e-b0b6-54a511f9b967",
+      "cell": [
+        691,
+        560
+      ],
+      "coins": 1,
+      "cause": "ball",
+      "prediction_age": 2
+    }
+  ]
+}

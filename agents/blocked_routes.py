@@ -11,7 +11,7 @@ BINARY = Path(__file__).resolve().parents[1] / "experiments/exp_094_blocked_rout
 _worker = None
 
 
-def planner_command(obs, binary=BINARY):
+def planner_command(obs, binary=BINARY, initial_terrain=None):
     global _worker
     try:
         if _worker is not None and _worker.args[0] != str(binary):
@@ -22,6 +22,8 @@ def planner_command(obs, binary=BINARY):
             _worker = None
         if _worker is None or _worker.poll() is not None:
             _worker = subprocess.Popen([str(binary)], stdin=subprocess.PIPE, stdout=subprocess.PIPE)
+            if initial_terrain is not None:
+                obs = {**obs, **initial_terrain()}
         _worker.stdin.write(json.dumps(obs).encode() + b"\n")
         _worker.stdin.flush()
         if not select.select([_worker.stdout], [], [], 0.15)[0]:

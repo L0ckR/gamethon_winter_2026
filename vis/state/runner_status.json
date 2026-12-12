@@ -1,6 +1,6 @@
 {
-  "state": "LIVE dats-escape-test-57 T=108",
+  "state": "LIVE dats-escape-test-58 T=483",
   "server": "https://games-test.datsteam.dev",
-  "next_round": "ACTIVE dats-escape-test-57 | think=0.8ms | estScore=0",
-  "updated_at": "2026-12-12T16:02:44.067030+03:00"
+  "next_round": "ACTIVE dats-escape-test-58 | think=1.2ms | estScore=0",
+  "updated_at": "2026-12-12T16:34:35.055184+03:00"
 }

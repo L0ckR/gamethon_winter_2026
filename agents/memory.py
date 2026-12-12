@@ -76,6 +76,7 @@ class WorldMemory:
         self.exited_spawn: Set[str] = set()
         self.outside_spawn_positions: Set[Tuple[int, int]] = set()
         self.exit_cells: Set[Tuple[int, int]] = set()
+        self.server_exit_cells: Set[Tuple[int, int]] = set()
         self.map_size: Optional[Tuple[int, int]] = None
         self.center_est: Optional[Tuple[int, int]] = None
         self.radius_est: float = 45.0
@@ -213,6 +214,7 @@ class WorldMemory:
             self.center_est = dimensions[0] // 2, dimensions[1] // 2
             self.radius_est = min(dimensions) / 2
         visible_exits = {tuple(p) for p in obs.get("evacuationCells") or []}
+        self.server_exit_cells.update(visible_exits)
         if visible_exits - self.exit_cells:
             self.exit_cells.update(visible_exits)
             self._exit_dist_dirty = True

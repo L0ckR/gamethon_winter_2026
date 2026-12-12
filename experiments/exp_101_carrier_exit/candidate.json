@@ -1,0 +1,12 @@
+{
+  "exp_id": "exp_101_carrier_exit",
+  "version_id": "exp_101_carrier_exit",
+  "archetype": "go_carrier_exit",
+  "params": {},
+  "balance": {
+    "base_speed": 8,
+    "base_dash_range": 11,
+    "from_round": "dats-escape-test-49"
+  },
+  "description": "Носитель без кепки с HP ≤ 50 предпочитает пройденные клетки. Команда запоминает все выходы, показанные ареной, и заканчивает движение на доступном выходе. У носителя без кепки при HP ≤ 25 лечение расходует два сыра, если они есть."
+}

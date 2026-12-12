@@ -1,0 +1,62 @@
+[
+  {
+    "t": 97,
+    "radius": 277.6,
+    "nearest_radius": 278.6,
+    "steps_to_nearest": 1,
+    "frontier": [
+      487,
+      143
+    ],
+    "min_steps_gain10": null,
+    "reachable_floor": 758
+  },
+  {
+    "t": 103,
+    "radius": 283.1,
+    "nearest_radius": 281.9,
+    "steps_to_nearest": 38,
+    "frontier": [
+      492,
+      141
+    ],
+    "min_steps_gain10": null,
+    "reachable_floor": 816
+  },
+  {
+    "t": 112,
+    "radius": 280.0,
+    "nearest_radius": 286.7,
+    "steps_to_nearest": 15,
+    "frontier": [
+      492,
+      136
+    ],
+    "min_steps_gain10": null,
+    "reachable_floor": 858
+  },
+  {
+    "t": 120,
+    "radius": 283.5,
+    "nearest_radius": 289.7,
+    "steps_to_nearest": 13,
+    "frontier": [
+      489,
+      132
+    ],
+    "min_steps_gain10": null,
+    "reachable_floor": 865
+  },
+  {
+    "t": 139,
+    "radius": 307.9,
+    "nearest_radius": 289.7,
+    "steps_to_nearest": 71,
+    "frontier": [
+      502,
+      136
+    ],
+    "min_steps_gain10": 71,
+    "reachable_floor": 907
+  }
+]

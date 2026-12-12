@@ -6,6 +6,7 @@ import time
 
 from experiments.exp_083_wall_evidence.live import summarize
 from experiments.exp_095_teammate_solo.carriers import report
+from experiments.exp_100_ball_phase.scorecard import OUT as PHASE_OUT, report as phase_scorecard
 from experiments.stats_scraper import ROOT, atomic_write
 
 OUT = Path(__file__).resolve().parent
@@ -32,6 +33,10 @@ with history.open() as stream:
             atomic_write(OUT / f"official_test{n}.json", row)
             atomic_write(OUT / f"versions_test{n}.json", summarize(n))
             atomic_write(OUT / f"carriers_test{n}.json", report(n))
+            if n == 57:
+                scorecard = phase_scorecard(n, OUT.name)
+                if scorecard:
+                    atomic_write(PHASE_OUT / "scorecard_test57.json", scorecard)
 
 cfg = ROOT / "current_active_version/config.json"
 previous = json.loads((OUT / "previous_config.json").read_text())

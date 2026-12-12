@@ -1,0 +1,49 @@
+{
+  "exp_095_teammate_solo": {
+    "first": 4,
+    "last": 898,
+    "accepted_turns": 812,
+    "move_errors": 12,
+    "skipped_turns": {
+      "empty_respawn_wait": 59
+    },
+    "unmatched_moves": {
+      "teleported": 76
+    },
+    "missing_next_observation": 3,
+    "recalls": [],
+    "mice": {
+      "moves": 2874,
+      "requested": 16720,
+      "steps": 16151,
+      "walls": 2,
+      "spawn_blocks": 3,
+      "fatal_traps": 70,
+      "predicted_wall_hits": 0,
+      "collisions": 89
+    },
+    "loaded": {
+      "moves": 433,
+      "requested": 2366,
+      "steps": 2266,
+      "walls": 0,
+      "spawn_blocks": 0,
+      "fatal_traps": 11,
+      "predicted_wall_hits": 0,
+      "collisions": 9
+    },
+    "nearest_loaded": {
+      "turn": 231,
+      "distance": 222.8,
+      "coins": 3,
+      "hp": 25,
+      "position": [
+        633,
+        392
+      ]
+    },
+    "first_accepted": 4,
+    "p50_ms": 1.6,
+    "p95_ms": 7.94
+  }
+}

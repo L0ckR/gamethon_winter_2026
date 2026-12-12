@@ -1,0 +1,87 @@
+{
+  "round": 58,
+  "version": "exp_100_ball_phase",
+  "other_versions": [
+    "exp_094_blocked_routes"
+  ],
+  "first": 53,
+  "last": 478,
+  "observed_turns": 424,
+  "exposure": {
+    "loaded_mouse_turns": 248
+  },
+  "confirmed_drops": {
+    "ball": {
+      "carrier_deaths": 2,
+      "coins_dropped": 8
+    },
+    "hatch": {
+      "carrier_deaths": 4,
+      "coins_dropped": 9
+    }
+  },
+  "unmatched_carrier_losses": [],
+  "events": [
+    {
+      "turn": 67,
+      "mouse": "c8563b21-8ff9-4b68-8daa-f7c1190bcabe",
+      "cell": [
+        576,
+        192
+      ],
+      "coins": 2,
+      "cause": "hatch"
+    },
+    {
+      "turn": 79,
+      "mouse": "ed6838c3-4660-43e1-9167-67d2898cdb9c",
+      "cell": [
+        579,
+        204
+      ],
+      "coins": 1,
+      "cause": "ball"
+    },
+    {
+      "turn": 216,
+      "mouse": "3bf08da1-744a-42c9-83e3-500bf796d756",
+      "cell": [
+        336,
+        546
+      ],
+      "coins": 5,
+      "cause": "hatch"
+    },
+    {
+      "turn": 353,
+      "mouse": "cf0e67c9-3b70-4a03-8647-5e2b111c698d",
+      "cell": [
+        335,
+        511
+      ],
+      "coins": 7,
+      "cause": "ball"
+    },
+    {
+      "turn": 389,
+      "mouse": "c8563b21-8ff9-4b68-8daa-f7c1190bcabe",
+      "cell": [
+        715,
+        353
+      ],
+      "coins": 1,
+      "cause": "hatch"
+    },
+    {
+      "turn": 393,
+      "mouse": "3bf08da1-744a-42c9-83e3-500bf796d756",
+      "cell": [
+        716,
+        356
+      ],
+      "coins": 1,
+      "cause": "hatch"
+    }
+  ],
+  "official": null
+}

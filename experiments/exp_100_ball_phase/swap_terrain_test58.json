@@ -1,0 +1,55 @@
+{
+  "before_switch_through": 52,
+  "candidate_through": 82,
+  "previous_floor": 1731,
+  "previous_walls": 737,
+  "floor_not_reobserved": 1648,
+  "walls_not_reobserved": 715,
+  "deaths": [
+    {
+      "turn": 60,
+      "reason": "trap",
+      "position": [
+        571,
+        132
+      ],
+      "already_seen_by_control": false
+    },
+    {
+      "turn": 60,
+      "reason": "trap",
+      "position": [
+        571,
+        132
+      ],
+      "already_seen_by_control": false
+    },
+    {
+      "turn": 66,
+      "reason": "trap",
+      "position": [
+        597,
+        156
+      ],
+      "already_seen_by_control": false
+    },
+    {
+      "turn": 68,
+      "reason": "trap",
+      "position": [
+        576,
+        192
+      ],
+      "already_seen_by_control": false
+    },
+    {
+      "turn": 80,
+      "reason": "trap",
+      "position": [
+        579,
+        204
+      ],
+      "already_seen_by_control": false
+    }
+  ]
+}

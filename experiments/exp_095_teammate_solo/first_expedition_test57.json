@@ -1,0 +1,62 @@
+{
+  "first_observed": 4,
+  "first_empty": 146,
+  "peak_squad_coins": 10,
+  "closest_loaded": [
+    277.6,
+    97,
+    100,
+    7
+  ],
+  "observed_fatal_moves": [
+    {
+      "turn": 20,
+      "mouse": "6a9a",
+      "reason": "trap",
+      "coins": 1,
+      "matched": true
+    },
+    {
+      "turn": 32,
+      "mouse": "c931",
+      "reason": "trap",
+      "coins": 1,
+      "matched": true
+    },
+    {
+      "turn": 49,
+      "mouse": "762b",
+      "reason": "trap",
+      "coins": 0,
+      "matched": true
+    },
+    {
+      "turn": 51,
+      "mouse": "5f74",
+      "reason": "dead",
+      "coins": 0,
+      "matched": false
+    },
+    {
+      "turn": 72,
+      "mouse": "929c",
+      "reason": "dead",
+      "coins": 3,
+      "matched": false
+    },
+    {
+      "turn": 82,
+      "mouse": "b7b2",
+      "reason": "trap",
+      "coins": 5,
+      "matched": true
+    },
+    {
+      "turn": 146,
+      "mouse": "9e53",
+      "reason": "trap",
+      "coins": 7,
+      "matched": true
+    }
+  ]
+}

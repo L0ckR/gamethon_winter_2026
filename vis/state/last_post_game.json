@@ -1,31 +1,27 @@
 {
   "ok": true,
-  "round_name": "dats-escape-test-56",
-  "analyzed_at": "2026-12-12T16:00:07.045386",
+  "round_name": "dats-escape-test-57",
+  "analyzed_at": "2026-12-12T16:22:35.315562",
   "files": [
-    "dats-escape-test-56_exp_091_probe_direction_20261212_153735.jsonl",
-    "dats-escape-test-56_exp_092_one_turn_coin_20261212_153915.jsonl",
-    "dats-escape-test-56_exp_093_ball_clock_20261212_154319.jsonl",
-    "dats-escape-test-56_exp_094_blocked_routes_20261212_154535.jsonl",
-    "dats-escape-test-56_exp_095_teammate_solo_20261212_154721.jsonl"
+    "dats-escape-test-57_exp_095_teammate_solo_20261212_160008.jsonl"
   ],
-  "turns_logged": 872,
+  "turns_logged": 883,
   "turn_range": [
-    2,
-    899
+    4,
+    898
   ],
-  "explored_floor": 21263,
-  "explored_walls": 8913,
+  "explored_floor": 24064,
+  "explored_walls": 10803,
   "bbox": {
-    "x_min": 10,
-    "x_max": 814,
-    "y_min": 10,
-    "y_max": 804
+    "x_min": 14,
+    "x_max": 807,
+    "y_min": 14,
+    "y_max": 807
   },
   "loot_seen": {
-    "coins": 4,
-    "cheese": 7,
-    "bags": 30,
+    "coins": 19,
+    "cheese": 40,
+    "bags": 50,
     "boots": 0,
     "belts": 0,
     "armors": 0,
@@ -36,58 +32,39 @@
     "boots": 1,
     "belt": 1,
     "armor": 1,
-    "cap": 0
+    "cap": 1
   },
-  "enemies_unique": 312,
-  "dash_opportunities": 477,
-  "dashes_taken": 11,
-  "step_efficiency_pct": 93.9,
+  "enemies_unique": 271,
+  "dash_opportunities": 344,
+  "dashes_taken": 17,
+  "step_efficiency_pct": 95.5,
   "actions": {
-    "move": 2582,
-    "dash": 11,
-    "heal": 7,
-    "recall": 3,
-    "turn": 3
+    "move": 2950,
+    "heal": 22,
+    "dash": 17,
+    "turn": 10
   },
-  "accepted_recalls": [
-    {
-      "turn": 68,
-      "mice": 1,
-      "coins": 0
-    },
-    {
-      "turn": 231,
-      "mice": 1,
-      "coins": 2
-    },
-    {
-      "turn": 320,
-      "mice": 1,
-      "coins": 1
-    }
-  ],
+  "accepted_recalls": [],
   "move_reasons": {
-    "wall": 151,
-    "ok": 2096,
-    "collision": 158,
-    "spawn": 49,
-    "trap": 79,
-    "dead": 10,
-    "teleport": 60,
-    "recalled": 3
+    "collision": 90,
+    "wall": 2,
+    "ok": 2685,
+    "trap": 128,
+    "teleport": 76,
+    "dead": 15,
+    "spawn": 3
   },
   "trap_events": {},
   "think_ms": {
-    "p50": 2.49,
-    "p95": 13.06,
-    "max": 899.7
+    "p50": 1.6,
+    "p95": 7.94,
+    "max": 14.56
   },
   "http_codes": {
-    "200": 872
+    "200": 883
   },
   "growth_points": [
-    "[MED] Обрезки об стены (5.8%, 151 шт.) — проверять видимость неизвестных клеток перед рывком/полным шагом.",
-    "[HIGH] Упущенные боевые окна: 477 врагов в радиусе рывка, сделано только 11 рывков — добавить пре-позиционирование `facing` к врагу на 1 ход заранее!",
+    "[HIGH] Упущенные боевые окна: 344 врагов в радиусе рывка, сделано только 17 рывков — добавить пре-позиционирование `facing` к врагу на 1 ход заранее!",
     "[HIGH] Максимальный груз одной мыши составил 7 монет. Проверьте путь этого носителя до клетки эвакуации и место потери груза."
   ]
 }

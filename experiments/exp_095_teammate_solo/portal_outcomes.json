@@ -1,0 +1,5648 @@
+{
+  "events": [
+    {
+      "round": 49,
+      "turn": 15,
+      "mouse": "20d229aa-37b7-4b47-be3e-f11305d4435d",
+      "coins": 0,
+      "entrance": [
+        253,
+        747
+      ],
+      "landing": [
+        257,
+        740
+      ],
+      "radial_gain": 8.04,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 49,
+      "turn": 22,
+      "mouse": "f41e6963-146d-4137-97d2-9b4bb591078a",
+      "coins": 0,
+      "entrance": [
+        264,
+        735
+      ],
+      "landing": [
+        263,
+        726
+      ],
+      "radial_gain": 7.75,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 49,
+      "turn": 28,
+      "mouse": "ef78936d-98a1-4397-aee6-57d72d1a2cf7",
+      "coins": 0,
+      "entrance": [
+        263,
+        742
+      ],
+      "landing": [
+        257,
+        736
+      ],
+      "radial_gain": 2.94,
+      "known_walk": 12,
+      "landing_seen": true
+    },
+    {
+      "round": 49,
+      "turn": 119,
+      "mouse": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+      "coins": 1,
+      "entrance": [
+        292,
+        584
+      ],
+      "landing": [
+        287,
+        576
+      ],
+      "radial_gain": 3.58,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 49,
+      "turn": 181,
+      "mouse": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+      "coins": 3,
+      "entrance": [
+        340,
+        539
+      ],
+      "landing": [
+        347,
+        532
+      ],
+      "radial_gain": 9.49,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 49,
+      "turn": 342,
+      "mouse": "cc00bdfe-e0cb-40fe-b796-3d3208d81315",
+      "coins": 0,
+      "entrance": [
+        447,
+        48
+      ],
+      "landing": [
+        456,
+        49
+      ],
+      "radial_gain": -0.01,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 49,
+      "turn": 344,
+      "mouse": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+      "coins": 0,
+      "entrance": [
+        471,
+        48
+      ],
+      "landing": [
+        472,
+        47
+      ],
+      "radial_gain": -1.15,
+      "known_walk": 2,
+      "landing_seen": true
+    },
+    {
+      "round": 49,
+      "turn": 371,
+      "mouse": "ef78936d-98a1-4397-aee6-57d72d1a2cf7",
+      "coins": 0,
+      "entrance": [
+        436,
+        68
+      ],
+      "landing": [
+        436,
+        67
+      ],
+      "radial_gain": -1.0,
+      "known_walk": 1,
+      "landing_seen": true
+    },
+    {
+      "round": 49,
+      "turn": 416,
+      "mouse": "ef78936d-98a1-4397-aee6-57d72d1a2cf7",
+      "coins": 0,
+      "entrance": [
+        43,
+        407
+      ],
+      "landing": [
+        44,
+        412
+      ],
+      "radial_gain": 1.02,
+      "known_walk": 6,
+      "landing_seen": true
+    },
+    {
+      "round": 49,
+      "turn": 420,
+      "mouse": "20d229aa-37b7-4b47-be3e-f11305d4435d",
+      "coins": 0,
+      "entrance": [
+        68,
+        435
+      ],
+      "landing": [
+        68,
+        434
+      ],
+      "radial_gain": 0.07,
+      "known_walk": 1,
+      "landing_seen": true
+    },
+    {
+      "round": 49,
+      "turn": 420,
+      "mouse": "ef78936d-98a1-4397-aee6-57d72d1a2cf7",
+      "coins": 0,
+      "entrance": [
+        61,
+        399
+      ],
+      "landing": [
+        59,
+        399
+      ],
+      "radial_gain": -2.0,
+      "known_walk": 2,
+      "landing_seen": true
+    },
+    {
+      "round": 49,
+      "turn": 422,
+      "mouse": "ef78936d-98a1-4397-aee6-57d72d1a2cf7",
+      "coins": 0,
+      "entrance": [
+        71,
+        399
+      ],
+      "landing": [
+        64,
+        392
+      ],
+      "radial_gain": -7.31,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 49,
+      "turn": 424,
+      "mouse": "ef78936d-98a1-4397-aee6-57d72d1a2cf7",
+      "coins": 0,
+      "entrance": [
+        68,
+        389
+      ],
+      "landing": [
+        69,
+        395
+      ],
+      "radial_gain": 1.33,
+      "known_walk": null,
+      "landing_seen": true
+    },
+    {
+      "round": 49,
+      "turn": 437,
+      "mouse": "ef78936d-98a1-4397-aee6-57d72d1a2cf7",
+      "coins": 0,
+      "entrance": [
+        89,
+        432
+      ],
+      "landing": [
+        83,
+        430
+      ],
+      "radial_gain": -5.87,
+      "known_walk": 8,
+      "landing_seen": true
+    },
+    {
+      "round": 49,
+      "turn": 442,
+      "mouse": "20d229aa-37b7-4b47-be3e-f11305d4435d",
+      "coins": 0,
+      "entrance": [
+        60,
+        426
+      ],
+      "landing": [
+        61,
+        419
+      ],
+      "radial_gain": 1.23,
+      "known_walk": 12,
+      "landing_seen": true
+    },
+    {
+      "round": 49,
+      "turn": 456,
+      "mouse": "cc00bdfe-e0cb-40fe-b796-3d3208d81315",
+      "coins": 0,
+      "entrance": [
+        115,
+        444
+      ],
+      "landing": [
+        110,
+        443
+      ],
+      "radial_gain": -4.86,
+      "known_walk": 6,
+      "landing_seen": true
+    },
+    {
+      "round": 49,
+      "turn": 465,
+      "mouse": "f41e6963-146d-4137-97d2-9b4bb591078a",
+      "coins": 0,
+      "entrance": [
+        49,
+        444
+      ],
+      "landing": [
+        43,
+        440
+      ],
+      "radial_gain": -5.64,
+      "known_walk": 38,
+      "landing_seen": true
+    },
+    {
+      "round": 49,
+      "turn": 469,
+      "mouse": "20d229aa-37b7-4b47-be3e-f11305d4435d",
+      "coins": 0,
+      "entrance": [
+        48,
+        448
+      ],
+      "landing": [
+        47,
+        443
+      ],
+      "radial_gain": -0.52,
+      "known_walk": 6,
+      "landing_seen": true
+    },
+    {
+      "round": 49,
+      "turn": 560,
+      "mouse": "cc00bdfe-e0cb-40fe-b796-3d3208d81315",
+      "coins": 5,
+      "entrance": [
+        232,
+        409
+      ],
+      "landing": [
+        227,
+        403
+      ],
+      "radial_gain": -5.16,
+      "known_walk": 11,
+      "landing_seen": true
+    },
+    {
+      "round": 49,
+      "turn": 571,
+      "mouse": "cc00bdfe-e0cb-40fe-b796-3d3208d81315",
+      "coins": 5,
+      "entrance": [
+        236,
+        418
+      ],
+      "landing": [
+        234,
+        423
+      ],
+      "radial_gain": -2.27,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 49,
+      "turn": 596,
+      "mouse": "f41e6963-146d-4137-97d2-9b4bb591078a",
+      "coins": 0,
+      "entrance": [
+        263,
+        71
+      ],
+      "landing": [
+        256,
+        76
+      ],
+      "radial_gain": 1.69,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 49,
+      "turn": 597,
+      "mouse": "ef78936d-98a1-4397-aee6-57d72d1a2cf7",
+      "coins": 0,
+      "entrance": [
+        265,
+        75
+      ],
+      "landing": [
+        271,
+        75
+      ],
+      "radial_gain": 2.35,
+      "known_walk": 6,
+      "landing_seen": true
+    },
+    {
+      "round": 49,
+      "turn": 607,
+      "mouse": "cc00bdfe-e0cb-40fe-b796-3d3208d81315",
+      "coins": 0,
+      "entrance": [
+        288,
+        99
+      ],
+      "landing": [
+        292,
+        91
+      ],
+      "radial_gain": -6.04,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 49,
+      "turn": 691,
+      "mouse": "f41e6963-146d-4137-97d2-9b4bb591078a",
+      "coins": 0,
+      "entrance": [
+        784,
+        453
+      ],
+      "landing": [
+        778,
+        451
+      ],
+      "radial_gain": 6.18,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 49,
+      "turn": 699,
+      "mouse": "3bc53c34-3f3a-4f67-80b4-cd21f2b936b5",
+      "coins": 0,
+      "entrance": [
+        777,
+        460
+      ],
+      "landing": [
+        771,
+        460
+      ],
+      "radial_gain": 5.95,
+      "known_walk": 6,
+      "landing_seen": true
+    },
+    {
+      "round": 49,
+      "turn": 699,
+      "mouse": "a0df7777-85d7-417c-ad8e-30bbba052d00",
+      "coins": 0,
+      "entrance": [
+        782,
+        459
+      ],
+      "landing": [
+        775,
+        454
+      ],
+      "radial_gain": 7.56,
+      "known_walk": null,
+      "landing_seen": true
+    },
+    {
+      "round": 49,
+      "turn": 777,
+      "mouse": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+      "coins": 0,
+      "entrance": [
+        735,
+        424
+      ],
+      "landing": [
+        732,
+        423
+      ],
+      "radial_gain": 3.04,
+      "known_walk": 4,
+      "landing_seen": true
+    },
+    {
+      "round": 49,
+      "turn": 827,
+      "mouse": "99bbbb43-2108-4fbd-9e61-21e6d1ea605f",
+      "coins": 0,
+      "entrance": [
+        205,
+        728
+      ],
+      "landing": [
+        207,
+        735
+      ],
+      "radial_gain": -4.82,
+      "known_walk": 9,
+      "landing_seen": true
+    },
+    {
+      "round": 49,
+      "turn": 858,
+      "mouse": "3bc53c34-3f3a-4f67-80b4-cd21f2b936b5",
+      "coins": 0,
+      "entrance": [
+        231,
+        673
+      ],
+      "landing": [
+        223,
+        672
+      ],
+      "radial_gain": -3.79,
+      "known_walk": 21,
+      "landing_seen": true
+    },
+    {
+      "round": 49,
+      "turn": 880,
+      "mouse": "ef78936d-98a1-4397-aee6-57d72d1a2cf7",
+      "coins": 1,
+      "entrance": [
+        254,
+        587
+      ],
+      "landing": [
+        252,
+        587
+      ],
+      "radial_gain": -1.34,
+      "known_walk": 2,
+      "landing_seen": true
+    },
+    {
+      "round": 50,
+      "turn": 27,
+      "mouse": "9a657b6b-2e33-4013-b733-c638a256044e",
+      "coins": 1,
+      "entrance": [
+        633,
+        128
+      ],
+      "landing": [
+        639,
+        123
+      ],
+      "radial_gain": -7.64,
+      "known_walk": 11,
+      "landing_seen": true
+    },
+    {
+      "round": 50,
+      "turn": 28,
+      "mouse": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+      "coins": 0,
+      "entrance": [
+        635,
+        134
+      ],
+      "landing": [
+        637,
+        140
+      ],
+      "radial_gain": 3.37,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 32,
+      "mouse": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+      "coins": 0,
+      "entrance": [
+        633,
+        128
+      ],
+      "landing": [
+        628,
+        129
+      ],
+      "radial_gain": 3.86,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 40,
+      "mouse": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+      "coins": 1,
+      "entrance": [
+        612,
+        140
+      ],
+      "landing": [
+        608,
+        132
+      ],
+      "radial_gain": -4.14,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 41,
+      "mouse": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+      "coins": 0,
+      "entrance": [
+        637,
+        144
+      ],
+      "landing": [
+        631,
+        149
+      ],
+      "radial_gain": 7.69,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 52,
+      "mouse": "9a657b6b-2e33-4013-b733-c638a256044e",
+      "coins": 1,
+      "entrance": [
+        599,
+        190
+      ],
+      "landing": [
+        596,
+        183
+      ],
+      "radial_gain": -3.47,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 71,
+      "mouse": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+      "coins": 2,
+      "entrance": [
+        604,
+        212
+      ],
+      "landing": [
+        605,
+        204
+      ],
+      "radial_gain": -6.48,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 101,
+      "mouse": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+      "coins": 0,
+      "entrance": [
+        708,
+        240
+      ],
+      "landing": [
+        702,
+        247
+      ],
+      "radial_gain": 8.68,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 106,
+      "mouse": "b3afd406-373a-4ff5-92f0-66fad192c71e",
+      "coins": 0,
+      "entrance": [
+        708,
+        240
+      ],
+      "landing": [
+        702,
+        247
+      ],
+      "radial_gain": 8.68,
+      "known_walk": null,
+      "landing_seen": true
+    },
+    {
+      "round": 50,
+      "turn": 107,
+      "mouse": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+      "coins": 0,
+      "entrance": [
+        690,
+        240
+      ],
+      "landing": [
+        682,
+        239
+      ],
+      "radial_gain": 6.26,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 136,
+      "mouse": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+      "coins": 1,
+      "entrance": [
+        655,
+        257
+      ],
+      "landing": [
+        664,
+        256
+      ],
+      "radial_gain": -8.17,
+      "known_walk": null,
+      "landing_seen": true
+    },
+    {
+      "round": 50,
+      "turn": 144,
+      "mouse": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+      "coins": 1,
+      "entrance": [
+        643,
+        261
+      ],
+      "landing": [
+        634,
+        260
+      ],
+      "radial_gain": 6.95,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 147,
+      "mouse": "b3afd406-373a-4ff5-92f0-66fad192c71e",
+      "coins": 0,
+      "entrance": [
+        636,
+        255
+      ],
+      "landing": [
+        639,
+        246
+      ],
+      "radial_gain": -7.65,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 162,
+      "mouse": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+      "coins": 1,
+      "entrance": [
+        711,
+        276
+      ],
+      "landing": [
+        717,
+        271
+      ],
+      "radial_gain": -7.53,
+      "known_walk": 11,
+      "landing_seen": true
+    },
+    {
+      "round": 50,
+      "turn": 180,
+      "mouse": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+      "coins": 1,
+      "entrance": [
+        693,
+        295
+      ],
+      "landing": [
+        690,
+        287
+      ],
+      "radial_gain": -0.39,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 233,
+      "mouse": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+      "coins": 1,
+      "entrance": [
+        636,
+        304
+      ],
+      "landing": [
+        628,
+        306
+      ],
+      "radial_gain": 8.08,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 253,
+      "mouse": "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+      "coins": 5,
+      "entrance": [
+        613,
+        315
+      ],
+      "landing": [
+        615,
+        306
+      ],
+      "radial_gain": -5.78,
+      "known_walk": 19,
+      "landing_seen": true
+    },
+    {
+      "round": 50,
+      "turn": 262,
+      "mouse": "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+      "coins": 5,
+      "entrance": [
+        595,
+        319
+      ],
+      "landing": [
+        603,
+        319
+      ],
+      "radial_gain": -7.19,
+      "known_walk": 8,
+      "landing_seen": true
+    },
+    {
+      "round": 50,
+      "turn": 264,
+      "mouse": "07fb8737-498b-4ef6-87f2-c4dbc9b9bdae",
+      "coins": 5,
+      "entrance": [
+        595,
+        322
+      ],
+      "landing": [
+        591,
+        324
+      ],
+      "radial_gain": 4.47,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 326,
+      "mouse": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+      "coins": 0,
+      "entrance": [
+        695,
+        559
+      ],
+      "landing": [
+        699,
+        559
+      ],
+      "radial_gain": -3.55,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 353,
+      "mouse": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+      "coins": 0,
+      "entrance": [
+        649,
+        539
+      ],
+      "landing": [
+        640,
+        540
+      ],
+      "radial_gain": 7.4,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 363,
+      "mouse": "b3afd406-373a-4ff5-92f0-66fad192c71e",
+      "coins": 2,
+      "entrance": [
+        642,
+        507
+      ],
+      "landing": [
+        652,
+        507
+      ],
+      "radial_gain": -9.26,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 365,
+      "mouse": "a545e3df-574d-4f1f-854b-6c956b612da0",
+      "coins": 0,
+      "entrance": [
+        649,
+        539
+      ],
+      "landing": [
+        650,
+        534
+      ],
+      "radial_gain": 1.44,
+      "known_walk": 8,
+      "landing_seen": true
+    },
+    {
+      "round": 50,
+      "turn": 366,
+      "mouse": "a545e3df-574d-4f1f-854b-6c956b612da0",
+      "coins": 0,
+      "entrance": [
+        651,
+        534
+      ],
+      "landing": [
+        650,
+        537
+      ],
+      "radial_gain": -0.5,
+      "known_walk": 4,
+      "landing_seen": true
+    },
+    {
+      "round": 50,
+      "turn": 378,
+      "mouse": "a545e3df-574d-4f1f-854b-6c956b612da0",
+      "coins": 0,
+      "entrance": [
+        642,
+        507
+      ],
+      "landing": [
+        647,
+        502
+      ],
+      "radial_gain": -2.78,
+      "known_walk": null,
+      "landing_seen": true
+    },
+    {
+      "round": 50,
+      "turn": 383,
+      "mouse": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+      "coins": 3,
+      "entrance": [
+        613,
+        527
+      ],
+      "landing": [
+        617,
+        528
+      ],
+      "radial_gain": -3.97,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 426,
+      "mouse": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+      "coins": 0,
+      "entrance": [
+        139,
+        616
+      ],
+      "landing": [
+        146,
+        618
+      ],
+      "radial_gain": 4.34,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 434,
+      "mouse": "b3afd406-373a-4ff5-92f0-66fad192c71e",
+      "coins": 0,
+      "entrance": [
+        138,
+        599
+      ],
+      "landing": [
+        140,
+        592
+      ],
+      "radial_gain": 5.58,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 458,
+      "mouse": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+      "coins": 0,
+      "entrance": [
+        186,
+        583
+      ],
+      "landing": [
+        182,
+        592
+      ],
+      "radial_gain": -8.68,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 461,
+      "mouse": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+      "coins": 0,
+      "entrance": [
+        196,
+        588
+      ],
+      "landing": [
+        201,
+        591
+      ],
+      "radial_gain": 1.9,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 526,
+      "mouse": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+      "coins": 0,
+      "entrance": [
+        111,
+        596
+      ],
+      "landing": [
+        107,
+        601
+      ],
+      "radial_gain": -6.04,
+      "known_walk": 9,
+      "landing_seen": true
+    },
+    {
+      "round": 50,
+      "turn": 534,
+      "mouse": "c1646864-b093-4246-b203-13f091c6b95d",
+      "coins": 0,
+      "entrance": [
+        128,
+        597
+      ],
+      "landing": [
+        136,
+        592
+      ],
+      "radial_gain": 9.43,
+      "known_walk": 207,
+      "landing_seen": true
+    },
+    {
+      "round": 50,
+      "turn": 539,
+      "mouse": "0c307967-4cb3-4ff4-9ff4-7bdb97337ac4",
+      "coins": 0,
+      "entrance": [
+        128,
+        597
+      ],
+      "landing": [
+        135,
+        597
+      ],
+      "radial_gain": 5.83,
+      "known_walk": 203,
+      "landing_seen": true
+    },
+    {
+      "round": 50,
+      "turn": 545,
+      "mouse": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+      "coins": 0,
+      "entrance": [
+        202,
+        619
+      ],
+      "landing": [
+        202,
+        628
+      ],
+      "radial_gain": -6.42,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 547,
+      "mouse": "80e92c51-e693-4f06-8789-25339ea6ca6a",
+      "coins": 0,
+      "entrance": [
+        204,
+        614
+      ],
+      "landing": [
+        200,
+        623
+      ],
+      "radial_gain": -9.18,
+      "known_walk": 13,
+      "landing_seen": true
+    },
+    {
+      "round": 50,
+      "turn": 612,
+      "mouse": "9a657b6b-2e33-4013-b733-c638a256044e",
+      "coins": 0,
+      "entrance": [
+        87,
+        407
+      ],
+      "landing": [
+        89,
+        416
+      ],
+      "radial_gain": 1.99,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 671,
+      "mouse": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+      "coins": 0,
+      "entrance": [
+        508,
+        101
+      ],
+      "landing": [
+        500,
+        100
+      ],
+      "radial_gain": 1.34,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 673,
+      "mouse": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+      "coins": 0,
+      "entrance": [
+        497,
+        100
+      ],
+      "landing": [
+        496,
+        94
+      ],
+      "radial_gain": -5.53,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 690,
+      "mouse": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+      "coins": 0,
+      "entrance": [
+        470,
+        96
+      ],
+      "landing": [
+        468,
+        89
+      ],
+      "radial_gain": -6.53,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 707,
+      "mouse": "cc9c050a-5874-4955-ab4c-4311056b3125",
+      "coins": 0,
+      "entrance": [
+        416,
+        788
+      ],
+      "landing": [
+        423,
+        795
+      ],
+      "radial_gain": -7.15,
+      "known_walk": 14,
+      "landing_seen": true
+    },
+    {
+      "round": 50,
+      "turn": 732,
+      "mouse": "9a657b6b-2e33-4013-b733-c638a256044e",
+      "coins": 0,
+      "entrance": [
+        435,
+        727
+      ],
+      "landing": [
+        428,
+        731
+      ],
+      "radial_gain": -3.54,
+      "known_walk": 11,
+      "landing_seen": true
+    },
+    {
+      "round": 50,
+      "turn": 747,
+      "mouse": "59c4cf53-8a1f-4212-a97b-e70628771439",
+      "coins": 2,
+      "entrance": [
+        396,
+        786
+      ],
+      "landing": [
+        388,
+        791
+      ],
+      "radial_gain": -5.4,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 50,
+      "turn": 797,
+      "mouse": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+      "coins": 0,
+      "entrance": [
+        407,
+        643
+      ],
+      "landing": [
+        404,
+        648
+      ],
+      "radial_gain": -5.07,
+      "known_walk": 8,
+      "landing_seen": true
+    },
+    {
+      "round": 50,
+      "turn": 799,
+      "mouse": "cd548f35-d3a8-4ca3-86d5-4c94fe61147b",
+      "coins": 0,
+      "entrance": [
+        406,
+        639
+      ],
+      "landing": [
+        401,
+        631
+      ],
+      "radial_gain": 7.83,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 51,
+      "turn": 52,
+      "mouse": "601e8e45-b13f-4a05-a000-82acb98fe1ef",
+      "coins": 0,
+      "entrance": [
+        655,
+        145
+      ],
+      "landing": [
+        650,
+        147
+      ],
+      "radial_gain": 4.85,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 51,
+      "turn": 184,
+      "mouse": "7b594b9d-81db-4a83-a798-bc6c65c7a449",
+      "coins": 1,
+      "entrance": [
+        575,
+        257
+      ],
+      "landing": [
+        572,
+        259
+      ],
+      "radial_gain": 3.56,
+      "known_walk": 7,
+      "landing_seen": true
+    },
+    {
+      "round": 51,
+      "turn": 196,
+      "mouse": "7b594b9d-81db-4a83-a798-bc6c65c7a449",
+      "coins": 2,
+      "entrance": [
+        579,
+        249
+      ],
+      "landing": [
+        576,
+        255
+      ],
+      "radial_gain": 6.31,
+      "known_walk": 27,
+      "landing_seen": true
+    },
+    {
+      "round": 51,
+      "turn": 215,
+      "mouse": "7b594b9d-81db-4a83-a798-bc6c65c7a449",
+      "coins": 2,
+      "entrance": [
+        579,
+        249
+      ],
+      "landing": [
+        576,
+        248
+      ],
+      "radial_gain": 1.45,
+      "known_walk": 4,
+      "landing_seen": true
+    },
+    {
+      "round": 51,
+      "turn": 225,
+      "mouse": "7b594b9d-81db-4a83-a798-bc6c65c7a449",
+      "coins": 2,
+      "entrance": [
+        572,
+        250
+      ],
+      "landing": [
+        572,
+        252
+      ],
+      "radial_gain": 1.41,
+      "known_walk": 2,
+      "landing_seen": true
+    },
+    {
+      "round": 51,
+      "turn": 288,
+      "mouse": "7b594b9d-81db-4a83-a798-bc6c65c7a449",
+      "coins": 2,
+      "entrance": [
+        566,
+        228
+      ],
+      "landing": [
+        560,
+        232
+      ],
+      "radial_gain": 6.92,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 51,
+      "turn": 341,
+      "mouse": "4ac0b0bd-b449-46d8-981f-4884fbd2d89d",
+      "coins": 1,
+      "entrance": [
+        575,
+        232
+      ],
+      "landing": [
+        576,
+        227
+      ],
+      "radial_gain": -4.38,
+      "known_walk": 6,
+      "landing_seen": true
+    },
+    {
+      "round": 51,
+      "turn": 402,
+      "mouse": "7b594b9d-81db-4a83-a798-bc6c65c7a449",
+      "coins": 0,
+      "entrance": [
+        575,
+        735
+      ],
+      "landing": [
+        579,
+        728
+      ],
+      "radial_gain": 4.38,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 51,
+      "turn": 429,
+      "mouse": "601e8e45-b13f-4a05-a000-82acb98fe1ef",
+      "coins": 0,
+      "entrance": [
+        566,
+        743
+      ],
+      "landing": [
+        563,
+        750
+      ],
+      "radial_gain": -5.12,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 51,
+      "turn": 432,
+      "mouse": "7b594b9d-81db-4a83-a798-bc6c65c7a449",
+      "coins": 0,
+      "entrance": [
+        601,
+        723
+      ],
+      "landing": [
+        595,
+        715
+      ],
+      "radial_gain": 9.95,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 51,
+      "turn": 439,
+      "mouse": "7b594b9d-81db-4a83-a798-bc6c65c7a449",
+      "coins": 0,
+      "entrance": [
+        599,
+        692
+      ],
+      "landing": [
+        607,
+        697
+      ],
+      "radial_gain": -8.63,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 51,
+      "turn": 454,
+      "mouse": "601e8e45-b13f-4a05-a000-82acb98fe1ef",
+      "coins": 1,
+      "entrance": [
+        571,
+        721
+      ],
+      "landing": [
+        567,
+        721
+      ],
+      "radial_gain": 1.82,
+      "known_walk": 8,
+      "landing_seen": true
+    },
+    {
+      "round": 51,
+      "turn": 480,
+      "mouse": "094ba486-9f7b-419a-8d4d-828ff91f4cdc",
+      "coins": 0,
+      "entrance": [
+        578,
+        676
+      ],
+      "landing": [
+        579,
+        667
+      ],
+      "radial_gain": 7.03,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 51,
+      "turn": 537,
+      "mouse": "601e8e45-b13f-4a05-a000-82acb98fe1ef",
+      "coins": 0,
+      "entrance": [
+        431,
+        739
+      ],
+      "landing": [
+        428,
+        742
+      ],
+      "radial_gain": -2.83,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 51,
+      "turn": 555,
+      "mouse": "601e8e45-b13f-4a05-a000-82acb98fe1ef",
+      "coins": 0,
+      "entrance": [
+        418,
+        747
+      ],
+      "landing": [
+        419,
+        738
+      ],
+      "radial_gain": 8.98,
+      "known_walk": null,
+      "landing_seen": true
+    },
+    {
+      "round": 51,
+      "turn": 597,
+      "mouse": "1d1f9e67-ffa0-4709-af31-60a49628e986",
+      "coins": 0,
+      "entrance": [
+        464,
+        759
+      ],
+      "landing": [
+        467,
+        756
+      ],
+      "radial_gain": 2.5,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 51,
+      "turn": 614,
+      "mouse": "601e8e45-b13f-4a05-a000-82acb98fe1ef",
+      "coins": 0,
+      "entrance": [
+        316,
+        766
+      ],
+      "landing": [
+        324,
+        771
+      ],
+      "radial_gain": -2.87,
+      "known_walk": 13,
+      "landing_seen": true
+    },
+    {
+      "round": 51,
+      "turn": 640,
+      "mouse": "4ac0b0bd-b449-46d8-981f-4884fbd2d89d",
+      "coins": 0,
+      "entrance": [
+        320,
+        693
+      ],
+      "landing": [
+        328,
+        691
+      ],
+      "radial_gain": 4.28,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 51,
+      "turn": 641,
+      "mouse": "601e8e45-b13f-4a05-a000-82acb98fe1ef",
+      "coins": 0,
+      "entrance": [
+        319,
+        684
+      ],
+      "landing": [
+        321,
+        692
+      ],
+      "radial_gain": -6.98,
+      "known_walk": 10,
+      "landing_seen": true
+    },
+    {
+      "round": 51,
+      "turn": 648,
+      "mouse": "26fb7cce-3765-4e5f-bc4e-88607404ca46",
+      "coins": 0,
+      "entrance": [
+        314,
+        743
+      ],
+      "landing": [
+        318,
+        748
+      ],
+      "radial_gain": -3.72,
+      "known_walk": 11,
+      "landing_seen": true
+    },
+    {
+      "round": 51,
+      "turn": 662,
+      "mouse": "601e8e45-b13f-4a05-a000-82acb98fe1ef",
+      "coins": 0,
+      "entrance": [
+        344,
+        683
+      ],
+      "landing": [
+        346,
+        677
+      ],
+      "radial_gain": 6.3,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 51,
+      "turn": 697,
+      "mouse": "1d1f9e67-ffa0-4709-af31-60a49628e986",
+      "coins": 0,
+      "entrance": [
+        312,
+        667
+      ],
+      "landing": [
+        307,
+        669
+      ],
+      "radial_gain": -3.7,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 51,
+      "turn": 707,
+      "mouse": "094ba486-9f7b-419a-8d4d-828ff91f4cdc",
+      "coins": 0,
+      "entrance": [
+        337,
+        655
+      ],
+      "landing": [
+        335,
+        652
+      ],
+      "radial_gain": 2.28,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 51,
+      "turn": 722,
+      "mouse": "094ba486-9f7b-419a-8d4d-828ff91f4cdc",
+      "coins": 0,
+      "entrance": [
+        346,
+        651
+      ],
+      "landing": [
+        344,
+        647
+      ],
+      "radial_gain": 3.32,
+      "known_walk": 6,
+      "landing_seen": true
+    },
+    {
+      "round": 51,
+      "turn": 798,
+      "mouse": "26fb7cce-3765-4e5f-bc4e-88607404ca46",
+      "coins": 0,
+      "entrance": [
+        401,
+        736
+      ],
+      "landing": [
+        407,
+        736
+      ],
+      "radial_gain": 0.13,
+      "known_walk": 6,
+      "landing_seen": true
+    },
+    {
+      "round": 51,
+      "turn": 801,
+      "mouse": "1c6fee34-0a3c-4e13-b439-ade5ce72734b",
+      "coins": 0,
+      "entrance": [
+        402,
+        723
+      ],
+      "landing": [
+        400,
+        724
+      ],
+      "radial_gain": -1.06,
+      "known_walk": 3,
+      "landing_seen": true
+    },
+    {
+      "round": 51,
+      "turn": 807,
+      "mouse": "1c6fee34-0a3c-4e13-b439-ade5ce72734b",
+      "coins": 0,
+      "entrance": [
+        400,
+        707
+      ],
+      "landing": [
+        395,
+        710
+      ],
+      "radial_gain": -3.22,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 51,
+      "turn": 812,
+      "mouse": "1c6fee34-0a3c-4e13-b439-ade5ce72734b",
+      "coins": 0,
+      "entrance": [
+        388,
+        691
+      ],
+      "landing": [
+        382,
+        687
+      ],
+      "radial_gain": 3.42,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 51,
+      "turn": 818,
+      "mouse": "26fb7cce-3765-4e5f-bc4e-88607404ca46",
+      "coins": 0,
+      "entrance": [
+        395,
+        704
+      ],
+      "landing": [
+        392,
+        696
+      ],
+      "radial_gain": 7.8,
+      "known_walk": 11,
+      "landing_seen": true
+    },
+    {
+      "round": 51,
+      "turn": 820,
+      "mouse": "1c6fee34-0a3c-4e13-b439-ade5ce72734b",
+      "coins": 0,
+      "entrance": [
+        375,
+        683
+      ],
+      "landing": [
+        380,
+        688
+      ],
+      "radial_gain": -4.36,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 51,
+      "turn": 820,
+      "mouse": "26fb7cce-3765-4e5f-bc4e-88607404ca46",
+      "coins": 0,
+      "entrance": [
+        387,
+        688
+      ],
+      "landing": [
+        386,
+        688
+      ],
+      "radial_gain": -0.09,
+      "known_walk": 1,
+      "landing_seen": true
+    },
+    {
+      "round": 51,
+      "turn": 849,
+      "mouse": "1c6fee34-0a3c-4e13-b439-ade5ce72734b",
+      "coins": 1,
+      "entrance": [
+        396,
+        689
+      ],
+      "landing": [
+        388,
+        689
+      ],
+      "radial_gain": -0.55,
+      "known_walk": 12,
+      "landing_seen": true
+    },
+    {
+      "round": 51,
+      "turn": 854,
+      "mouse": "1c6fee34-0a3c-4e13-b439-ade5ce72734b",
+      "coins": 1,
+      "entrance": [
+        396,
+        689
+      ],
+      "landing": [
+        389,
+        695
+      ],
+      "radial_gain": -6.45,
+      "known_walk": 13,
+      "landing_seen": true
+    },
+    {
+      "round": 52,
+      "turn": 29,
+      "mouse": "ad4bb531-4b6b-438d-80e5-e6fa0748a0ca",
+      "coins": 0,
+      "entrance": [
+        776,
+        442
+      ],
+      "landing": [
+        781,
+        435
+      ],
+      "radial_gain": -4.46,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 52,
+      "turn": 42,
+      "mouse": "14b25c45-e1d9-4306-a03c-fc18102058a4",
+      "coins": 0,
+      "entrance": [
+        779,
+        460
+      ],
+      "landing": [
+        777,
+        466
+      ],
+      "radial_gain": 1.14,
+      "known_walk": 114,
+      "landing_seen": true
+    },
+    {
+      "round": 52,
+      "turn": 42,
+      "mouse": "56718d94-d112-452b-ac5f-9462b0df148f",
+      "coins": 0,
+      "entrance": [
+        759,
+        447
+      ],
+      "landing": [
+        754,
+        439
+      ],
+      "radial_gain": 5.72,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 52,
+      "turn": 136,
+      "mouse": "ad4bb531-4b6b-438d-80e5-e6fa0748a0ca",
+      "coins": 1,
+      "entrance": [
+        709,
+        463
+      ],
+      "landing": [
+        716,
+        468
+      ],
+      "radial_gain": -7.78,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 52,
+      "turn": 175,
+      "mouse": "25dd2892-6e40-434e-b93e-ce382e3a12be",
+      "coins": 0,
+      "entrance": [
+        289,
+        763
+      ],
+      "landing": [
+        281,
+        757
+      ],
+      "radial_gain": 2.93,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 52,
+      "turn": 198,
+      "mouse": "b2d715d7-13d4-4684-a2b6-8c7442f0fe4a",
+      "coins": 0,
+      "entrance": [
+        289,
+        763
+      ],
+      "landing": [
+        292,
+        768
+      ],
+      "radial_gain": -3.77,
+      "known_walk": 40,
+      "landing_seen": true
+    },
+    {
+      "round": 52,
+      "turn": 205,
+      "mouse": "ad4bb531-4b6b-438d-80e5-e6fa0748a0ca",
+      "coins": 0,
+      "entrance": [
+        352,
+        743
+      ],
+      "landing": [
+        347,
+        744
+      ],
+      "radial_gain": -1.89,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 52,
+      "turn": 271,
+      "mouse": "3f5f2111-a169-4efe-aa36-8909f9a7b2da",
+      "coins": 0,
+      "entrance": [
+        329,
+        92
+      ],
+      "landing": [
+        331,
+        99
+      ],
+      "radial_gain": 7.28,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 52,
+      "turn": 276,
+      "mouse": "745ce5bd-5403-4b3d-beb1-3e0af377613c",
+      "coins": 0,
+      "entrance": [
+        329,
+        92
+      ],
+      "landing": [
+        320,
+        95
+      ],
+      "radial_gain": 0.53,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 52,
+      "turn": 311,
+      "mouse": "3f5f2111-a169-4efe-aa36-8909f9a7b2da",
+      "coins": 2,
+      "entrance": [
+        332,
+        169
+      ],
+      "landing": [
+        332,
+        172
+      ],
+      "radial_gain": 2.85,
+      "known_walk": 3,
+      "landing_seen": true
+    },
+    {
+      "round": 52,
+      "turn": 408,
+      "mouse": "88cca80c-e876-4a2a-b64b-91306f260438",
+      "coins": 0,
+      "entrance": [
+        671,
+        238
+      ],
+      "landing": [
+        670,
+        243
+      ],
+      "radial_gain": 3.58,
+      "known_walk": 30,
+      "landing_seen": true
+    },
+    {
+      "round": 52,
+      "turn": 530,
+      "mouse": "433a7028-ccd4-4e9d-b3cf-c69dfc43dcb0",
+      "coins": 0,
+      "entrance": [
+        757,
+        411
+      ],
+      "landing": [
+        752,
+        408
+      ],
+      "radial_gain": 4.99,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 52,
+      "turn": 542,
+      "mouse": "433a7028-ccd4-4e9d-b3cf-c69dfc43dcb0",
+      "coins": 0,
+      "entrance": [
+        720,
+        412
+      ],
+      "landing": [
+        722,
+        405
+      ],
+      "radial_gain": -2.06,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 52,
+      "turn": 550,
+      "mouse": "3f5f2111-a169-4efe-aa36-8909f9a7b2da",
+      "coins": 0,
+      "entrance": [
+        736,
+        400
+      ],
+      "landing": [
+        740,
+        408
+      ],
+      "radial_gain": -3.83,
+      "known_walk": 22,
+      "landing_seen": true
+    },
+    {
+      "round": 52,
+      "turn": 564,
+      "mouse": "433a7028-ccd4-4e9d-b3cf-c69dfc43dcb0",
+      "coins": 0,
+      "entrance": [
+        691,
+        408
+      ],
+      "landing": [
+        696,
+        407
+      ],
+      "radial_gain": -5.01,
+      "known_walk": 6,
+      "landing_seen": true
+    },
+    {
+      "round": 52,
+      "turn": 573,
+      "mouse": "433a7028-ccd4-4e9d-b3cf-c69dfc43dcb0",
+      "coins": 0,
+      "entrance": [
+        673,
+        415
+      ],
+      "landing": [
+        670,
+        411
+      ],
+      "radial_gain": 3.03,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 52,
+      "turn": 581,
+      "mouse": "3f5f2111-a169-4efe-aa36-8909f9a7b2da",
+      "coins": 0,
+      "entrance": [
+        667,
+        419
+      ],
+      "landing": [
+        664,
+        418
+      ],
+      "radial_gain": 3.03,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 52,
+      "turn": 716,
+      "mouse": "88cca80c-e876-4a2a-b64b-91306f260438",
+      "coins": 0,
+      "entrance": [
+        476,
+        775
+      ],
+      "landing": [
+        467,
+        771
+      ],
+      "radial_gain": 5.43,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 52,
+      "turn": 725,
+      "mouse": "88cca80c-e876-4a2a-b64b-91306f260438",
+      "coins": 0,
+      "entrance": [
+        472,
+        768
+      ],
+      "landing": [
+        480,
+        769
+      ],
+      "radial_gain": -2.41,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 53,
+      "turn": 51,
+      "mouse": "de594177-68a6-4e5b-a453-7cea17426436",
+      "coins": 2,
+      "entrance": [
+        379,
+        763
+      ],
+      "landing": [
+        386,
+        757
+      ],
+      "radial_gain": 6.55,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 53,
+      "turn": 128,
+      "mouse": "de594177-68a6-4e5b-a453-7cea17426436",
+      "coins": 2,
+      "entrance": [
+        350,
+        751
+      ],
+      "landing": [
+        350,
+        755
+      ],
+      "radial_gain": -3.94,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 53,
+      "turn": 165,
+      "mouse": "0c060478-6a98-426a-aea5-83fe034467da",
+      "coins": 0,
+      "entrance": [
+        372,
+        50
+      ],
+      "landing": [
+        365,
+        48
+      ],
+      "radial_gain": -2.8,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 53,
+      "turn": 213,
+      "mouse": "f7f993f6-2f4d-4433-b758-a836fd7b57ea",
+      "coins": 0,
+      "entrance": [
+        432,
+        60
+      ],
+      "landing": [
+        436,
+        69
+      ],
+      "radial_gain": 8.72,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 53,
+      "turn": 215,
+      "mouse": "f7f993f6-2f4d-4433-b758-a836fd7b57ea",
+      "coins": 0,
+      "entrance": [
+        437,
+        72
+      ],
+      "landing": [
+        428,
+        69
+      ],
+      "radial_gain": -2.43,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 53,
+      "turn": 228,
+      "mouse": "e8abf4cc-cbf2-4f2f-bd51-754725295803",
+      "coins": 0,
+      "entrance": [
+        432,
+        47
+      ],
+      "landing": [
+        434,
+        48
+      ],
+      "radial_gain": 0.88,
+      "known_walk": 3,
+      "landing_seen": true
+    },
+    {
+      "round": 53,
+      "turn": 231,
+      "mouse": "e8abf4cc-cbf2-4f2f-bd51-754725295803",
+      "coins": 0,
+      "entrance": [
+        431,
+        56
+      ],
+      "landing": [
+        431,
+        47
+      ],
+      "radial_gain": -8.99,
+      "known_walk": 9,
+      "landing_seen": true
+    },
+    {
+      "round": 53,
+      "turn": 250,
+      "mouse": "e8abf4cc-cbf2-4f2f-bd51-754725295803",
+      "coins": 0,
+      "entrance": [
+        455,
+        105
+      ],
+      "landing": [
+        463,
+        100
+      ],
+      "radial_gain": -6.17,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 53,
+      "turn": 265,
+      "mouse": "e8abf4cc-cbf2-4f2f-bd51-754725295803",
+      "coins": 1,
+      "entrance": [
+        473,
+        96
+      ],
+      "landing": [
+        476,
+        96
+      ],
+      "radial_gain": -0.59,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 53,
+      "turn": 270,
+      "mouse": "e8abf4cc-cbf2-4f2f-bd51-754725295803",
+      "coins": 1,
+      "entrance": [
+        477,
+        100
+      ],
+      "landing": [
+        480,
+        108
+      ],
+      "radial_gain": 7.17,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 53,
+      "turn": 290,
+      "mouse": "e8abf4cc-cbf2-4f2f-bd51-754725295803",
+      "coins": 1,
+      "entrance": [
+        489,
+        140
+      ],
+      "landing": [
+        493,
+        131
+      ],
+      "radial_gain": -9.76,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 53,
+      "turn": 303,
+      "mouse": "e8abf4cc-cbf2-4f2f-bd51-754725295803",
+      "coins": 1,
+      "entrance": [
+        475,
+        157
+      ],
+      "landing": [
+        467,
+        156
+      ],
+      "radial_gain": 0.86,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 53,
+      "turn": 377,
+      "mouse": "de594177-68a6-4e5b-a453-7cea17426436",
+      "coins": 0,
+      "entrance": [
+        332,
+        660
+      ],
+      "landing": [
+        331,
+        652
+      ],
+      "radial_gain": 7.3,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 53,
+      "turn": 415,
+      "mouse": "5d963b61-693f-440b-aa5c-3c77ae11e4bb",
+      "coins": 4,
+      "entrance": [
+        336,
+        643
+      ],
+      "landing": [
+        340,
+        647
+      ],
+      "radial_gain": -2.63,
+      "known_walk": 8,
+      "landing_seen": true
+    },
+    {
+      "round": 53,
+      "turn": 432,
+      "mouse": "5d963b61-693f-440b-aa5c-3c77ae11e4bb",
+      "coins": 4,
+      "entrance": [
+        344,
+        662
+      ],
+      "landing": [
+        343,
+        667
+      ],
+      "radial_gain": -5.09,
+      "known_walk": 28,
+      "landing_seen": true
+    },
+    {
+      "round": 53,
+      "turn": 469,
+      "mouse": "262242f0-1ebe-43c6-9f1f-5ab593bc6fb8",
+      "coins": 0,
+      "entrance": [
+        88,
+        592
+      ],
+      "landing": [
+        96,
+        591
+      ],
+      "radial_gain": 7.46,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 53,
+      "turn": 474,
+      "mouse": "0c060478-6a98-426a-aea5-83fe034467da",
+      "coins": 0,
+      "entrance": [
+        82,
+        567
+      ],
+      "landing": [
+        81,
+        567
+      ],
+      "radial_gain": -0.9,
+      "known_walk": 1,
+      "landing_seen": true
+    },
+    {
+      "round": 53,
+      "turn": 491,
+      "mouse": "54e6e167-6bfc-4473-afef-e7118dcfb204",
+      "coins": 0,
+      "entrance": [
+        100,
+        540
+      ],
+      "landing": [
+        95,
+        539
+      ],
+      "radial_gain": -4.25,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 53,
+      "turn": 494,
+      "mouse": "0c060478-6a98-426a-aea5-83fe034467da",
+      "coins": 0,
+      "entrance": [
+        100,
+        536
+      ],
+      "landing": [
+        91,
+        535
+      ],
+      "radial_gain": -8.0,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 53,
+      "turn": 502,
+      "mouse": "54e6e167-6bfc-4473-afef-e7118dcfb204",
+      "coins": 0,
+      "entrance": [
+        108,
+        531
+      ],
+      "landing": [
+        107,
+        532
+      ],
+      "radial_gain": -1.3,
+      "known_walk": 2,
+      "landing_seen": true
+    },
+    {
+      "round": 53,
+      "turn": 542,
+      "mouse": "0c060478-6a98-426a-aea5-83fe034467da",
+      "coins": 0,
+      "entrance": [
+        90,
+        536
+      ],
+      "landing": [
+        99,
+        533
+      ],
+      "radial_gain": 9.47,
+      "known_walk": null,
+      "landing_seen": true
+    },
+    {
+      "round": 53,
+      "turn": 583,
+      "mouse": "54e6e167-6bfc-4473-afef-e7118dcfb204",
+      "coins": 0,
+      "entrance": [
+        80,
+        545
+      ],
+      "landing": [
+        85,
+        539
+      ],
+      "radial_gain": 6.87,
+      "known_walk": 11,
+      "landing_seen": true
+    },
+    {
+      "round": 53,
+      "turn": 634,
+      "mouse": "de594177-68a6-4e5b-a453-7cea17426436",
+      "coins": 0,
+      "entrance": [
+        192,
+        711
+      ],
+      "landing": [
+        188,
+        705
+      ],
+      "radial_gain": 2.43,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 53,
+      "turn": 673,
+      "mouse": "54e6e167-6bfc-4473-afef-e7118dcfb204",
+      "coins": 0,
+      "entrance": [
+        264,
+        690
+      ],
+      "landing": [
+        271,
+        697
+      ],
+      "radial_gain": -3.07,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 53,
+      "turn": 679,
+      "mouse": "a70f7291-47a9-46eb-8c41-a81ed2e55b3c",
+      "coins": 0,
+      "entrance": [
+        264,
+        690
+      ],
+      "landing": [
+        266,
+        683
+      ],
+      "radial_gain": 7.12,
+      "known_walk": null,
+      "landing_seen": true
+    },
+    {
+      "round": 53,
+      "turn": 685,
+      "mouse": "f0322164-a76c-481c-a3eb-ba5f28bf937a",
+      "coins": 0,
+      "entrance": [
+        264,
+        690
+      ],
+      "landing": [
+        264,
+        699
+      ],
+      "radial_gain": -7.99,
+      "known_walk": 9,
+      "landing_seen": true
+    },
+    {
+      "round": 53,
+      "turn": 691,
+      "mouse": "0c060478-6a98-426a-aea5-83fe034467da",
+      "coins": 0,
+      "entrance": [
+        264,
+        690
+      ],
+      "landing": [
+        268,
+        683
+      ],
+      "radial_gain": 8.06,
+      "known_walk": null,
+      "landing_seen": true
+    },
+    {
+      "round": 53,
+      "turn": 697,
+      "mouse": "f7f993f6-2f4d-4433-b758-a836fd7b57ea",
+      "coins": 0,
+      "entrance": [
+        264,
+        690
+      ],
+      "landing": [
+        260,
+        699
+      ],
+      "radial_gain": -9.83,
+      "known_walk": 13,
+      "landing_seen": true
+    },
+    {
+      "round": 53,
+      "turn": 705,
+      "mouse": "f0322164-a76c-481c-a3eb-ba5f28bf937a",
+      "coins": 0,
+      "entrance": [
+        264,
+        690
+      ],
+      "landing": [
+        264,
+        681
+      ],
+      "radial_gain": 7.93,
+      "known_walk": null,
+      "landing_seen": true
+    },
+    {
+      "round": 53,
+      "turn": 727,
+      "mouse": "0c060478-6a98-426a-aea5-83fe034467da",
+      "coins": 2,
+      "entrance": [
+        295,
+        592
+      ],
+      "landing": [
+        288,
+        588
+      ],
+      "radial_gain": -0.56,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 53,
+      "turn": 761,
+      "mouse": "f7f993f6-2f4d-4433-b758-a836fd7b57ea",
+      "coins": 0,
+      "entrance": [
+        264,
+        690
+      ],
+      "landing": [
+        268,
+        684
+      ],
+      "radial_gain": 7.17,
+      "known_walk": null,
+      "landing_seen": true
+    },
+    {
+      "round": 53,
+      "turn": 773,
+      "mouse": "f0322164-a76c-481c-a3eb-ba5f28bf937a",
+      "coins": 0,
+      "entrance": [
+        45,
+        323
+      ],
+      "landing": [
+        45,
+        320
+      ],
+      "radial_gain": -0.71,
+      "known_walk": 3,
+      "landing_seen": true
+    },
+    {
+      "round": 53,
+      "turn": 789,
+      "mouse": "f0322164-a76c-481c-a3eb-ba5f28bf937a",
+      "coins": 0,
+      "entrance": [
+        53,
+        324
+      ],
+      "landing": [
+        57,
+        316
+      ],
+      "radial_gain": 1.89,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 53,
+      "turn": 821,
+      "mouse": "54e6e167-6bfc-4473-afef-e7118dcfb204",
+      "coins": 0,
+      "entrance": [
+        103,
+        320
+      ],
+      "landing": [
+        99,
+        326
+      ],
+      "radial_gain": -2.21,
+      "known_walk": 10,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 33,
+      "mouse": "e3d00392-20d3-4ef1-b22b-5d7bcc90b8e7",
+      "coins": 1,
+      "entrance": [
+        129,
+        200
+      ],
+      "landing": [
+        124,
+        196
+      ],
+      "radial_gain": -6.4,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 54,
+      "turn": 81,
+      "mouse": "b292e9a2-89d2-4950-8c30-19466a1fb33a",
+      "coins": 2,
+      "entrance": [
+        116,
+        218
+      ],
+      "landing": [
+        109,
+        215
+      ],
+      "radial_gain": -7.5,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 54,
+      "turn": 86,
+      "mouse": "d2fc1b67-9f3a-4247-9907-1c9e51d73619",
+      "coins": 0,
+      "entrance": [
+        139,
+        171
+      ],
+      "landing": [
+        145,
+        168
+      ],
+      "radial_gain": 2.46,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 54,
+      "turn": 97,
+      "mouse": "b292e9a2-89d2-4950-8c30-19466a1fb33a",
+      "coins": 2,
+      "entrance": [
+        99,
+        204
+      ],
+      "landing": [
+        96,
+        201
+      ],
+      "radial_gain": -4.16,
+      "known_walk": 10,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 166,
+      "mouse": "a2ee1b4a-a5f6-4d91-878a-416b43a8dcf7",
+      "coins": 0,
+      "entrance": [
+        64,
+        306
+      ],
+      "landing": [
+        69,
+        303
+      ],
+      "radial_gain": 3.89,
+      "known_walk": 8,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 178,
+      "mouse": "d036d0ec-4435-400e-9ee0-601bfa99e3e4",
+      "coins": 0,
+      "entrance": [
+        99,
+        348
+      ],
+      "landing": [
+        103,
+        344
+      ],
+      "radial_gain": 3.09,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 54,
+      "turn": 181,
+      "mouse": "b292e9a2-89d2-4950-8c30-19466a1fb33a",
+      "coins": 0,
+      "entrance": [
+        90,
+        328
+      ],
+      "landing": [
+        84,
+        327
+      ],
+      "radial_gain": -6.06,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 54,
+      "turn": 189,
+      "mouse": "d036d0ec-4435-400e-9ee0-601bfa99e3e4",
+      "coins": 1,
+      "entrance": [
+        116,
+        338
+      ],
+      "landing": [
+        112,
+        341
+      ],
+      "radial_gain": -3.19,
+      "known_walk": 7,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 190,
+      "mouse": "b292e9a2-89d2-4950-8c30-19466a1fb33a",
+      "coins": 0,
+      "entrance": [
+        79,
+        327
+      ],
+      "landing": [
+        84,
+        326
+      ],
+      "radial_gain": 4.59,
+      "known_walk": 6,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 209,
+      "mouse": "d036d0ec-4435-400e-9ee0-601bfa99e3e4",
+      "coins": 1,
+      "entrance": [
+        122,
+        335
+      ],
+      "landing": [
+        119,
+        333
+      ],
+      "radial_gain": -3.41,
+      "known_walk": 5,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 210,
+      "mouse": "d2fc1b67-9f3a-4247-9907-1c9e51d73619",
+      "coins": 0,
+      "entrance": [
+        104,
+        314
+      ],
+      "landing": [
+        112,
+        318
+      ],
+      "radial_gain": 8.83,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 54,
+      "turn": 220,
+      "mouse": "d2fc1b67-9f3a-4247-9907-1c9e51d73619",
+      "coins": 0,
+      "entrance": [
+        109,
+        320
+      ],
+      "landing": [
+        109,
+        319
+      ],
+      "radial_gain": -0.29,
+      "known_walk": 1,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 296,
+      "mouse": "e3d00392-20d3-4ef1-b22b-5d7bcc90b8e7",
+      "coins": 0,
+      "entrance": [
+        313,
+        63
+      ],
+      "landing": [
+        316,
+        56
+      ],
+      "radial_gain": -5.96,
+      "known_walk": 102,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 342,
+      "mouse": "056501b9-1482-4b11-adbd-8f0b0e6dbce8",
+      "coins": 0,
+      "entrance": [
+        129,
+        200
+      ],
+      "landing": [
+        121,
+        205
+      ],
+      "radial_gain": -3.52,
+      "known_walk": 13,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 343,
+      "mouse": "f08137c5-f79e-4ea2-8a86-68f28804b3df",
+      "coins": 0,
+      "entrance": [
+        116,
+        218
+      ],
+      "landing": [
+        110,
+        216
+      ],
+      "radial_gain": -6.12,
+      "known_walk": 10,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 347,
+      "mouse": "f08137c5-f79e-4ea2-8a86-68f28804b3df",
+      "coins": 0,
+      "entrance": [
+        117,
+        235
+      ],
+      "landing": [
+        112,
+        233
+      ],
+      "radial_gain": -5.32,
+      "known_walk": 7,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 374,
+      "mouse": "056501b9-1482-4b11-adbd-8f0b0e6dbce8",
+      "coins": 0,
+      "entrance": [
+        132,
+        214
+      ],
+      "landing": [
+        128,
+        207
+      ],
+      "radial_gain": -7.32,
+      "known_walk": 13,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 391,
+      "mouse": "d036d0ec-4435-400e-9ee0-601bfa99e3e4",
+      "coins": 0,
+      "entrance": [
+        117,
+        235
+      ],
+      "landing": [
+        116,
+        244
+      ],
+      "radial_gain": 3.66,
+      "known_walk": 18,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 396,
+      "mouse": "f9e00f07-a30f-4311-aa4d-afa9b1f62dfd",
+      "coins": 0,
+      "entrance": [
+        117,
+        235
+      ],
+      "landing": [
+        123,
+        236
+      ],
+      "radial_gain": 5.65,
+      "known_walk": 23,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 414,
+      "mouse": "f9e00f07-a30f-4311-aa4d-afa9b1f62dfd",
+      "coins": 0,
+      "entrance": [
+        112,
+        195
+      ],
+      "landing": [
+        109,
+        200
+      ],
+      "radial_gain": 0.45,
+      "known_walk": 8,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 460,
+      "mouse": "321e2320-fb6e-4594-a0e0-2a5df15651f0",
+      "coins": 0,
+      "entrance": [
+        600,
+        735
+      ],
+      "landing": [
+        591,
+        732
+      ],
+      "radial_gain": 7.07,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 54,
+      "turn": 465,
+      "mouse": "164894e5-17bb-489c-87a8-c463d157e7dd",
+      "coins": 0,
+      "entrance": [
+        600,
+        735
+      ],
+      "landing": [
+        601,
+        736
+      ],
+      "radial_gain": -1.37,
+      "known_walk": 2,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 466,
+      "mouse": "321e2320-fb6e-4594-a0e0-2a5df15651f0",
+      "coins": 0,
+      "entrance": [
+        603,
+        732
+      ],
+      "landing": [
+        604,
+        727
+      ],
+      "radial_gain": 3.76,
+      "known_walk": 6,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 501,
+      "mouse": "5bca8377-d775-401a-978c-8bf59b07c169",
+      "coins": 0,
+      "entrance": [
+        569,
+        683
+      ],
+      "landing": [
+        574,
+        688
+      ],
+      "radial_gain": -6.84,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 54,
+      "turn": 573,
+      "mouse": "d521fde1-2c2b-49f6-ac43-662e64f0df1a",
+      "coins": 0,
+      "entrance": [
+        147,
+        143
+      ],
+      "landing": [
+        148,
+        135
+      ],
+      "radial_gain": -5.05,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 54,
+      "turn": 606,
+      "mouse": "f08137c5-f79e-4ea2-8a86-68f28804b3df",
+      "coins": 0,
+      "entrance": [
+        184,
+        187
+      ],
+      "landing": [
+        188,
+        194
+      ],
+      "radial_gain": 7.76,
+      "known_walk": 11,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 641,
+      "mouse": "f08137c5-f79e-4ea2-8a86-68f28804b3df",
+      "coins": 1,
+      "entrance": [
+        220,
+        235
+      ],
+      "landing": [
+        220,
+        245
+      ],
+      "radial_gain": 6.67,
+      "known_walk": 10,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 678,
+      "mouse": "f08137c5-f79e-4ea2-8a86-68f28804b3df",
+      "coins": 0,
+      "entrance": [
+        356,
+        119
+      ],
+      "landing": [
+        358,
+        126
+      ],
+      "radial_gain": 7.25,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 54,
+      "turn": 680,
+      "mouse": "9b08d740-c4ff-41bd-b23a-fb634efd7434",
+      "coins": 0,
+      "entrance": [
+        363,
+        124
+      ],
+      "landing": [
+        357,
+        132
+      ],
+      "radial_gain": 6.81,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 54,
+      "turn": 682,
+      "mouse": "9b08d740-c4ff-41bd-b23a-fb634efd7434",
+      "coins": 0,
+      "entrance": [
+        354,
+        139
+      ],
+      "landing": [
+        356,
+        141
+      ],
+      "radial_gain": 2.36,
+      "known_walk": 4,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 687,
+      "mouse": "9b08d740-c4ff-41bd-b23a-fb634efd7434",
+      "coins": 0,
+      "entrance": [
+        348,
+        147
+      ],
+      "landing": [
+        351,
+        155
+      ],
+      "radial_gain": 8.48,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 54,
+      "turn": 690,
+      "mouse": "f08137c5-f79e-4ea2-8a86-68f28804b3df",
+      "coins": 0,
+      "entrance": [
+        360,
+        139
+      ],
+      "landing": [
+        363,
+        134
+      ],
+      "radial_gain": -4.39,
+      "known_walk": 8,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 694,
+      "mouse": "d521fde1-2c2b-49f6-ac43-662e64f0df1a",
+      "coins": 0,
+      "entrance": [
+        363,
+        124
+      ],
+      "landing": [
+        357,
+        126
+      ],
+      "radial_gain": 0.92,
+      "known_walk": null,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 706,
+      "mouse": "321e2320-fb6e-4594-a0e0-2a5df15651f0",
+      "coins": 0,
+      "entrance": [
+        360,
+        139
+      ],
+      "landing": [
+        360,
+        138
+      ],
+      "radial_gain": -0.98,
+      "known_walk": 1,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 711,
+      "mouse": "f08137c5-f79e-4ea2-8a86-68f28804b3df",
+      "coins": 0,
+      "entrance": [
+        351,
+        151
+      ],
+      "landing": [
+        352,
+        148
+      ],
+      "radial_gain": -2.7,
+      "known_walk": 4,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 717,
+      "mouse": "5bca8377-d775-401a-978c-8bf59b07c169",
+      "coins": 0,
+      "entrance": [
+        351,
+        151
+      ],
+      "landing": [
+        348,
+        151
+      ],
+      "radial_gain": -0.69,
+      "known_walk": 3,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 717,
+      "mouse": "d521fde1-2c2b-49f6-ac43-662e64f0df1a",
+      "coins": 0,
+      "entrance": [
+        348,
+        147
+      ],
+      "landing": [
+        351,
+        145
+      ],
+      "radial_gain": -1.27,
+      "known_walk": 7,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 733,
+      "mouse": "d036d0ec-4435-400e-9ee0-601bfa99e3e4",
+      "coins": 0,
+      "entrance": [
+        336,
+        179
+      ],
+      "landing": [
+        343,
+        176
+      ],
+      "radial_gain": -0.82,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 54,
+      "turn": 734,
+      "mouse": "d036d0ec-4435-400e-9ee0-601bfa99e3e4",
+      "coins": 0,
+      "entrance": [
+        345,
+        176
+      ],
+      "landing": [
+        336,
+        177
+      ],
+      "radial_gain": -1.63,
+      "known_walk": null,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 736,
+      "mouse": "d521fde1-2c2b-49f6-ac43-662e64f0df1a",
+      "coins": 0,
+      "entrance": [
+        348,
+        185
+      ],
+      "landing": [
+        355,
+        178
+      ],
+      "radial_gain": -5.02,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 54,
+      "turn": 747,
+      "mouse": "f08137c5-f79e-4ea2-8a86-68f28804b3df",
+      "coins": 0,
+      "entrance": [
+        348,
+        185
+      ],
+      "landing": [
+        341,
+        180
+      ],
+      "radial_gain": -6.76,
+      "known_walk": 12,
+      "landing_seen": true
+    },
+    {
+      "round": 54,
+      "turn": 767,
+      "mouse": "5bca8377-d775-401a-978c-8bf59b07c169",
+      "coins": 0,
+      "entrance": [
+        363,
+        228
+      ],
+      "landing": [
+        367,
+        227
+      ],
+      "radial_gain": 0.0,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 54,
+      "turn": 776,
+      "mouse": "b292e9a2-89d2-4950-8c30-19466a1fb33a",
+      "coins": 0,
+      "entrance": [
+        328,
+        247
+      ],
+      "landing": [
+        319,
+        247
+      ],
+      "radial_gain": -4.24,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 54,
+      "turn": 783,
+      "mouse": "5bca8377-d775-401a-978c-8bf59b07c169",
+      "coins": 0,
+      "entrance": [
+        370,
+        239
+      ],
+      "landing": [
+        364,
+        244
+      ],
+      "radial_gain": 3.33,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 54,
+      "turn": 807,
+      "mouse": "5bca8377-d775-401a-978c-8bf59b07c169",
+      "coins": 0,
+      "entrance": [
+        371,
+        261
+      ],
+      "landing": [
+        365,
+        255
+      ],
+      "radial_gain": -7.4,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 54,
+      "turn": 846,
+      "mouse": "5bca8377-d775-401a-978c-8bf59b07c169",
+      "coins": 1,
+      "entrance": [
+        380,
+        304
+      ],
+      "landing": [
+        379,
+        301
+      ],
+      "radial_gain": -3.16,
+      "known_walk": 4,
+      "landing_seen": true
+    },
+    {
+      "round": 55,
+      "turn": 15,
+      "mouse": "56b4f58b-3996-48aa-9363-247d7be9316b",
+      "coins": 1,
+      "entrance": [
+        443,
+        40
+      ],
+      "landing": [
+        442,
+        44
+      ],
+      "radial_gain": 4.07,
+      "known_walk": null,
+      "landing_seen": true
+    },
+    {
+      "round": 55,
+      "turn": 31,
+      "mouse": "56b4f58b-3996-48aa-9363-247d7be9316b",
+      "coins": 1,
+      "entrance": [
+        431,
+        56
+      ],
+      "landing": [
+        429,
+        48
+      ],
+      "radial_gain": -7.88,
+      "known_walk": 10,
+      "landing_seen": true
+    },
+    {
+      "round": 55,
+      "turn": 41,
+      "mouse": "56b4f58b-3996-48aa-9363-247d7be9316b",
+      "coins": 1,
+      "entrance": [
+        428,
+        48
+      ],
+      "landing": [
+        424,
+        48
+      ],
+      "radial_gain": 0.17,
+      "known_walk": 4,
+      "landing_seen": true
+    },
+    {
+      "round": 55,
+      "turn": 115,
+      "mouse": "5681aadc-ebb1-481d-9406-6b47d082f6f7",
+      "coins": 0,
+      "entrance": [
+        591,
+        748
+      ],
+      "landing": [
+        594,
+        747
+      ],
+      "radial_gain": -0.54,
+      "known_walk": 4,
+      "landing_seen": true
+    },
+    {
+      "round": 55,
+      "turn": 229,
+      "mouse": "48a90556-02f8-4c46-83d4-5b4ea671b293",
+      "coins": 0,
+      "entrance": [
+        475,
+        52
+      ],
+      "landing": [
+        466,
+        49
+      ],
+      "radial_gain": -1.49,
+      "known_walk": 14,
+      "landing_seen": true
+    },
+    {
+      "round": 55,
+      "turn": 233,
+      "mouse": "48a90556-02f8-4c46-83d4-5b4ea671b293",
+      "coins": 0,
+      "entrance": [
+        480,
+        63
+      ],
+      "landing": [
+        479,
+        68
+      ],
+      "radial_gain": 5.1,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 55,
+      "turn": 300,
+      "mouse": "5681aadc-ebb1-481d-9406-6b47d082f6f7",
+      "coins": 0,
+      "entrance": [
+        59,
+        320
+      ],
+      "landing": [
+        58,
+        327
+      ],
+      "radial_gain": 0.72,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 55,
+      "turn": 306,
+      "mouse": "90795030-5028-4199-b9b8-8c1501b1f1b6",
+      "coins": 0,
+      "entrance": [
+        59,
+        320
+      ],
+      "landing": [
+        60,
+        320
+      ],
+      "radial_gain": 0.97,
+      "known_walk": 1,
+      "landing_seen": true
+    },
+    {
+      "round": 55,
+      "turn": 313,
+      "mouse": "73d67bd5-b98c-4eb6-9f9e-d34565d6e9bc",
+      "coins": 0,
+      "entrance": [
+        59,
+        320
+      ],
+      "landing": [
+        50,
+        320
+      ],
+      "radial_gain": -8.72,
+      "known_walk": 15,
+      "landing_seen": true
+    },
+    {
+      "round": 55,
+      "turn": 323,
+      "mouse": "73d67bd5-b98c-4eb6-9f9e-d34565d6e9bc",
+      "coins": 0,
+      "entrance": [
+        59,
+        320
+      ],
+      "landing": [
+        49,
+        320
+      ],
+      "radial_gain": -9.69,
+      "known_walk": 16,
+      "landing_seen": true
+    },
+    {
+      "round": 55,
+      "turn": 374,
+      "mouse": "5681aadc-ebb1-481d-9406-6b47d082f6f7",
+      "coins": 0,
+      "entrance": [
+        134,
+        611
+      ],
+      "landing": [
+        143,
+        611
+      ],
+      "radial_gain": 7.26,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 55,
+      "turn": 378,
+      "mouse": "0b02bb74-358d-47f1-bd20-59391209d041",
+      "coins": 0,
+      "entrance": [
+        141,
+        607
+      ],
+      "landing": [
+        147,
+        603
+      ],
+      "radial_gain": 7.21,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 55,
+      "turn": 392,
+      "mouse": "0b02bb74-358d-47f1-bd20-59391209d041",
+      "coins": 0,
+      "entrance": [
+        154,
+        571
+      ],
+      "landing": [
+        154,
+        564
+      ],
+      "radial_gain": 3.64,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 55,
+      "turn": 424,
+      "mouse": "0a4983ac-6d17-43e0-a674-f469e25450d6",
+      "coins": 1,
+      "entrance": [
+        190,
+        544
+      ],
+      "landing": [
+        196,
+        550
+      ],
+      "radial_gain": 1.91,
+      "known_walk": 22,
+      "landing_seen": true
+    },
+    {
+      "round": 55,
+      "turn": 441,
+      "mouse": "48a90556-02f8-4c46-83d4-5b4ea671b293",
+      "coins": 0,
+      "entrance": [
+        227,
+        531
+      ],
+      "landing": [
+        226,
+        539
+      ],
+      "radial_gain": -5.29,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 55,
+      "turn": 452,
+      "mouse": "48a90556-02f8-4c46-83d4-5b4ea671b293",
+      "coins": 0,
+      "entrance": [
+        230,
+        548
+      ],
+      "landing": [
+        235,
+        550
+      ],
+      "radial_gain": 2.73,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 55,
+      "turn": 453,
+      "mouse": "0a4983ac-6d17-43e0-a674-f469e25450d6",
+      "coins": 1,
+      "entrance": [
+        224,
+        517
+      ],
+      "landing": [
+        215,
+        516
+      ],
+      "radial_gain": -7.4,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 55,
+      "turn": 515,
+      "mouse": "0a4983ac-6d17-43e0-a674-f469e25450d6",
+      "coins": 1,
+      "entrance": [
+        190,
+        544
+      ],
+      "landing": [
+        197,
+        550
+      ],
+      "radial_gain": 2.75,
+      "known_walk": 15,
+      "landing_seen": true
+    },
+    {
+      "round": 55,
+      "turn": 622,
+      "mouse": "0b02bb74-358d-47f1-bd20-59391209d041",
+      "coins": 0,
+      "entrance": [
+        767,
+        286
+      ],
+      "landing": [
+        760,
+        292
+      ],
+      "radial_gain": 8.58,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 55,
+      "turn": 678,
+      "mouse": "48a90556-02f8-4c46-83d4-5b4ea671b293",
+      "coins": 0,
+      "entrance": [
+        34,
+        399
+      ],
+      "landing": [
+        36,
+        391
+      ],
+      "radial_gain": 1.66,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 55,
+      "turn": 714,
+      "mouse": "48a90556-02f8-4c46-83d4-5b4ea671b293",
+      "coins": 0,
+      "entrance": [
+        78,
+        420
+      ],
+      "landing": [
+        72,
+        428
+      ],
+      "radial_gain": -6.3,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 55,
+      "turn": 757,
+      "mouse": "0b02bb74-358d-47f1-bd20-59391209d041",
+      "coins": 0,
+      "entrance": [
+        128,
+        224
+      ],
+      "landing": [
+        127,
+        220
+      ],
+      "radial_gain": -3.05,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 55,
+      "turn": 816,
+      "mouse": "48a90556-02f8-4c46-83d4-5b4ea671b293",
+      "coins": 0,
+      "entrance": [
+        254,
+        263
+      ],
+      "landing": [
+        250,
+        259
+      ],
+      "radial_gain": -5.65,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 55,
+      "turn": 822,
+      "mouse": "48a90556-02f8-4c46-83d4-5b4ea671b293",
+      "coins": 0,
+      "entrance": [
+        264,
+        259
+      ],
+      "landing": [
+        268,
+        264
+      ],
+      "radial_gain": 6.37,
+      "known_walk": null,
+      "landing_seen": true
+    },
+    {
+      "round": 55,
+      "turn": 842,
+      "mouse": "48a90556-02f8-4c46-83d4-5b4ea671b293",
+      "coins": 0,
+      "entrance": [
+        266,
+        278
+      ],
+      "landing": [
+        268,
+        271
+      ],
+      "radial_gain": -3.36,
+      "known_walk": 9,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 39,
+      "mouse": "824c42ff-a79d-404d-8281-fdb91ac66275",
+      "coins": 0,
+      "entrance": [
+        688,
+        175
+      ],
+      "landing": [
+        683,
+        174
+      ],
+      "radial_gain": 3.14,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 41,
+      "mouse": "fcfe9d13-5b80-489d-8e02-451e8f0a77f3",
+      "coins": 0,
+      "entrance": [
+        678,
+        200
+      ],
+      "landing": [
+        677,
+        204
+      ],
+      "radial_gain": 3.26,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 42,
+      "mouse": "fcfe9d13-5b80-489d-8e02-451e8f0a77f3",
+      "coins": 0,
+      "entrance": [
+        675,
+        204
+      ],
+      "landing": [
+        679,
+        212
+      ],
+      "radial_gain": 1.67,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 44,
+      "mouse": "fcfe9d13-5b80-489d-8e02-451e8f0a77f3",
+      "coins": 0,
+      "entrance": [
+        672,
+        217
+      ],
+      "landing": [
+        672,
+        207
+      ],
+      "radial_gain": -6.06,
+      "known_walk": 10,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 59,
+      "mouse": "824c42ff-a79d-404d-8281-fdb91ac66275",
+      "coins": 0,
+      "entrance": [
+        647,
+        152
+      ],
+      "landing": [
+        656,
+        152
+      ],
+      "radial_gain": -6.12,
+      "known_walk": 9,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 88,
+      "mouse": "e6cec431-66ed-4180-a114-366a92a09df4",
+      "coins": 0,
+      "entrance": [
+        363,
+        46
+      ],
+      "landing": [
+        365,
+        43
+      ],
+      "radial_gain": -2.72,
+      "known_walk": 5,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 131,
+      "mouse": "651ee5f2-2020-4f6c-a405-6fef903fef77",
+      "coins": 1,
+      "entrance": [
+        377,
+        75
+      ],
+      "landing": [
+        376,
+        75
+      ],
+      "radial_gain": -0.1,
+      "known_walk": 1,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 171,
+      "mouse": "651ee5f2-2020-4f6c-a405-6fef903fef77",
+      "coins": 2,
+      "entrance": [
+        385,
+        187
+      ],
+      "landing": [
+        381,
+        187
+      ],
+      "radial_gain": -0.5,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 211,
+      "mouse": "651ee5f2-2020-4f6c-a405-6fef903fef77",
+      "coins": 2,
+      "entrance": [
+        412,
+        203
+      ],
+      "landing": [
+        407,
+        195
+      ],
+      "radial_gain": -8.03,
+      "known_walk": 13,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 252,
+      "mouse": "2267a1cb-0ca0-471f-928b-c78494f48cfb",
+      "coins": 0,
+      "entrance": [
+        684,
+        226
+      ],
+      "landing": [
+        683,
+        231
+      ],
+      "radial_gain": 3.61,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 255,
+      "mouse": "e6cec431-66ed-4180-a114-366a92a09df4",
+      "coins": 0,
+      "entrance": [
+        675,
+        229
+      ],
+      "landing": [
+        677,
+        224
+      ],
+      "radial_gain": -4.5,
+      "known_walk": 7,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 257,
+      "mouse": "e6cec431-66ed-4180-a114-366a92a09df4",
+      "coins": 0,
+      "entrance": [
+        674,
+        236
+      ],
+      "landing": [
+        669,
+        240
+      ],
+      "radial_gain": 6.38,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 263,
+      "mouse": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+      "coins": 0,
+      "entrance": [
+        675,
+        239
+      ],
+      "landing": [
+        669,
+        244
+      ],
+      "radial_gain": 7.76,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 264,
+      "mouse": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+      "coins": 0,
+      "entrance": [
+        662,
+        244
+      ],
+      "landing": [
+        660,
+        235
+      ],
+      "radial_gain": -3.44,
+      "known_walk": null,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 276,
+      "mouse": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+      "coins": 0,
+      "entrance": [
+        625,
+        236
+      ],
+      "landing": [
+        623,
+        227
+      ],
+      "radial_gain": -4.27,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 281,
+      "mouse": "3b8ef240-929d-4a63-8660-b027070090a2",
+      "coins": 0,
+      "entrance": [
+        610,
+        240
+      ],
+      "landing": [
+        615,
+        232
+      ],
+      "radial_gain": -9.02,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 289,
+      "mouse": "e69ccf86-1fa3-4c2e-9e04-599783dc6b2e",
+      "coins": 0,
+      "entrance": [
+        612,
+        235
+      ],
+      "landing": [
+        619,
+        235
+      ],
+      "radial_gain": -5.31,
+      "known_walk": 15,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 306,
+      "mouse": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+      "coins": 1,
+      "entrance": [
+        611,
+        211
+      ],
+      "landing": [
+        619,
+        213
+      ],
+      "radial_gain": -4.33,
+      "known_walk": 42,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 346,
+      "mouse": "f4ac5698-5581-4a45-bfe5-48693d94164c",
+      "coins": 0,
+      "entrance": [
+        203,
+        691
+      ],
+      "landing": [
+        201,
+        690
+      ],
+      "radial_gain": -0.4,
+      "known_walk": 3,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 364,
+      "mouse": "2267a1cb-0ca0-471f-928b-c78494f48cfb",
+      "coins": 0,
+      "entrance": [
+        224,
+        663
+      ],
+      "landing": [
+        223,
+        655
+      ],
+      "radial_gain": 5.78,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 364,
+      "mouse": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+      "coins": 0,
+      "entrance": [
+        222,
+        687
+      ],
+      "landing": [
+        231,
+        690
+      ],
+      "radial_gain": 2.48,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 394,
+      "mouse": "e6cec431-66ed-4180-a114-366a92a09df4",
+      "coins": 0,
+      "entrance": [
+        203,
+        691
+      ],
+      "landing": [
+        211,
+        686
+      ],
+      "radial_gain": 8.77,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 397,
+      "mouse": "fcfe9d13-5b80-489d-8e02-451e8f0a77f3",
+      "coins": 0,
+      "entrance": [
+        222,
+        687
+      ],
+      "landing": [
+        219,
+        691
+      ],
+      "radial_gain": -5.0,
+      "known_walk": 9,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 400,
+      "mouse": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+      "coins": 0,
+      "entrance": [
+        236,
+        668
+      ],
+      "landing": [
+        228,
+        666
+      ],
+      "radial_gain": -2.94,
+      "known_walk": null,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 435,
+      "mouse": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+      "coins": 7,
+      "entrance": [
+        212,
+        668
+      ],
+      "landing": [
+        206,
+        668
+      ],
+      "radial_gain": -3.71,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 481,
+      "mouse": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+      "coins": 7,
+      "entrance": [
+        236,
+        587
+      ],
+      "landing": [
+        231,
+        581
+      ],
+      "radial_gain": 0.61,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 504,
+      "mouse": "2267a1cb-0ca0-471f-928b-c78494f48cfb",
+      "coins": 0,
+      "entrance": [
+        607,
+        728
+      ],
+      "landing": [
+        603,
+        734
+      ],
+      "radial_gain": -3.06,
+      "known_walk": 12,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 505,
+      "mouse": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+      "coins": 0,
+      "entrance": [
+        607,
+        721
+      ],
+      "landing": [
+        611,
+        720
+      ],
+      "radial_gain": -1.31,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 510,
+      "mouse": "2267a1cb-0ca0-471f-928b-c78494f48cfb",
+      "coins": 0,
+      "entrance": [
+        607,
+        728
+      ],
+      "landing": [
+        602,
+        731
+      ],
+      "radial_gain": 0.03,
+      "known_walk": 16,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 513,
+      "mouse": "2267a1cb-0ca0-471f-928b-c78494f48cfb",
+      "coins": 0,
+      "entrance": [
+        607,
+        721
+      ],
+      "landing": [
+        609,
+        716
+      ],
+      "radial_gain": 3.13,
+      "known_walk": 7,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 517,
+      "mouse": "fcfe9d13-5b80-489d-8e02-451e8f0a77f3",
+      "coins": 0,
+      "entrance": [
+        576,
+        723
+      ],
+      "landing": [
+        573,
+        724
+      ],
+      "radial_gain": 0.5,
+      "known_walk": 4,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 523,
+      "mouse": "fcfe9d13-5b80-489d-8e02-451e8f0a77f3",
+      "coins": 0,
+      "entrance": [
+        555,
+        699
+      ],
+      "landing": [
+        563,
+        703
+      ],
+      "radial_gain": -7.2,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 584,
+      "mouse": "3b8ef240-929d-4a63-8660-b027070090a2",
+      "coins": 0,
+      "entrance": [
+        252,
+        750
+      ],
+      "landing": [
+        252,
+        756
+      ],
+      "radial_gain": -5.44,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 586,
+      "mouse": "2267a1cb-0ca0-471f-928b-c78494f48cfb",
+      "coins": 0,
+      "entrance": [
+        259,
+        748
+      ],
+      "landing": [
+        252,
+        755
+      ],
+      "radial_gain": -9.28,
+      "known_walk": 14,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 588,
+      "mouse": "2267a1cb-0ca0-471f-928b-c78494f48cfb",
+      "coins": 0,
+      "entrance": [
+        255,
+        744
+      ],
+      "landing": [
+        246,
+        740
+      ],
+      "radial_gain": -0.33,
+      "known_walk": 13,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 588,
+      "mouse": "fee53069-dcb7-432f-b7b1-03905660211b",
+      "coins": 0,
+      "entrance": [
+        236,
+        742
+      ],
+      "landing": [
+        235,
+        745
+      ],
+      "radial_gain": -3.12,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 595,
+      "mouse": "fee53069-dcb7-432f-b7b1-03905660211b",
+      "coins": 0,
+      "entrance": [
+        255,
+        744
+      ],
+      "landing": [
+        251,
+        741
+      ],
+      "radial_gain": 0.99,
+      "known_walk": 7,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 599,
+      "mouse": "3b8ef240-929d-4a63-8660-b027070090a2",
+      "coins": 3,
+      "entrance": [
+        273,
+        708
+      ],
+      "landing": [
+        272,
+        711
+      ],
+      "radial_gain": -3.14,
+      "known_walk": 4,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 599,
+      "mouse": "e6cec431-66ed-4180-a114-366a92a09df4",
+      "coins": 0,
+      "entrance": [
+        269,
+        712
+      ],
+      "landing": [
+        271,
+        703
+      ],
+      "radial_gain": 8.99,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 607,
+      "mouse": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+      "coins": 0,
+      "entrance": [
+        262,
+        758
+      ],
+      "landing": [
+        260,
+        764
+      ],
+      "radial_gain": -6.3,
+      "known_walk": 8,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 645,
+      "mouse": "f4ac5698-5581-4a45-bfe5-48693d94164c",
+      "coins": 0,
+      "entrance": [
+        119,
+        228
+      ],
+      "landing": [
+        123,
+        229
+      ],
+      "radial_gain": 3.92,
+      "known_walk": 5,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 646,
+      "mouse": "f4ac5698-5581-4a45-bfe5-48693d94164c",
+      "coins": 0,
+      "entrance": [
+        123,
+        234
+      ],
+      "landing": [
+        128,
+        240
+      ],
+      "radial_gain": 7.39,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 650,
+      "mouse": "f4ac5698-5581-4a45-bfe5-48693d94164c",
+      "coins": 0,
+      "entrance": [
+        140,
+        248
+      ],
+      "landing": [
+        134,
+        250
+      ],
+      "radial_gain": -4.15,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 658,
+      "mouse": "e6cec431-66ed-4180-a114-366a92a09df4",
+      "coins": 3,
+      "entrance": [
+        168,
+        232
+      ],
+      "landing": [
+        161,
+        239
+      ],
+      "radial_gain": -1.64,
+      "known_walk": 14,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 663,
+      "mouse": "3b8ef240-929d-4a63-8660-b027070090a2",
+      "coins": 0,
+      "entrance": [
+        151,
+        248
+      ],
+      "landing": [
+        155,
+        244
+      ],
+      "radial_gain": 1.21,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 703,
+      "mouse": "fee53069-dcb7-432f-b7b1-03905660211b",
+      "coins": 0,
+      "entrance": [
+        507,
+        756
+      ],
+      "landing": [
+        513,
+        748
+      ],
+      "radial_gain": 6.01,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 707,
+      "mouse": "fee53069-dcb7-432f-b7b1-03905660211b",
+      "coins": 0,
+      "entrance": [
+        511,
+        749
+      ],
+      "landing": [
+        512,
+        754
+      ],
+      "radial_gain": -5.08,
+      "known_walk": 6,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 711,
+      "mouse": "fee53069-dcb7-432f-b7b1-03905660211b",
+      "coins": 0,
+      "entrance": [
+        515,
+        752
+      ],
+      "landing": [
+        513,
+        747
+      ],
+      "radial_gain": 5.37,
+      "known_walk": 9,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 736,
+      "mouse": "fcfe9d13-5b80-489d-8e02-451e8f0a77f3",
+      "coins": 0,
+      "entrance": [
+        527,
+        778
+      ],
+      "landing": [
+        529,
+        775
+      ],
+      "radial_gain": 2.25,
+      "known_walk": 5,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 738,
+      "mouse": "fcfe9d13-5b80-489d-8e02-451e8f0a77f3",
+      "coins": 0,
+      "entrance": [
+        530,
+        775
+      ],
+      "landing": [
+        529,
+        780
+      ],
+      "radial_gain": -4.45,
+      "known_walk": 8,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 769,
+      "mouse": "e6cec431-66ed-4180-a114-366a92a09df4",
+      "coins": 0,
+      "entrance": [
+        40,
+        463
+      ],
+      "landing": [
+        32,
+        469
+      ],
+      "radial_gain": -8.79,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 774,
+      "mouse": "2267a1cb-0ca0-471f-928b-c78494f48cfb",
+      "coins": 0,
+      "entrance": [
+        53,
+        451
+      ],
+      "landing": [
+        56,
+        442
+      ],
+      "radial_gain": 3.88,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 779,
+      "mouse": "3b8ef240-929d-4a63-8660-b027070090a2",
+      "coins": 0,
+      "entrance": [
+        60,
+        454
+      ],
+      "landing": [
+        68,
+        451
+      ],
+      "radial_gain": 8.3,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 56,
+      "turn": 806,
+      "mouse": "fee53069-dcb7-432f-b7b1-03905660211b",
+      "coins": 0,
+      "entrance": [
+        96,
+        463
+      ],
+      "landing": [
+        93,
+        455
+      ],
+      "radial_gain": -1.77,
+      "known_walk": 25,
+      "landing_seen": true
+    },
+    {
+      "round": 56,
+      "turn": 812,
+      "mouse": "92b1b6dd-7a51-44f7-90a5-176657484e17",
+      "coins": 0,
+      "entrance": [
+        45,
+        408
+      ],
+      "landing": [
+        40,
+        406
+      ],
+      "radial_gain": -5.02,
+      "known_walk": 11,
+      "landing_seen": true
+    },
+    {
+      "round": 57,
+      "turn": 18,
+      "mouse": "762b509d-9f8e-4ba9-b8f8-21d3d26ac052",
+      "coins": 0,
+      "entrance": [
+        465,
+        51
+      ],
+      "landing": [
+        470,
+        48
+      ],
+      "radial_gain": -3.74,
+      "known_walk": 8,
+      "landing_seen": true
+    },
+    {
+      "round": 57,
+      "turn": 18,
+      "mouse": "929c48ae-938a-440e-95fb-8a3a460a3d4a",
+      "coins": 0,
+      "entrance": [
+        488,
+        64
+      ],
+      "landing": [
+        479,
+        65
+      ],
+      "radial_gain": 2.82,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 20,
+      "mouse": "c931e3ca-8e99-4165-bb07-7b17c82ee61c",
+      "coins": 1,
+      "entrance": [
+        491,
+        64
+      ],
+      "landing": [
+        490,
+        71
+      ],
+      "radial_gain": 7.05,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 30,
+      "mouse": "c931e3ca-8e99-4165-bb07-7b17c82ee61c",
+      "coins": 1,
+      "entrance": [
+        471,
+        96
+      ],
+      "landing": [
+        462,
+        99
+      ],
+      "radial_gain": 4.52,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 52,
+      "mouse": "b7b220f9-dbd3-48d2-937a-2c16375f6ace",
+      "coins": 5,
+      "entrance": [
+        457,
+        123
+      ],
+      "landing": [
+        459,
+        121
+      ],
+      "radial_gain": -2.3,
+      "known_walk": 4,
+      "landing_seen": true
+    },
+    {
+      "round": 57,
+      "turn": 69,
+      "mouse": "b7b220f9-dbd3-48d2-937a-2c16375f6ace",
+      "coins": 5,
+      "entrance": [
+        457,
+        123
+      ],
+      "landing": [
+        454,
+        115
+      ],
+      "radial_gain": -7.46,
+      "known_walk": 11,
+      "landing_seen": true
+    },
+    {
+      "round": 57,
+      "turn": 80,
+      "mouse": "9e53b4ea-51df-4fa8-b322-1d0fdd35d052",
+      "coins": 3,
+      "entrance": [
+        481,
+        128
+      ],
+      "landing": [
+        474,
+        124
+      ],
+      "radial_gain": -2.3,
+      "known_walk": 21,
+      "landing_seen": true
+    },
+    {
+      "round": 57,
+      "turn": 98,
+      "mouse": "9e53b4ea-51df-4fa8-b322-1d0fdd35d052",
+      "coins": 7,
+      "entrance": [
+        489,
+        140
+      ],
+      "landing": [
+        496,
+        134
+      ],
+      "radial_gain": -7.75,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 106,
+      "mouse": "9e53b4ea-51df-4fa8-b322-1d0fdd35d052",
+      "coins": 7,
+      "entrance": [
+        489,
+        140
+      ],
+      "landing": [
+        495,
+        144
+      ],
+      "radial_gain": 2.1,
+      "known_walk": 20,
+      "landing_seen": true
+    },
+    {
+      "round": 57,
+      "turn": 119,
+      "mouse": "9e53b4ea-51df-4fa8-b322-1d0fdd35d052",
+      "coins": 7,
+      "entrance": [
+        481,
+        128
+      ],
+      "landing": [
+        480,
+        136
+      ],
+      "radial_gain": 8.0,
+      "known_walk": 15,
+      "landing_seen": true
+    },
+    {
+      "round": 57,
+      "turn": 157,
+      "mouse": "6a9af7bc-093d-4661-9f7e-644b36c3d183",
+      "coins": 0,
+      "entrance": [
+        760,
+        281
+      ],
+      "landing": [
+        759,
+        275
+      ],
+      "radial_gain": -1.21,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 161,
+      "mouse": "762b509d-9f8e-4ba9-b8f8-21d3d26ac052",
+      "coins": 0,
+      "entrance": [
+        755,
+        312
+      ],
+      "landing": [
+        753,
+        320
+      ],
+      "radial_gain": 4.06,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 172,
+      "mouse": "9e53b4ea-51df-4fa8-b322-1d0fdd35d052",
+      "coins": 0,
+      "entrance": [
+        762,
+        300
+      ],
+      "landing": [
+        763,
+        304
+      ],
+      "radial_gain": 0.23,
+      "known_walk": 5,
+      "landing_seen": true
+    },
+    {
+      "round": 57,
+      "turn": 184,
+      "mouse": "762b509d-9f8e-4ba9-b8f8-21d3d26ac052",
+      "coins": 0,
+      "entrance": [
+        703,
+        344
+      ],
+      "landing": [
+        706,
+        336
+      ],
+      "radial_gain": -4.8,
+      "known_walk": 11,
+      "landing_seen": true
+    },
+    {
+      "round": 57,
+      "turn": 188,
+      "mouse": "762b509d-9f8e-4ba9-b8f8-21d3d26ac052",
+      "coins": 0,
+      "entrance": [
+        696,
+        348
+      ],
+      "landing": [
+        693,
+        339
+      ],
+      "radial_gain": 0.83,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 189,
+      "mouse": "762b509d-9f8e-4ba9-b8f8-21d3d26ac052",
+      "coins": 0,
+      "entrance": [
+        692,
+        339
+      ],
+      "landing": [
+        696,
+        335
+      ],
+      "radial_gain": -4.88,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 196,
+      "mouse": "762b509d-9f8e-4ba9-b8f8-21d3d26ac052",
+      "coins": 0,
+      "entrance": [
+        674,
+        343
+      ],
+      "landing": [
+        683,
+        343
+      ],
+      "radial_gain": -8.72,
+      "known_walk": 9,
+      "landing_seen": true
+    },
+    {
+      "round": 57,
+      "turn": 247,
+      "mouse": "c931e3ca-8e99-4165-bb07-7b17c82ee61c",
+      "coins": 0,
+      "entrance": [
+        64,
+        363
+      ],
+      "landing": [
+        56,
+        359
+      ],
+      "radial_gain": -8.48,
+      "known_walk": 12,
+      "landing_seen": true
+    },
+    {
+      "round": 57,
+      "turn": 253,
+      "mouse": "5f74a0d0-03f0-483e-b0b6-54a511f9b967",
+      "coins": 0,
+      "entrance": [
+        42,
+        355
+      ],
+      "landing": [
+        33,
+        356
+      ],
+      "radial_gain": -8.76,
+      "known_walk": 60,
+      "landing_seen": true
+    },
+    {
+      "round": 57,
+      "turn": 260,
+      "mouse": "5f74a0d0-03f0-483e-b0b6-54a511f9b967",
+      "coins": 0,
+      "entrance": [
+        55,
+        367
+      ],
+      "landing": [
+        56,
+        373
+      ],
+      "radial_gain": 1.68,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 285,
+      "mouse": "6a9af7bc-093d-4661-9f7e-644b36c3d183",
+      "coins": 0,
+      "entrance": [
+        718,
+        508
+      ],
+      "landing": [
+        715,
+        515
+      ],
+      "radial_gain": 0.66,
+      "known_walk": 10,
+      "landing_seen": true
+    },
+    {
+      "round": 57,
+      "turn": 291,
+      "mouse": "762b509d-9f8e-4ba9-b8f8-21d3d26ac052",
+      "coins": 0,
+      "entrance": [
+        731,
+        498
+      ],
+      "landing": [
+        735,
+        493
+      ],
+      "radial_gain": -2.6,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 297,
+      "mouse": "929c48ae-938a-440e-95fb-8a3a460a3d4a",
+      "coins": 0,
+      "entrance": [
+        708,
+        483
+      ],
+      "landing": [
+        700,
+        488
+      ],
+      "radial_gain": 6.52,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 311,
+      "mouse": "929c48ae-938a-440e-95fb-8a3a460a3d4a",
+      "coins": 1,
+      "entrance": [
+        672,
+        475
+      ],
+      "landing": [
+        679,
+        471
+      ],
+      "radial_gain": -5.9,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 337,
+      "mouse": "b7b220f9-dbd3-48d2-937a-2c16375f6ace",
+      "coins": 0,
+      "entrance": [
+        735,
+        578
+      ],
+      "landing": [
+        732,
+        581
+      ],
+      "radial_gain": 1.27,
+      "known_walk": 6,
+      "landing_seen": true
+    },
+    {
+      "round": 57,
+      "turn": 340,
+      "mouse": "762b509d-9f8e-4ba9-b8f8-21d3d26ac052",
+      "coins": 0,
+      "entrance": [
+        699,
+        595
+      ],
+      "landing": [
+        692,
+        600
+      ],
+      "radial_gain": 3.11,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 341,
+      "mouse": "b7b220f9-dbd3-48d2-937a-2c16375f6ace",
+      "coins": 0,
+      "entrance": [
+        741,
+        579
+      ],
+      "landing": [
+        743,
+        575
+      ],
+      "radial_gain": 0.01,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 342,
+      "mouse": "762b509d-9f8e-4ba9-b8f8-21d3d26ac052",
+      "coins": 0,
+      "entrance": [
+        683,
+        593
+      ],
+      "landing": [
+        682,
+        600
+      ],
+      "radial_gain": -3.12,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 345,
+      "mouse": "929c48ae-938a-440e-95fb-8a3a460a3d4a",
+      "coins": 0,
+      "entrance": [
+        699,
+        595
+      ],
+      "landing": [
+        699,
+        604
+      ],
+      "radial_gain": -4.93,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 346,
+      "mouse": "762b509d-9f8e-4ba9-b8f8-21d3d26ac052",
+      "coins": 0,
+      "entrance": [
+        667,
+        588
+      ],
+      "landing": [
+        667,
+        598
+      ],
+      "radial_gain": -5.79,
+      "known_walk": 10,
+      "landing_seen": true
+    },
+    {
+      "round": 57,
+      "turn": 349,
+      "mouse": "929c48ae-938a-440e-95fb-8a3a460a3d4a",
+      "coins": 0,
+      "entrance": [
+        683,
+        593
+      ],
+      "landing": [
+        683,
+        595
+      ],
+      "radial_gain": -1.12,
+      "known_walk": 2,
+      "landing_seen": true
+    },
+    {
+      "round": 57,
+      "turn": 349,
+      "mouse": "b7b220f9-dbd3-48d2-937a-2c16375f6ace",
+      "coins": 0,
+      "entrance": [
+        711,
+        547
+      ],
+      "landing": [
+        707,
+        544
+      ],
+      "radial_gain": 4.88,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 349,
+      "mouse": "c931e3ca-8e99-4165-bb07-7b17c82ee61c",
+      "coins": 0,
+      "entrance": [
+        759,
+        554
+      ],
+      "landing": [
+        766,
+        547
+      ],
+      "radial_gain": -3.92,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 350,
+      "mouse": "c931e3ca-8e99-4165-bb07-7b17c82ee61c",
+      "coins": 0,
+      "entrance": [
+        764,
+        547
+      ],
+      "landing": [
+        756,
+        548
+      ],
+      "radial_gain": 7.09,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 359,
+      "mouse": "b7b220f9-dbd3-48d2-937a-2c16375f6ace",
+      "coins": 0,
+      "entrance": [
+        691,
+        543
+      ],
+      "landing": [
+        684,
+        536
+      ],
+      "radial_gain": 9.3,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 361,
+      "mouse": "c931e3ca-8e99-4165-bb07-7b17c82ee61c",
+      "coins": 0,
+      "entrance": [
+        727,
+        525
+      ],
+      "landing": [
+        732,
+        519
+      ],
+      "radial_gain": -2.75,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 387,
+      "mouse": "b7b220f9-dbd3-48d2-937a-2c16375f6ace",
+      "coins": 0,
+      "entrance": [
+        663,
+        520
+      ],
+      "landing": [
+        663,
+        519
+      ],
+      "radial_gain": 0.4,
+      "known_walk": 1,
+      "landing_seen": true
+    },
+    {
+      "round": 57,
+      "turn": 394,
+      "mouse": "b7b220f9-dbd3-48d2-937a-2c16375f6ace",
+      "coins": 0,
+      "entrance": [
+        667,
+        520
+      ],
+      "landing": [
+        672,
+        522
+      ],
+      "radial_gain": -5.38,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 399,
+      "mouse": "b7b220f9-dbd3-48d2-937a-2c16375f6ace",
+      "coins": 0,
+      "entrance": [
+        671,
+        520
+      ],
+      "landing": [
+        680,
+        524
+      ],
+      "radial_gain": -9.85,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 411,
+      "mouse": "b7b220f9-dbd3-48d2-937a-2c16375f6ace",
+      "coins": 0,
+      "entrance": [
+        662,
+        535
+      ],
+      "landing": [
+        662,
+        536
+      ],
+      "radial_gain": -0.44,
+      "known_walk": 1,
+      "landing_seen": true
+    },
+    {
+      "round": 57,
+      "turn": 433,
+      "mouse": "c931e3ca-8e99-4165-bb07-7b17c82ee61c",
+      "coins": 0,
+      "entrance": [
+        41,
+        344
+      ],
+      "landing": [
+        46,
+        343
+      ],
+      "radial_gain": 4.74,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 434,
+      "mouse": "b7b220f9-dbd3-48d2-937a-2c16375f6ace",
+      "coins": 0,
+      "entrance": [
+        44,
+        343
+      ],
+      "landing": [
+        36,
+        344
+      ],
+      "radial_gain": -7.69,
+      "known_walk": 15,
+      "landing_seen": true
+    },
+    {
+      "round": 57,
+      "turn": 439,
+      "mouse": "762b509d-9f8e-4ba9-b8f8-21d3d26ac052",
+      "coins": 0,
+      "entrance": [
+        60,
+        358
+      ],
+      "landing": [
+        67,
+        359
+      ],
+      "radial_gain": 7.07,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 440,
+      "mouse": "929c48ae-938a-440e-95fb-8a3a460a3d4a",
+      "coins": 0,
+      "entrance": [
+        64,
+        363
+      ],
+      "landing": [
+        60,
+        372
+      ],
+      "radial_gain": -2.86,
+      "known_walk": null,
+      "landing_seen": false
+    },
+    {
+      "round": 57,
+      "turn": 441,
+      "mouse": "5f74a0d0-03f0-483e-b0b6-54a511f9b967",
+      "coins": 0,
+      "entrance": [
+        55,
+        367
+      ],
+      "landing": [
+        51,
+        367
+      ],
+      "radial_gain": -3.97,
+      "known_walk": 4,
+      "landing_seen": true
+    },
+    {
+      "round": 57,
+      "turn": 452,
+      "mouse": "5f74a0d0-03f0-483e-b0b6-54a511f9b967",
+      "coins": 0,
+      "entrance": [
+        71,
+        384
+      ],
+      "landing": [
+        64,
+        383
+      ],
+      "radial_gain": -7.06,
+      "known_walk": null,
+      "landing_seen": true
+    }
+  ]
+}
